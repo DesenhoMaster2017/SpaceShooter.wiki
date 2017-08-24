@@ -1,4 +1,4 @@
-Inicialmente foi decidido que a equipe trabalharia com o desenvolvimento de jogos. E teve-se como forte inspiração o jogo Space Shooter. Que é um jogo ao qual uma nave vai percorrendo o universo e derrotando adversários até chegar ao chefe da fase e vence-lo. Utilizando dessa forma mecanismos de tiro acoplado na nave para derrotar os seus inimigos. 
+Inicialmente foi decidido que a equipe trabalharia com o desenvolvimento de jogos, tendo como forte inspiração o jogo Space Shooter. O Space Shooter é um jogo ao qual uma nave vai percorrendo o universo e derrotando adversários até chegar ao chefe da fase e vence-lo. Utilizando dessa forma mecanismos de tiro acoplado na nave para derrotar os seus inimigos. 
 
 Para florescer a idéia foi realizado com todos os integrantes da equipe um brainstorming (literalmente uma tempestade cerebral). Que é uma técnica ao qual tem o objetivo explorar a potencialidade criativa de um individuo ou de um grupo e obter resultados satisfatórios que contemplem a ideia de todos os envolvidos. E no brainstorming foram levantadas as seguintes idéias.   
 * Orientação vertical  
@@ -37,6 +37,6 @@ Para florescer a idéia foi realizado com todos os integrantes da equipe um brai
 * Tecnologias
   * Linguagem: Java
   * Plataforma: PC
-  * Biblioteca: Jplay?
+  * Biblioteca: Jplay
  
 
