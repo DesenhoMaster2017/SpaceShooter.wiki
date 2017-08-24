@@ -1,6 +1,4 @@
-# Cronograma
-
-## Trabalho 1
+## Cronograma do Trabalho 1
 
 | Descrição          | Datas |
 |--------------------|-------|
