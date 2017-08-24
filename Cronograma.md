@@ -1,0 +1,20 @@
+# Cronograma
+
+## Trabalho 1
+
+| Descrição          | Datas |
+|--------------------|-------|
+| Início do projeto  | 11/08 |
+| PC1                | 25/08 |
+| Início da Sprint 1 | 28/08 |
+| PC2                | 04/09 | 
+| Fim da Sprint 1    | 08/09 | 
+| Início da Sprint 2 | 11/09 |
+| Fim da Sprint 2    | 22/09 |
+| Início da Sprint 3 | 25/09 |
+| PC3                | 02/10 |
+| Fim da Sprint 3    | 06/10 |
+| Início da Sprint 4 | 09/10 |
+| Fim da Sprint 4    | 13/10 |
+| Fim do projeto     | 15/10 |
+| Apresentação       | 16/10 |
