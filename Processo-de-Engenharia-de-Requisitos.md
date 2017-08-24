@@ -6,8 +6,8 @@ Como em toda solução de software todo problema deve ser compreendido e analisa
 * Modelagem: 
 * Análise: 
 
-# Artefatos
+## Artefatos
 * 5W2H
 * Brainstoming
 * Protótipo de baixo nível
-# Modelo do Processo
+## Modelo do Processo
