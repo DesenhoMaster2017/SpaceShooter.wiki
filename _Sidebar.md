@@ -8,7 +8,7 @@
 - [[5W2H]]
 - [[Brainstorming]]
 
-### Modelagem
+## Modelagem
 
 - [[Modelo de domínio]]
 - [[Diagrama de classes]]
@@ -16,7 +16,7 @@
 - [[i*]]
 - [[NFR Framework]]
 
-### Análise
+## Análise
 
 - [[Game Design Document]]
 - [[Planos de gerenciamento]]
