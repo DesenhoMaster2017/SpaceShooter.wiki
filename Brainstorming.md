@@ -1,4 +1,4 @@
-Orientação vertical
+[h1] Orientação vertical [h1]
 O personagem pode se mover no eixo x,y
 Há mudança visual da nave para indicar o progresso do personagem.
 Tem o sistema de mudar de armas
