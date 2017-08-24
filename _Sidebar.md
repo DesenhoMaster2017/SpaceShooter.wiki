@@ -1,6 +1,7 @@
 # [Home](Home)
 
 - [[Escolha metodológica]]
+- [[Cronograma]]
 
 ## Elicitação
 
