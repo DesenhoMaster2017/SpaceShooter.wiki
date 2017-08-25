@@ -1,13 +1,12 @@
-# Double Wings:
-# GammaDust
+# Double Wings: GammaDust
 
 
-## Overview
+## _Overview_
 
-### Theme / Setting / Genre
+### _Theme_ / _Setting_ / _Genre_
 - Shoot ‘em up
 
-### Core Gameplay Mechanics Brief
+### _Core Gameplay Mechanics Brief_
 
 - Derrotar inimigos, além de conceder pontos, pode fornecer aprimoramentos para sua nave;
 
