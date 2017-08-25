@@ -1,5 +1,6 @@
 # [Home](Home)
 
+- [[Game Design Document]]
 - [[Escolha metodológica]]
 - [[Cronograma]]
 
@@ -16,7 +17,6 @@
 - [[Diagramas de sequência]]
 - [[i*]]
 - [[NFR Framework]]
-- [[Game Design Document]]
 
 ## Análise
 
