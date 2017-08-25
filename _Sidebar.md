@@ -16,10 +16,10 @@
 - [[Diagramas de sequência]]
 - [[i*]]
 - [[NFR Framework]]
+- [[Game Design Document]]
 
 ## Análise
 
-- [[Game Design Document]]
 - [[Planos de gerenciamento]]
 
 ## Desenvolvimento
