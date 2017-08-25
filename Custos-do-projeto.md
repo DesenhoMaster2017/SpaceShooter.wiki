@@ -4,8 +4,8 @@
 
 ## Custos do projeto
 
-### 6.1 Estimativa Inicial de Custos
+### Estimativa Inicial de Custos
 
-### 6.2 Acompanhamento dos Custos
+### Acompanhamento dos Custos
 
-### 6.3 Valor Agregado
+### Valor Agregado
