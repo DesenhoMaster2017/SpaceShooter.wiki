@@ -1,6 +1,6 @@
 ## Gestão do projeto
 
-Para o controle e gestão do projeto, foram desenvolvidos planos de gestão, estes por sua vez, foram influenciados pelo conteúdo do Guia PMBOK [1].
+Para o controle e gestão do projeto, foram desenvolvidos planos de gestão, estes por sua vez, influenciados pelo conteúdo do Guia PMBOK [1].
 Entretanto, tendo em vista o escopo do projeto desenvolvido, nem todos os tipos de gestão sugeridos pelo guia foram desenvolvidos, sendo estes:
 
 - Plano X
