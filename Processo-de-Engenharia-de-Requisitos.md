@@ -2,7 +2,7 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|19/08/2017|1.0|Criação do documento|Leonardo, Lucas Costa, Vinícius|
+|19/08/2017|1.0|Criação do documento|Leonardo, Lucas Costa e Vinícius|
 
 ---
 # Processo de Engenharia de Requisitos
