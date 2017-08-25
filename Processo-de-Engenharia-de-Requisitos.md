@@ -26,6 +26,7 @@ A versão inicial do processo de Engenharia de Requisitos possuiu como base um m
 
 [Caso necessário, para melhor vizualização do _workflow_, clique aqui!](https://raw.githubusercontent.com/wiki/DesenhoMaster2017/SpaceShooter/images/processo_eng_req.png)
 
+***
 
 ### Referências
 [1] KASURINEN, Jussi; MAGLYAS, Andrey; SMOLANDER, Kari. Is requirements engineering useless in game development?. In: International Working Conference on Requirements Engineering: Foundation for Software Quality. Springer, Cham, 2014. p. 1-16.
