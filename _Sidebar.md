@@ -1,4 +1,4 @@
-# [Página inicial](Home)
+# [Home](Home)
 
 - [[Game Design Document]]
 
