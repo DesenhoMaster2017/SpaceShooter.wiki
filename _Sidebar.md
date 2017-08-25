@@ -20,7 +20,15 @@
 
 ## Análise
 
-- [[Plano de gerenciamento de riscos]]
+- Planos de gerenciamento
+    - [[Comunicação]]
+    - [[Configuração de software]]
+    - [[Custo]]
+    - [[Projeto]]
+    - [[Recursos Humanos]]
+    - [[Risco]]
+    - [[Tempo]]
+    - [[Verificação e Validação]]
 
 ## Desenvolvimento
 
