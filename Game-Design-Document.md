@@ -10,7 +10,7 @@ Template de GDD Desenvolvido por Benjamin Stanley, em colaboração com a comuni
 ## Visão Geral
 
 ### Tema / Estilo / Gênero
-- Shoot ‘em up
+- *Shoot ‘em up*
 
 ### Resumo das principais mecânicas de jogo
 
