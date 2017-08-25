@@ -68,11 +68,23 @@ Dessa forma, é definido como a diferença entre o valor agregado (EV) e o valor
 
     SV = EV - PV
 
-## Índices de Desempenho
+## Índices de desempenho
 
-### Índice de Desempenho de Custo (CPI)
+### Índice de desempenho de custo (_Cost Performance Index_ - CPI)
 
-### Índice de Desempenho de Prazo (SPI)
+O índice de desempenho de custo representa o quanto de retorno estamos atingindo para cada unidade de dinheiro investida no projeto. Um valor maior que 1 é favorável.
+
+O índice de desempenho de custo é calculado pela razão entre o valor agregado (EV) e o custo real (AC).
+
+    CPI = EV / AC
+
+### Índice de Desempenho de Prazo (_Schedule Performance Index_ - SPI)
+
+O índice de desempenho de prazo representa o percentual que progredimos com relação ao planejado. Um valor maior que 1 é favorável.
+
+O índice de desempenho de prazo é calculado pela razão entre o valor agregado (EV) e o custo planejado (AC).
+
+	CPI = EV / PV
 
 ***
 
