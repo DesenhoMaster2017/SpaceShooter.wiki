@@ -24,21 +24,49 @@ Com base nos valores já definidos, para realizar o cálculo do valor de cada se
 - A quantidade de horas de cada integrante da equipe
 - A quantidade de integrantes ativos
 
-De tal modo, o custo semanal será:
+De tal modo, o custo semanal será calculado por:
     
-    6 (horas) * 26,04 (custo por hora) * 8 (integrantes), assim totalizando = R$1249,92 por cada semana trabalhada.
+    6 (horas) * 26,04 (custo por hora) * 8 (integrantes)
+
+assim, por semana trabalhada, o valor total será de:
+    
+    R$1249,92.
 
 ## Métricas
 
-### Valor Planejado (PV)
+### Valor planejado (_Planned Value_ - PV)
 
-### Custo Real (AC)
+O valor planejado é uma maneira de estimar o quanto será gasto em determinado intervalo de tempo do projeto. 
 
-### Valor Agregado (EV)
+Por exemplo, o valor Planejado relacionado aos gastos com Recursos Humanos, está diretamente associado ao tempo planejado para a execução de cada uma das tarefas multiplicado pelo custo do trabalho-hora dos integrantes do grupo.
 
-### Variação de Custo (CV)
+### Custo real (_Actual Cost_ - AC)
 
-### Variação do Prazo (SV)
+O Custo Real é relacionado com os gastos envolvidos efetivamente no projeto. 
+
+Na análise de custos relacionados aos recursos humanos, ele é igual ao tempo gasto pelos integrantes multiplicado pelo preço da hora de cada um.
+
+### Valor agregado (_Earned Value_ - EV)
+
+O valor agregado representa o valor do trabalho desenvolvido, ou seja, o quanto o que foi feito agrega de valor para a entrega. 
+
+Ao analisar os custos de recursos humanos, podemos calcular esse custo como uma multiplicação das horas planejadas pela porcentagem (representada de 0 a 1) de conclusão de cada atividade.
+
+### Variação de custo (_Cost Variance_ - CV)
+
+A Variação do custo representa a variação entre o valor agregado e o custo real. 
+
+Dessa forma, é definido como a diferença entre o valor agregado (EV) e o custo real (AC).
+
+    CV = EV - AC
+
+### Variação do prazo (_Schedule Variance_ - SV)
+
+A variação do prazo representa a variação entre o valor agregado e o valor planejado, ou seja, entre o que foi planejado e o que foi realmente executado. 
+
+Dessa forma, é definido como a diferença entre o valor agregado (EV) e o valor planejado (PV).
+
+    SV = EV - PV
 
 ## Índices de Desempenho
 
