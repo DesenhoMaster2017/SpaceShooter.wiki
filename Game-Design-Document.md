@@ -7,12 +7,12 @@
 </b>
 Template de GDD Desenvolvido por Benjamin Stanley, em colaboração com a comunidade Unity de desenvolvimento de jogos.
 
-## _Overview_
+## Visão Geral
 
-### _Theme_ / _Setting_ / _Genre_
+### Tema / Estilo / Gênero
 - Shoot ‘em up
 
-### _Core Gameplay Mechanics Brief_
+### Resumo das principais mecânicas de jogo
 
 - Derrotar inimigos, além de conceder pontos, pode fornecer aprimoramentos para sua nave;
 
@@ -20,7 +20,7 @@ Template de GDD Desenvolvido por Benjamin Stanley, em colaboração com a comuni
 
 - Os itens recolhidos, além de aprimoramentos, podem fornecer mais vidas e regeneração do escudo de força, entre outros.
 
-### Targeted platforms
+### Plataformas alvo
 
 O jogo será exclusivo para computador. Mas por ser desenvolvido em java, o jogo poderá rodar em diferentes sistemas operacionais dependendo apenas do usuário possuir um Java Virtual Machine instalado. 
 
@@ -32,7 +32,7 @@ Exemplos de sistemas são:
 - Mac 
 - GNU/Linux 
 
-### Modelo de monetização (Brief/Document) 
+### Modelo de monetização
 
 O jogo será gratuito e distribuído na plataforma itch.io. Essa é uma plataforma aberta focada em jogos independentes produzidos por produtores independentes (ITCH CORP, 2017). Todas as compras no itch.io obedecem o sistema de "pague o quanto quiser", isso quer dizer que o preço mínimo pode ser definido como zero mas o cliente pode escolher ajudar o produtor fazendo uma doação.
 
@@ -104,7 +104,7 @@ Desenvolvido em Java, o jogo poderá ser executado em qualquer máquina que supo
 
 Como metodologia de desenvolvimento, será utilizado o Scrum por proporcionar uma abordagem ágil ao tanto ao gerenciamento da equipe quanto ao desenvolvimento do jogo, onde o Scrum será adaptado para atender as necessidades da equipe durante o tempo de desenvolvimento.
 
-### Diferencial?
+### Diferencial
 
 O objetivo de desenvolvimento desse jogo não é mercadológico. O objetivo é promover aprendizado e implementar padrões de projeto em jogos, gerando um produto divertido e sem fins lucrativos.
 
@@ -116,13 +116,13 @@ O objetivo de desenvolvimento desse jogo não é mercadológico. O objetivo é p
 
 Sem fins lucrativos.
 
-## Story and Gameplay
+## História e Jogabilidade
 
-### Story (Brief)
+### História (Resumo)
 
 Um inimigo maligno ameaça dominar todo o universo e a única pessoa que pode pará-la é a grande piloto Ada Wings. Juntamente com seu parceiro Jack Junkyard, eles enfrentarão com coragem os maiores perigos conhecidos para tentar salvar o universo.
 
-### Story (Detailed)
+### História (Detalhada)
 
 O ano era 2152. Nas bordas do universo, a Legião Livre desenvolveu uma arma como nenhuma outra vista antes. Com fome de destruição, seu exército corta o espaço na velocidade da luz e a última célula de resistência se encontra aqui, no oitavo planeta do sistema Únbio, Mespian.
 
@@ -135,13 +135,13 @@ Agora o ano é 2154. Uma fenda espacial colossal apita em todos radares da do si
 A hora chegou, o lançamento será em 5 dias e com ele virá o início da  missão que determinará o destino do universo: operação “GammaDust”.
 
 
-### Gameplay (Brief)
+### Jogabilidade (Resumo)
 
 O jogador controlará a nave Milene Falcon, tentando se desvencilhar das ameaças iminentes e tentando destruir seus inimigos. Reflexos rápidos e boas tomadas de decisão serão necessária para acumular o máximo de recursos e alcançar seus objetivos.
 
-### Gameplay (Detailed)
+### Jogabilidade (Detalhada)
 
-HUD:
+*HUD:*
 
 1. Orientação vertical; 
 2. Placar de pontuação localizado na lateral superior esquerda; 
@@ -150,16 +150,16 @@ HUD:
 5. Nível da arma e progresso de aprimoramentos localizado na lateral direita. 
   
 
-Player:
+*Player:*
 
   
 
-Movimentação
+*Movimentação*
 
 1. A nave poderá se movimentar nos eixos vertical e horizontal; 
   
 
-Campo de força, Vida e Resistência
+*Campo de força, Vida e Resistência*
 
 1. O campo de força perde durabilidade do escudo ao ser atingido. Ele se recupera lentamente com o passar do tempo; 
 2. A durabilidade é exibida em porcentagem (0%~100%); 
@@ -168,48 +168,48 @@ Campo de força, Vida e Resistência
 5. Após perder todas as vidas, o jogador é retirado da fase. 
 6. O jogador possui uma ficha de continuação por jogada. Ao ser retirado da fase, o jogador tem a opção de continuar, caso ainda possua uma ficha de continuação. Caso não, ele receberá “Game Over”. 
 
-Colisão
+*Colisão*
 
 1. A nave do jogador pode colidir com naves inimigas. 
 2. Cada colisão com naves inimigas causará diferentes quantidades de dano ao campo de força, dependendo do tipo de nave inimiga. 
   
 
-Arma
+*Arma*
 
 1. A nave do jogador possui uma única arma 
 2. A arma evolui quando o jogador passa de nível 
 3. Cada evolução de arma irá melhorar o padrão de seus disparos (mais disparos, disparos mais fortes, etc) 
   
 
-Experiência
+*Experiência*
 
 1. O jogador ganha experiência ao coletar itens especiais largados por determinados inimigos ao serem derrotados 
 2. Após coletar uma determinada quantidade de experiência, o jogador sobe de nível, assim, aprimorando sua arma. 
   
 
-Controles
+*Controles*
 
 1. As teclas de seta controlarão a movimentação da nave do jogador nos eixos x e y 
 2. A barra de espaço irá efetuar disparos da nave do jogador, ao ser pressionada. 
 3. A tecla esc irá pausa o jogo e abrir o menu de opções. 
 
-Geral:
+*Geral:*
 
-Pontos
+*Pontos*
 
 1. Cada inimigo derrotado acumulará uma determinada quantidade de pontos para o jogador. 
 2. Cada tipo de inimigo pode acumular uma quantidade diferente de pontos 
 3. Coletar itens também acumulará pontos 
   
 
-Fases
+*Fases*
 
 1. Haverá uma quantidade determinada de fases distintas 
 2. Haverá um boss ao final de cada fase 
 3. As fases são emendadas umas às outras (ao fim de uma, já começa outra) 
   
 
-Inimigos
+*Inimigos*
 
 1. Cada tipo de inimigo terá uma resistência diferente, ou seja, resistirá a uma quantidade diferente de disparos do jogador 
 2. Inimigos podem disparar diferentes tipos de projéteis. 
@@ -217,32 +217,19 @@ Inimigos
 4. Inimigos são gerados em posições e momentos pré-determinados em cada fase. 
   
 
-Boss
+*Boss*
 
 1. Haverá um boss ao final de cada fase. 
 2. O boss tem mais resistência e é mais perigoso que os inimigos comuns. 
 3. O estado de vida do boss será mostrado visualmente em seu sprite.
 
-## 
+### Créditos
 
-License 
-
-If you use this in any of your games. Give credit in the GDD (this document) to Alec Markarian and Benjamin Stanley. We did work so you don’t have to.   
-
-  
-
-Feel free to Modify, redistribute but not sell this document.
-
-  
-  
-
-TL;DR - Keep the credits section of this document intact and we are good and do not sell it.
+Template criado por: 
+* Alec Markarian
+* Benjamin Stanley
 
 ## Referências
-
-## 
-
-  
 
 GAMEFABRIQUE. Strike Gunner: S.T.G. Disponível em: &lt;https://gamefabrique.com/games/strike-gunner/&gt;. Acesso em: 23 ago. 2017.
 
