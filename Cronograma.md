@@ -1,8 +1,8 @@
 ### Histórico de Revisões
 
-| Data | Versão | Descrição | Leonardo |
+| Data | Versão | Descrição | Autor(es) |
 |:----:|:------:|:---------:|:-----:|
-|19/08/2017|1.0|Versão inicial do cronograma|Todos|
+|19/08/2017|1.0|Versão inicial do cronograma|Leonardo|
 
 ---
 ## Cronograma do Trabalho 1
