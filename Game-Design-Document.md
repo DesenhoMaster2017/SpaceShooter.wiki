@@ -141,7 +141,7 @@ O jogador controlará a nave Milene Falcon, tentando se desvencilhar das ameaça
 
 ### Jogabilidade (Detalhada)
 
-*HUD:*
+**HUD:**
 
 1. Orientação vertical; 
 2. Placar de pontuação localizado na lateral superior esquerda; 
@@ -150,16 +150,16 @@ O jogador controlará a nave Milene Falcon, tentando se desvencilhar das ameaça
 5. Nível da arma e progresso de aprimoramentos localizado na lateral direita. 
   
 
-*Player:*
+**Player:**
 
   
 
-*Movimentação*
+**Movimentação**
 
 1. A nave poderá se movimentar nos eixos vertical e horizontal; 
   
 
-*Campo de força, Vida e Resistência*
+**Campo de força, Vida e Resistência**
 
 1. O campo de força perde durabilidade do escudo ao ser atingido. Ele se recupera lentamente com o passar do tempo; 
 2. A durabilidade é exibida em porcentagem (0%~100%); 
@@ -168,48 +168,48 @@ O jogador controlará a nave Milene Falcon, tentando se desvencilhar das ameaça
 5. Após perder todas as vidas, o jogador é retirado da fase. 
 6. O jogador possui uma ficha de continuação por jogada. Ao ser retirado da fase, o jogador tem a opção de continuar, caso ainda possua uma ficha de continuação. Caso não, ele receberá “Game Over”. 
 
-*Colisão*
+**Colisão**
 
 1. A nave do jogador pode colidir com naves inimigas. 
 2. Cada colisão com naves inimigas causará diferentes quantidades de dano ao campo de força, dependendo do tipo de nave inimiga. 
   
 
-*Arma*
+**Arma**
 
 1. A nave do jogador possui uma única arma 
 2. A arma evolui quando o jogador passa de nível 
 3. Cada evolução de arma irá melhorar o padrão de seus disparos (mais disparos, disparos mais fortes, etc) 
   
 
-*Experiência*
+**Experiência**
 
 1. O jogador ganha experiência ao coletar itens especiais largados por determinados inimigos ao serem derrotados 
 2. Após coletar uma determinada quantidade de experiência, o jogador sobe de nível, assim, aprimorando sua arma. 
   
 
-*Controles*
+**Controles**
 
 1. As teclas de seta controlarão a movimentação da nave do jogador nos eixos x e y 
 2. A barra de espaço irá efetuar disparos da nave do jogador, ao ser pressionada. 
 3. A tecla esc irá pausa o jogo e abrir o menu de opções. 
 
-*Geral:*
+**Geral:**
 
-*Pontos*
+**Pontos**
 
 1. Cada inimigo derrotado acumulará uma determinada quantidade de pontos para o jogador. 
 2. Cada tipo de inimigo pode acumular uma quantidade diferente de pontos 
 3. Coletar itens também acumulará pontos 
   
 
-*Fases*
+**Fases**
 
 1. Haverá uma quantidade determinada de fases distintas 
 2. Haverá um boss ao final de cada fase 
 3. As fases são emendadas umas às outras (ao fim de uma, já começa outra) 
   
 
-*Inimigos*
+**Inimigos**
 
 1. Cada tipo de inimigo terá uma resistência diferente, ou seja, resistirá a uma quantidade diferente de disparos do jogador 
 2. Inimigos podem disparar diferentes tipos de projéteis. 
@@ -217,7 +217,7 @@ O jogador controlará a nave Milene Falcon, tentando se desvencilhar das ameaça
 4. Inimigos são gerados em posições e momentos pré-determinados em cada fase. 
   
 
-*Boss*
+**Boss**
 
 1. Haverá um boss ao final de cada fase. 
 2. O boss tem mais resistência e é mais perigoso que os inimigos comuns. 
