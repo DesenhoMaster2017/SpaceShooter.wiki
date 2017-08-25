@@ -69,3 +69,44 @@ O jogo será gratuito e distribuído na plataforma itch.io. Essa é uma platafor
 - Influências:
 
 - A maior influência desse jogo está na disposição das informações referentes ao personagem na tela.
+
+### The elevator Pitch
+
+
+Você gostaria de ajudar a parar a crescente força das trevas que ameaça destruir MESPian? Viva as aventuras de Ada Wings e salve o universo!
+
+
+### Descrição do Projeto (breve):
+
+O projeto será desenvolvido na matéria de Desenho de Software. Orientado pela professora Dra. Milene Serrano. Contando com 8 membros, que terão papéis tanto em gerência quanto em desenvolvimento.
+
+ 
+
+O mesmo será desenvolvido na plataforma PC, utilizando java como a linguagem principal. O desenvolvimento será realizado em sprints com duração de 2 semanas, totalizando 7. Contando com reuniões presenciais e virtuais.  
+
+
+
+### Descrição do Projeto (Detalhado):
+
+
+O projeto Space Shooter será desenvolvido  por alunos de Engenharia de Software da Universidade de Brasília, faculdade Gama. Será orientado pela professora Dra.Milene Serrano na disciplina de Desenho de Software. A equipe é composta de 8 membros que terão papéis tanto no gerenciamento quanto no desenvolvimento do jogo. 
+
+ 
+
+Desenvolvido em Java, o jogo poderá ser executado em qualquer máquina que suporte a instalação do Java jre. Além da criação do jogo, o grupo também foca em aplicação de padrões de projeto. Toda a ideia do jogo foi retirado a partir de um brainstorming feito pelo grupo em uma reunião e de jogos similares já criados, e também algumas features que parecem ser interessantes 
+
+ 
+
+Como metodologia de desenvolvimento, será utilizado o Scrum por proporcionar uma abordagem ágil ao tanto ao gerenciamento da equipe quanto ao desenvolvimento do jogo, onde o Scrum será adaptado para atender as necessidades da equipe durante o tempo de desenvolvimento.
+
+### Diferencial?
+
+O objetivo de desenvolvimento desse jogo não é mercadológico. O objetivo é promover aprendizado e implementar padrões de projeto em jogos, gerando um produto divertido e sem fins lucrativos.
+
+- Compilado de melhores mecânicas dos jogos
+
+É reunido a melhor mecânica julgada pelo grupo de cada referência.
+
+- Gratuito
+
+Sem fins lucrativos.
