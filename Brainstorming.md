@@ -9,7 +9,7 @@ Inicialmente foi decidido que a equipe trabalharia com o desenvolvimento de jogo
 
 Para florescer a idéia foi realizado com todos os integrantes da equipe um brainstorming. Que é uma técnica ao qual tem o objetivo explorar a potencialidade criativa de um individuo ou de um grupo e obter resultados satisfatórios que contemplem a ideia de todos os envolvidos. E no brainstorming foram levantadas as seguintes idéias.   
 
-*Inspirado pelo jogo Strike Gunner: S.T.G
+* Inspirado pelo jogo Strike Gunner: S.T.G
   * Orientação vertical
   * Personagem pode se mover no eixo x,y.
   * Há mudança visual da nave para indicar o progresso do personagem.
