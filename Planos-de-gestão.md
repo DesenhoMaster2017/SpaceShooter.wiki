@@ -21,4 +21,4 @@ Após a seleção dos planos a serem desenvolvidos, os seguintes planos foram de
 
 ### Referências
 
-[1] PMI, A. Guide to the Project Management Body of Knowledge (2013).
+[1] PMI, A Guide to the Project Management Body of Knowledge (2013).
