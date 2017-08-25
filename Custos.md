@@ -4,6 +4,9 @@
 
 ## 1. Introdução
 
+O plano de gestão de custos possui como objetivo o detalhamento e explicação acerca do acompanhamento dos custos estimados do projeto.
+Para que isso ocorra, são detalhados os cálculos a serem realizados e a lógica matemática por trás deles.
+
 ## 2. Definições de Custos
 
 ## 3. Sprints
@@ -26,13 +29,7 @@
 
 ### 5.2 Índice de Desempenho de Prazo (SPI)
 
-## 6. Custos
-
-### 6.1 Estimativa Inicial de Custos
-
-### 6.2 Acompanhamento dos Custos
-
-### 6.3 Valor Agregado
+## 6. [[Custos]]
 
 ***
 
