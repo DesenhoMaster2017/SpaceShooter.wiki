@@ -26,4 +26,5 @@
 
 ## Desenvolvimento
 
+- [[Folha de estilo]]
 - [[Padrões de projeto]]
