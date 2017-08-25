@@ -12,8 +12,8 @@
     - Três com duas semanas de duração
     - Uma com uma semana de duração
 - O custo semanal de trabalho foi estimado em **R$1249,92**, tendo em vista o seguinte cálculo:
-
     6 (horas) * 26,04 (custo por hora) * 8 (integrantes)
+
 
 | Sprint | Semanas | Preço total |
 | ----- | ----- |  ---------- |
