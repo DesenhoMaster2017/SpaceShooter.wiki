@@ -66,7 +66,23 @@ Muito Alto | Impossibilita o prosseguimento do projeto | 5
 
 **4.3 Matriz de Probabilidade e Impacto**
 
+P \ I | Muito Baixo | Baixo | Moderado | Alto | Muito Alto
+-------|-----|-----|-----|-----|-----|
+Muito Baixa | 1 | 2 | 3 | 4 | 5
+Baixa | 2 | 4 | 6 | 8 | 10
+Moderada | 3 | 6 | 9 | 12 | 15
+Alta | 4 | 8 | 12 | 16 | 20
+Muito Alta | 5 | 10 | 15 | 20 | 25
+
 **4.4 Prioridade**
+
+Com base na matriz apresentada é possível determina o nível de prioridade de cada risco como consequência dos intervalos definidos.
+
+Prioridade | intervalo 
+-------|-----
+Baixa | 1 - 5
+Média | 6 - 15
+Alta | 16 - 25
 
 ---
 
