@@ -34,7 +34,7 @@ Exemplos de sistemas são:
 
 ### Modelo de monetização
 
-O jogo será gratuito e distribuído na plataforma [itch.io](https://itch.io). Essa é uma plataforma aberta focada em jogos independentes produzidos por produtores independentes[1]. Todas as compras no itch.io obedecem o sistema de "pague o quanto quiser", isso quer dizer que o preço mínimo pode ser definido como zero mas o cliente pode escolher ajudar o produtor fazendo uma doação.
+O jogo será gratuito e distribuído na plataforma [itch.io](https://itch.io). Essa é uma plataforma aberta focada em jogos independentes produzidos por produtores independentes [1]. Todas as compras no itch.io obedecem o sistema de "pague o quanto quiser", isso quer dizer que o preço mínimo pode ser definido como zero mas o cliente pode escolher ajudar o produtor fazendo uma doação.
 
  Existe um modelo de compartilhamento de lucros onde o produtor pode compartilhar uma porcentagem dos seus lucros (0%, 10% ou 30%) com o [itch.io](https://itch.io).
 
@@ -44,7 +44,7 @@ O jogo será gratuito e distribuído na plataforma [itch.io](https://itch.io). E
 
 - Video Game
 
-- Produzido por Athena e lançado para a plataforma Super Nintendo Entertainment System (SNES) em 1992 (GAMEFABRIQUE, 2017). 
+- Produzido por Athena e lançado para a plataforma Super Nintendo Entertainment System (SNES) em 1992 [2]. 
 
 - Influências:
 
@@ -56,7 +56,7 @@ O jogo será gratuito e distribuído na plataforma [itch.io](https://itch.io). E
 
 - Video Game
 
-- Aero Fighters, também conhecido como Sonic Wings no japão, é outro jogo do gênero shoot em up que foi lançado para o SNES em 1994 pela produtora Video System (GAMEFAQS, 2005). 
+- Aero Fighters, também conhecido como Sonic Wings no japão, é outro jogo do gênero shoot em up que foi lançado para o SNES em 1994 pela produtora Video System [3]. 
 
 - Influências:
 
@@ -69,7 +69,7 @@ O jogo será gratuito e distribuído na plataforma [itch.io](https://itch.io). E
 
 - Video Game
 
-- Espgaluda II é um jogo desenvolvido pela Cave e lançado inicialmente para Xbox 360 em 2005 e posteriormente foi adaptado para iPhone e iPad (PATTERSON, 2010). 
+- Espgaluda II é um jogo desenvolvido pela Cave e lançado inicialmente para Xbox 360 em 2005 e posteriormente foi adaptado para iPhone e iPad [4]. 
 
 - Influências:
 
@@ -285,15 +285,16 @@ Template criado por:
 
 ### Referências
 
-GAMEFABRIQUE. Strike Gunner: S.T.G. Disponível em: &lt;https://gamefabrique.com/games/strike-gunner/&gt;. Acesso em: 23 ago. 2017.
+[1] ITCH CORP. About itch.io. Disponível em: &lt;https://itch.io/docs/general/about&gt;. Acesso em: 24 ago. 2017.
+
+
+
+[2] GAMEFABRIQUE. Strike Gunner: S.T.G. Disponível em: &lt;https://gamefabrique.com/games/strike-gunner/&gt;. Acesso em: 23 ago. 2017.
 
   
 
-GAMEFAQS. Aero Fighters: Challenging and fun at the same time. 2005. Disponível em: &lt;https://www.gamefaqs.com/snes/588188-aero-fighters/reviews/91201&gt;. Acesso em: 23 ago. 2017.
+[3] GAMEFAQS. Aero Fighters: Challenging and fun at the same time. 2005. Disponível em: &lt;https://www.gamefaqs.com/snes/588188-aero-fighters/reviews/91201&gt;. Acesso em: 23 ago. 2017.
 
   
 
-PATTERSON, Blake. Cave Raises the Bar with Stunning Shooter 'Espgaluda II'. 2010. Disponível em: &lt;http://toucharcade.com/2010/04/11/cave-raises-the-bar-with-stunning-shooter-espgaluda-ii/&gt;. Acesso em: 22 ago. 2017.
-
-  
-ITCH CORP. About itch.io. Disponível em: &lt;https://itch.io/docs/general/about&gt;. Acesso em: 24 ago. 2017.
+[4] PATTERSON, Blake. Cave Raises the Bar with Stunning Shooter 'Espgaluda II'. 2010. Disponível em: &lt;http://toucharcade.com/2010/04/11/cave-raises-the-bar-with-stunning-shooter-espgaluda-ii/&gt;. Acesso em: 22 ago. 2017.
