@@ -223,6 +223,59 @@ O jogador controlará a nave Milene Falcon, tentando se desvencilhar das ameaça
 2. O boss tem mais resistência e é mais perigoso que os inimigos comuns. 
 3. O estado de vida do boss será mostrado visualmente em seu sprite.
 
+### Recursos
+
+#### Músicas e efeitos sonoros
+
+1. Nome: menu
+Descrição: Esta musica será sinfônica e curta ocorrendo em loop, inspirada em jogos famosos como Mario e principalmente Zelda, assim deve ser uma música "exuberante"e chamativa de modo a ser identificada.
+Utilização: Utilizado no menu inicial ao qual contem as opções do jogo
+
+2. Nome: Credits
+Descrição: Música a ser exibida durante os créditos , esta é uma música de comemoração portanto deve ser uma música alegre e de preferência eletrônica.
+Utilização: Utilizada na tela de créditos
+
+3. Nome: hp_baixo
+Descrição: Ao ter o escudo de proteção quebrado, a nave fica exposta podendo ser derrubada com um ataque
+Utilização: Nave estando desprotegida, em estado crítico.
+
+4. Nome: Level_up
+Descrição: Ao coletar itens especiais que poderá dar um upgrade no escudo de proteção, ou no potencial bélico
+Utilização: Ao coletar itens especiais
+
+5. Nome: colision
+Descrição: Quando um objeto colidir com a nave, executar esse som para deixar claro ao usuário que foi atingido
+Utilização: Utilizado quando um objeto atingir a nave
+
+6. Nome: shot
+Descrição: Som emitido pela nave ao atirar
+Utilização: Ao apertar a tecla space, a nave efetua o disparo
+
+7. Nome: lose
+Descrição: Utilizado quando o escudo for quebrado e a nave for atingida, fazendo assim com que se perca o jogo
+Utilização: Quando o jogador perder o jogo
+
+8. Nome: victory
+Descrição: Ao passar da fase 1 para a 2, ou finalizando a fase 2. Essa música é tocada
+Utilização: Utilizado ao passar de fase
+
+9. Nome: SPACE SHOOTER Level 1
+Descrição: Musica a ser exibida durante a fase 1 do jogo (exceto quando chegar o Boss), esta é uma música de ação, procurando passar ao jogador o perigo existente.
+Utilização: Utilizada durante a primeira fase de batalha do jogo
+
+10. Nome: Space Shooter Music Level2
+Descrição: Musica a ser exibida durante a fase 2 do jogo (exceto quando chegar o Boss), esta é uma música de ação, procurando passar ao jogador o perigo existente.
+Utilização: Utilizada durante a segunda fase de batalha do jogo
+	
+11. Nome: Space Shooter Galaxy Attack - BOSS Level 1
+Descrição: Música utilizada para referenciar a presença do Boss, com o intuito de destacar o perigo existente no momento e também evidenciar que se trata de um momento crucial daquela fase.
+Utilização: Ao enfrentar o Boss da fase 1
+
+12. Nome: Galaxy Attack Space Shooter BOSS Level 2
+Descrição: Música utilizada para referenciar a presença do Boss, com o intuito de destacar o perigo existente no momento e também evidenciar que se trata de um momento crucial daquela fase.
+Utilização: Ao enfrentar o Boss da fase 2
+
+
 ### Créditos
 
 Template criado por: 
