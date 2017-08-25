@@ -7,6 +7,8 @@
 O plano de gestão de custos possui como objetivo o detalhamento e explicação acerca do acompanhamento dos custos estimados do projeto.
 Para que isso ocorra, são detalhados os cálculos a serem realizados e a lógica matemática por trás deles.
 
+Com base neste documento, é realizado o [[acompanhamento dos custos]], acessível pelo _link_.
+
 ## Definições de Custos
 
 ## Sprints
