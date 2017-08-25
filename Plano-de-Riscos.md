@@ -102,8 +102,8 @@ Professores e/ou técnicos insatisfeitos | R05 | Greve na Universidade | Mudanç
 
 Causa | Risco | Descrição | Impacto
 ---- | ---- | ---- | ----
-Motivação com o projeto | RP01 | Interesse do cliente evoluir o projeto | Continuidade do projeto
-Visão de mercado para o produto | RP02 | Investimento financeiro no produto | Desenvolvimento de novas funcionalidades
+Motivação com o projeto | RP01 | Interesse da equipe evoluir o jogo | Continuidade do projeto
+Usuários gostarem do jogo | RP02 | Divulgação do produto em lojas onlines | Desenvolvimento de novas funcionalidades no jogo
 Alta produtividade da equipe | RP03 | Entregas antes do previsto | Tempo extra para revisar artefatos, melhorar código
 
 ---
@@ -121,3 +121,9 @@ R04 | Baixa | Muito alto | Média | Mitigar - Redefinir escopo e atividades entr
 R05 | Muita baixa | Muito alto | Baixa | Mitigar - Redefinir cronograma
 
 **6.2 Riscos Positivos**
+
+Risco | Probab. | Impacto | Prior. | Ação 
+---- | ---- | ---- | ---- | -----
+RP01 | Moderada |  Muito Alto | Alta | Continuar sempre motivados com o desenvolvimento do projeto
+RP02 | baixa | Alto | baixa | Verificar onde melhor investir no jogo
+RP03 | Baixa | Alto | Média | Continuar comprometimento com os entregáveis do projeto
