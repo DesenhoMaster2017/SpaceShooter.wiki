@@ -6,7 +6,7 @@
 
 - [[Cronograma]]
 - [[Escolha metodológica]]
-- [[Planos de Gestão]]
+- [[Planos de gestão]]
 - [[Acompanhamento dos custos]]
 
 ## Elicitação
