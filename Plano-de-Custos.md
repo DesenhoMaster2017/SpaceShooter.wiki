@@ -29,8 +29,6 @@ Para que isso ocorra, são detalhados os cálculos a serem realizados e a lógic
 
 ### Índice de Desempenho de Prazo (SPI)
 
-## [[Custos do projeto]]
-
 ***
 
 ### Referências
