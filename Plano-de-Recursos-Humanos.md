@@ -3,10 +3,10 @@
 |25/08/2017|1.0|Criação do documento|Vinicius|
 
 ## Objetivos
-Estabelecer o plano de recursos humanos que serão utilizados durando o processo de desenvolvimento do projeto. De forma que serão alocados para conseguir atingir o objetivo do projeto. 
+Estabelecer o plano de recursos humanos que será utilizado durante o processo de desenvolvimento do projeto, de forma que sejam bem alocados e assim atingir o objetivo do projeto. 
 
 ## Origem dos recursos
-O projeto é formado por 8 integrantes que atuaram tanto na parte de desenvolvimento quanto na gerência.
+O projeto é formado por oito integrantes que atuarão tanto na parte de desenvolvimento quanto na gestão.
 
 ##  Equipe 
 * Halê Valente
