@@ -1,6 +1,6 @@
 ### Histórico de Revisões
 
-| Data | Versão | Descrição | Autor |
+| Data | Versão | Descrição | Autor(es) |
 |:----:|:------:|:---------:|:-----:|
 |19/08/2017|1.0|Criação do documento|Isaac e Kleber|
 
@@ -53,5 +53,14 @@ O Scrum prescreve 4 eventos formais dentro dos limites da Sprint:
 E observando esses aspectos, percebe-se que a chance de revisitar o processo e ajustá-lo a cada sprint dá uma vantagem muito grande frente às metodologias tradicionais: a vantagem de poder errar, aprender com esse erro e corrigir rápido. 
 
 ## Valores do Scrum
+Quando os valores de comprometimento, coragem, foco, transparência e respeito são assumidos e vividos pelo Time Scrum, os pilares do Scrum de transparência, inspeção e adaptação tornam-se vivos e constroem a confiança para todos. Os membros do Time Scrum aprendem e exploram estes valores à medida que trabalham com os eventos, papéis e artefatos do Scrum.
 
-## Adaptações ao projeto
+O Sucesso no uso do Scrum depende das pessoas se tornarem mais proficientes na vivência destes cinco valores. As pessoas se comprometem pessoalmente em alcançar estes objetivos do Time Scrum. O Time Scrum precisa ter coragem para fazer a coisa certa e trabalhar em problemas difíceis. Todos focam no trabalho da Sprint e nos objetivos do time. O Time Scrum e seus Stakeholders concordam em estarem abertos a todo o trabalho e aos desafios com a execução dos trabalhos. Os membros respeitam uns aos outros para serem pessoas capazes e independentes. 
+
+## Adaptações iniciais ao projeto
+Por se tratar de uma metodologia ágil, o Scrum pode ser adaptado de acordo com a equipe e as necessidades do projeto a ser desenvolvido. Dessa forma, inicialmente foram adaptadas algumas medidas dentro do scrum que pudesse se adequar a equipe, ao projeto e ao cronograma inicialmente pré-estabelecido.
+
+* **Daily Meeting:** As daily meetings acontecerão de forma online, tendo a possibilidade de nos dias de aula acontecerem logo após o final da aula.
+* **Kanban:** Devido a falta de espaço físico para a equipe, foi adotado o ZenHub que é integrado ao GitHub, para definição das issues e ter o controle do que cada um está fazendo.
+* **Pareamento:** O pareamento não será obrigatório. Será de forma opcional a cada sprint, dependendo somente da disponibilidade da dupla e das necessidades da sprint.
+* **Sprint:** Com o cronograma de atividades definido e visto o tempo que a equipe possui para entregar o produto, foram definidas que as sprints terão duração de 2 semanas
