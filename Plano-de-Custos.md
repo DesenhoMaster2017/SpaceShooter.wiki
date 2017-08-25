@@ -50,7 +50,7 @@ Na análise de custos relacionados aos recursos humanos, ele é igual ao tempo g
 
 O valor agregado representa o valor do trabalho desenvolvido, ou seja, o quanto o que foi feito agrega de valor para a entrega. 
 
-Ao analisar os custos de recursos humanos, podemos calcular esse custo como uma multiplicação das horas planejadas pela porcentagem (representada de 0 a 1) de conclusão de cada atividade.
+Ao analisar os custos de recursos humanos, podemos calcular esse custo como uma multiplicação das horas planejadas, pela porcentagem (representada de 0 a 1) de conclusão de cada atividade.
 
 ### Variação de custo (_Cost Variance_ - CV)
 
