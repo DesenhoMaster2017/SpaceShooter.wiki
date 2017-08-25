@@ -2,7 +2,7 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|19/08/2017|1.0|Criação do documento|Leonardo|
+|19/08/2017|1.0|Versão inicial do cronograma|Todos|
 
 ---
 ## Cronograma do Trabalho 1
