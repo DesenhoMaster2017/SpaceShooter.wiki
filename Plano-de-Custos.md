@@ -11,6 +11,13 @@ Com base neste documento, é realizado o [[acompanhamento dos custos]], acessív
 
 ## Definições de Custos
 
+Neste projeto, os custos do projeto, basicamente, se resumem aos gastos com os estudantes da disciplina desempenhando o papel de engenheiros de software, tendo em vista que a Universidade fornece local para reuniões e acesso a Internet.
+
+De acordo com o relatório de gestão da Universidade [1], publicado no ano de 2016, o custo médio, por hora, de cada integrante da equipe, todos sendo alunos de Engenharia de Software, lotados no Campus Gama, é de R$26,04. 
+O tempo estimado de trabalho para cada componente da equipe é de 6 horas semanais, distribuídos ao longo de cada semana.
+
+Estes valores serão utilizados como base para futuros cálculos.
+
 ## Sprints
 
 ## Métricas
