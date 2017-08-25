@@ -61,6 +61,6 @@ O Sucesso no uso do Scrum depende das pessoas se tornarem mais proficientes na v
 Por se tratar de uma metodologia ágil, o Scrum pode ser adaptado de acordo com a equipe e as necessidades do projeto a ser desenvolvido. Dessa forma, inicialmente foram adaptadas algumas medidas dentro do scrum que pudesse se adequar a equipe, ao projeto e ao cronograma inicialmente pré-estabelecido.
 
 * **Daily Meeting:** As daily meetings acontecerão de forma online, tendo a possibilidade de nos dias de aula acontecerem logo após o final da aula.
-* **Kanban:** Devido a falta de espaço físico para a equipe, foi adotado o ZenHub que é integrado ao GitHub, para definição das issues e ter o controle do que cada um está fazendo.
-* **Pareamento:** O pareamento não será obrigatório. Será de forma opcional a cada sprint, dependendo somente da disponibilidade da dupla e das necessidades da sprint.
-* **Sprint:** Com o cronograma de atividades definido e visto o tempo que a equipe possui para entregar o produto, foram definidas que as sprints terão duração de 2 semanas
+* **Kanban:** Devido a falta de espaço físico para a equipe, foi adotado o ZenHub que é integrado ao GitHub, para gerenciamento das issues e ter o controle do que cada um está fazendo.
+* **Pareamento:** O pareamento não será obrigatório. Será de forma opcional no início de cada sprint, dependendo somente da disponibilidade da dupla e das necessidades da sprint.
+* **Sprint:** Com o cronograma de atividades definido e visto o tempo que a equipe possui para entregar o produto, foram definidas que as sprints terão duração de 2 semanas, exceto sprints de ajustes.
