@@ -9,13 +9,12 @@ Inicialmente foi decidido que a equipe trabalharia com o desenvolvimento de jogo
 
 Para florescer a idéia foi realizado com todos os integrantes da equipe um brainstorming. Que é uma técnica ao qual tem o objetivo explorar a potencialidade criativa de um individuo ou de um grupo e obter resultados satisfatórios que contemplem a ideia de todos os envolvidos. E no brainstorming foram levantadas as seguintes idéias.   
 
-* Orientação vertical
-  
-* Personagem pode se mover no eixo x,y.
- 
-* Há mudança visual da nave para indicar o progresso do personagem.
+*Inspirado pelo jogo Strike Gunner: S.T.G
+  * Orientação vertical
+  * Personagem pode se mover no eixo x,y.
+  * Há mudança visual da nave para indicar o progresso do personagem.
 
-* Tem o sistema de mudar de armas.
+* Tem o sistema de mudar de armas inspirado pelos jogos Strike Gunner: S.T.G e Aero Fighters.
   * Ao passar de nível e matar o chefe o personagem ganha outra arma
   * Ao matar um inimigo em especial. 
   * As armas terão sistema de nível. O nível vai aumentar ao pegar upgrades.
@@ -60,4 +59,3 @@ Para florescer a idéia foi realizado com todos os integrantes da equipe um brai
   * Plataforma: PC
   * Biblioteca: Jplay
  
-
