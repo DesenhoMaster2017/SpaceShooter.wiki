@@ -1,6 +1,6 @@
 # [Home](Home)
 
-- [[Game Design Document]]
+- [[_Game Design Document_]]
 - [[Escolha metodológica]]
 - [[Cronograma]]
 
