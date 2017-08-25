@@ -1,6 +1,6 @@
 ### Histórico de Revisões
 
-| Data | Versão | Descrição | Autor(es) |
+| Data | Versão | Descrição | Leonardo |
 |:----:|:------:|:---------:|:-----:|
 |19/08/2017|1.0|Versão inicial do cronograma|Todos|
 
