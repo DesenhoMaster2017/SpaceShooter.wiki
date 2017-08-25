@@ -120,7 +120,7 @@ Um inimigo maligno ameaça dominar todo o universo e a única pessoa que pode pa
 
 O ano era 2152. Nas bordas do universo, a Legião Livre desenvolveu uma arma como nenhuma outra vista antes. Com fome de destruição, seu exército corta o espaço na velocidade da luz e a última célula de resistência se encontra aqui, no oitavo planeta do sistema Únbio, Mespian.
 
-No palácio da capital, os generais do planeta acabaram de decidir que um ataque preventivo é a única esperança do planeta de sobreviver à Legião. Mas quem se atreveria a encarar tamanha ameaça? Só um nome foi mencionado durante a reunião: Ada Wings, conhecida por ser a piloto de caça mais habilidosa, uma lenda do sistema XGH-240.Contactada, Ada não hesitou em se prontificar a salvar o universo da destruição iminente, mas ela precisaria se preparar. Sua antiga nave Milene Falcon, estava parada há uma década e precisaria de consertos.
+No palácio da capital, os generais do planeta acabaram de decidir que um ataque preventivo é a única esperança do planeta de sobreviver à Legião. Mas quem se atreveria a encarar tamanha ameaça? Só um nome foi mencionado durante a reunião: Ada Wings, conhecida por ser a piloto de caça mais habilidosa, uma lenda do sistema XGH-240. Contactada, Ada não hesitou em se prontificar a salvar o universo da destruição iminente, mas ela precisaria se preparar. Sua antiga nave Milene Falcon, estava parada há uma década e precisaria de consertos.
 
 O Governo estimou que os inimigos chegariam à constelação de Cascata em dois anos. O tempo disponível não era suficiente para finalizá-la: algumas partes teriam que ser obtidas durante a batalha. Para isso, Ada convocou seu antigo parceiro, e amigo de longa data, Jack Junkyard para preparar sua nave durante a aventura.
 
