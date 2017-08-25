@@ -50,7 +50,7 @@ O Scrum prescreve 4 eventos formais dentro dos limites da Sprint:
 
 **9. Ambiente inovador:** O ambiente é inovador pois os 3 pilares do Scrum: transparência, inspeção e adaptação forma um ciclo vicioso sendo a chave para a inovação. 
 
-E observando esses aspectos, percebe-se que a chance de revisitar o processo e ajustá-lo a cada sprint dá uma vantagem muito grande frente às metodologias tradicionais: a vantagem de poder errar, aprender com esse erro e corrigir rápido. 
+Observando esses aspectos, percebe-se que a chance de revisitar o processo e ajustá-lo a cada sprint dá uma vantagem muito grande frente às metodologias tradicionais: a vantagem de poder errar, aprender com esse erro e corrigir rápido. 
 
 ## Valores do Scrum
 Quando os valores de comprometimento, coragem, foco, transparência e respeito são assumidos e vividos pelo Time Scrum, os pilares do Scrum de transparência, inspeção e adaptação tornam-se vivos e constroem a confiança para todos. Os membros do Time Scrum aprendem e exploram estes valores à medida que trabalham com os eventos, papéis e artefatos do Scrum.
