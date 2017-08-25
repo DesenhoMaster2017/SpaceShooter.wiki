@@ -1,3 +1,7 @@
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|19/08/2017|1.0|Versão inicial do documento|Todos|
+
 # Double Wings: GammaDust
 
 </b>
