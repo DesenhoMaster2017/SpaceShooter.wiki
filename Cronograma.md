@@ -1,3 +1,10 @@
+### Histórico de Revisões
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|19/08/2017|1.0|Criação do documento|Leonardo|
+
+---
 ## Cronograma do Trabalho 1
 
 | Descrição          | Datas |
