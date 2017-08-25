@@ -34,9 +34,9 @@ Exemplos de sistemas são:
 
 ### Modelo de monetização
 
-O jogo será gratuito e distribuído na plataforma itch.io. Essa é uma plataforma aberta focada em jogos independentes produzidos por produtores independentes (ITCH CORP, 2017). Todas as compras no itch.io obedecem o sistema de "pague o quanto quiser", isso quer dizer que o preço mínimo pode ser definido como zero mas o cliente pode escolher ajudar o produtor fazendo uma doação.
+O jogo será gratuito e distribuído na plataforma [itch.io](https://itch.io). Essa é uma plataforma aberta focada em jogos independentes produzidos por produtores independentes[1]. Todas as compras no itch.io obedecem o sistema de "pague o quanto quiser", isso quer dizer que o preço mínimo pode ser definido como zero mas o cliente pode escolher ajudar o produtor fazendo uma doação.
 
- Existe um modelo de compartilhamento de lucros onde o produtor pode compartilhar uma porcentagem dos seus lucros (0%, 10% ou 30%) com o itch.io.
+ Existe um modelo de compartilhamento de lucros onde o produtor pode compartilhar uma porcentagem dos seus lucros (0%, 10% ou 30%) com o [itch.io](https://itch.io).
 
 ### Influências
 
