@@ -275,6 +275,7 @@ Utilização: Ao enfrentar o Boss da fase 1
 Descrição: Música utilizada para referenciar a presença do Boss, com o intuito de destacar o perigo existente no momento e também evidenciar que se trata de um momento crucial daquela fase.
 Utilização: Ao enfrentar o Boss da fase 2
 
+***
 
 ### Créditos
 
@@ -282,7 +283,7 @@ Template criado por:
 * Alec Markarian
 * Benjamin Stanley
 
-## Referências
+### Referências
 
 GAMEFABRIQUE. Strike Gunner: S.T.G. Disponível em: &lt;https://gamefabrique.com/games/strike-gunner/&gt;. Acesso em: 23 ago. 2017.
 
