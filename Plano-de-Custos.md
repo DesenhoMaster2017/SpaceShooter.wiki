@@ -16,7 +16,7 @@ Neste projeto, os custos do projeto, basicamente, se resumem aos gastos com os e
 De acordo com o relatório de gestão da Universidade [1], publicado no ano de 2016, o custo médio, por hora, de cada integrante da equipe, todos sendo alunos de Engenharia de Software, lotados no Campus Gama, é de R$26,04. 
 O tempo estimado de trabalho para cada componente da equipe é de 6 horas semanais, distribuídos ao longo de cada semana, exceto fins de semana.
 
-Estes valores serão utilizados como base para futuros cálculos.
+Estes valores serão utilizados como base para futuros cálculos, estes que utilizarão as seguintes métricas e índices de desempenho [2].
 
 ## Métricas
 
@@ -77,3 +77,5 @@ O índice de desempenho de prazo é calculado pela razão entre o valor agregado
 ### Referências
 
 [1] http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675
+
+[2] https://www.scrumalliance.org/community/articles/2013/september/agile-project-cost-management-general-practices
