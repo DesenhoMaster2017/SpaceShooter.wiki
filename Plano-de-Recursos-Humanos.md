@@ -1,14 +1,15 @@
 | Data | Versão | Descrição | Autor(es) |
 |:----:|:------:|:---------:|:-----:|
 |25/08/2017|1.0|Criação do documento|Vinicius|
+|25/08/2017|1.1|Refinamentos|Leonardo|
 
 ## Objetivos
 Estabelecer o plano de recursos humanos que será utilizado durante o processo de desenvolvimento do projeto, de forma que sejam bem alocados, assim atingindo os objetivos do projeto. 
 
 ## Origem dos recursos
-O projeto é formado por oito integrantes que atuarão tanto na parte de desenvolvimento quanto na gestão.
+O projeto é formado por oito integrantes que atuarão no papel de engenheiro de software, assim participando tanto da parte de desenvolvimento quanto na de gestão.
 
-##  Equipe 
+## Equipe 
 * Halê Valente
 * Isaac Borges
 * Kleber Moreira
