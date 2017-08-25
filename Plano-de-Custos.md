@@ -78,4 +78,4 @@ O índice de desempenho de prazo é calculado pela razão entre o valor agregado
 
 [1] http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675
 
-[2] https://www.scrumalliance.org/community/articles/2013/september/agile-project-cost-management-general-practices
+[2] https://anaiscbc.emnuvens.com.br/anais/article/viewFile/538/538
