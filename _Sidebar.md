@@ -2,11 +2,11 @@
 
 - [[Game Design Document]]
 
-## Gestão
+## Gestão do projeto
 
 - [[Cronograma]]
 - [[Escolha metodológica]]
-- [[Gerenciamento do projeto]]
+- [[Planos de gestão]]
 
 ## Elicitação
 
