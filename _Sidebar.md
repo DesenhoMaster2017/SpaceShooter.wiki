@@ -20,15 +20,17 @@
 
 ## Análise
 
-- Planos de gerenciamento
-    - [[Comunicação]]
-    - [[Configuração de software]]
-    - [[Custo]]
-    - [[Projeto]]
-    - [[Recursos Humanos]]
-    - [[Risco]]
+- Gerenciamento do projeto
+    - [[Integração]]
+    - [[Escopo]]
     - [[Tempo]]
-    - [[Verificação e Validação]]
+    - [[Custos]]
+    - [[Qualidade]]
+    - [[Recursos Humanos]]
+    - [[Comunicações]]
+    - [[Riscos]]
+    - [[Aquisições]]
+    - [[Partes interessadas]]
 
 ## Desenvolvimento
 
