@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 |:----:|:------:|:---------:|:-----:|
 |19/08/2017|1.0|Criação do documento|Todos|
+|25/08/2017|1.1|Rastreamento das ideias|Lucas Pereira e Halê|
 
 ---
 Inicialmente foi decidido que a equipe trabalharia com o desenvolvimento de jogos, tendo como forte inspiração o jogo Space Shooter. O Space Shooter é um jogo ao qual uma nave vai percorrendo o universo e derrotando adversários até chegar ao chefe da fase e vence-lo. Utilizando dessa forma mecanismos de tiro acoplado na nave para derrotar os seus inimigos. 
