@@ -20,7 +20,7 @@
 
 ## Análise
 
-- [[Planos de gerenciamento]]
+- [[Plano de gerenciamento de riscos]]
 
 ## Desenvolvimento
 
