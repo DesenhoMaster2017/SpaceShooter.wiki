@@ -1,3 +1,10 @@
+### Histórico de Revisões
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|19/08/2017|1.0|Criação do documento|Todos|
+
+---
 Inicialmente foi decidido que a equipe trabalharia com o desenvolvimento de jogos, tendo como forte inspiração o jogo Space Shooter. O Space Shooter é um jogo ao qual uma nave vai percorrendo o universo e derrotando adversários até chegar ao chefe da fase e vence-lo. Utilizando dessa forma mecanismos de tiro acoplado na nave para derrotar os seus inimigos. 
 
 Para florescer a idéia foi realizado com todos os integrantes da equipe um brainstorming. Que é uma técnica ao qual tem o objetivo explorar a potencialidade criativa de um individuo ou de um grupo e obter resultados satisfatórios que contemplem a ideia de todos os envolvidos. E no brainstorming foram levantadas as seguintes idéias.   
