@@ -1,5 +1,7 @@
 # Double Wings: GammaDust
 
+</b>
+Template de GDD Desenvolvido por Benjamin Stanley, em colaboração com a comunidade Unity de desenvolvimento de jogos.
 
 ## _Overview_
 
