@@ -7,7 +7,7 @@
 - [[Cronograma]]
 - [[Escolha metodológica]]
 - [[Planos de gestão]]
-- [[Custos do projeto]]
+- [[Acompanhamento dos custos]]
 
 ## Elicitação
 
