@@ -30,3 +30,33 @@ O processo de gerenciamento de riscos dá a visão do que será realizado com re
 * **Monitorar:** Consiste em controlar os riscos durante o projeto, avaliando as suas causas. Uma prática que pode ser adotada nesta atividade é atribuir pessoas responsáveis por realizar o monitoramento.
 
 ---
+
+### 3. Categoria dos Riscos
+
+---
+
+### 4. Definições de Probabilidade, Impacto dos Riscos e Matriz de Probabilidade e Impacto
+
+**4.1 Probabilidade**
+
+**4.2 Impacto**
+
+**4.3 Matriz de Probabilidade e Impacto**
+
+**4.4 Prioridade**
+
+---
+
+### 5. Registro dos Riscos
+
+**5.1 Riscos Negativos**
+
+**5.2 Riscos Positivos**
+
+---
+
+### 6. Análise e respostas aos riscos
+
+**6.1 Riscos Negativos**
+
+**6.2 Riscos Positivos**
