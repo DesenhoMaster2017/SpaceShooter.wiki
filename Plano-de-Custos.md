@@ -64,7 +64,7 @@ O índice de desempenho de custo é calculado pela razão entre o valor agregado
 
     CPI = EV / AC
 
-### Índice de Desempenho de Prazo (_Schedule Performance Index_ - SPI)
+### Índice de desempenho de prazo (_Schedule Performance Index_ - SPI)
 
 O índice de desempenho de prazo representa o percentual que progredimos com relação ao planejado. Um valor maior que 1 é favorável.
 
