@@ -110,3 +110,144 @@ O objetivo de desenvolvimento desse jogo não é mercadológico. O objetivo é p
 - Gratuito
 
 Sem fins lucrativos.
+
+## Story and Gameplay
+
+### Story (Brief)
+
+Um inimigo maligno ameaça dominar todo o universo e a única pessoa que pode pará-la é a grande piloto Ada Wings. Juntamente com seu parceiro Jack Junkyard, eles enfrentarão com coragem os maiores perigos conhecidos para tentar salvar o universo.
+
+### Story (Detailed)
+
+O ano era 2152. Nas bordas do universo, a Legião Livre desenvolveu uma arma como nenhuma outra vista antes. Com fome de destruição, seu exército corta o espaço na velocidade da luz e a última célula de resistência se encontra aqui, no oitavo planeta do sistema Únbio, Mespian.
+
+No palácio da capital, os generais do planeta acabaram de decidir que um ataque preventivo é a única esperança do planeta de sobreviver à Legião. Mas quem se atreveria a encarar tamanha ameaça? Só um nome foi mencionado durante a reunião: Ada Wings, conhecida por ser a piloto de caça mais habilidosa, uma lenda do sistema XGH-240.Contactada, Ada não hesitou em se prontificar a salvar o universo da destruição iminente, mas ela precisaria se preparar. Sua antiga nave Milene Falcon, estava parada há uma década e precisaria de consertos.
+
+O Governo estimou que os inimigos chegariam à constelação de Cascata em dois anos. O tempo disponível não era suficiente para finalizá-la: algumas partes teriam que ser obtidas durante a batalha. Para isso, Ada convocou seu antigo parceiro, e amigo de longa data, Jack Junkyard para preparar sua nave durante a aventura.
+
+Agora o ano é 2154. Uma fenda espacial colossal apita em todos radares da do sistema. Ela está pronta para se abrir em um horizonte de eventos, aquele que trará o horror e a destruição da Legião Livre.
+
+A hora chegou, o lançamento será em 5 dias e com ele virá o início da  missão que determinará o destino do universo: operação “GammaDust”.
+
+
+### Gameplay (Brief)
+
+O jogador controlará a nave Milene Falcon, tentando se desvencilhar das ameaças iminentes e tentando destruir seus inimigos. Reflexos rápidos e boas tomadas de decisão serão necessária para acumular o máximo de recursos e alcançar seus objetivos.
+
+### Gameplay (Detailed)
+
+HUD:
+
+1. Orientação vertical; 
+2. Placar de pontuação localizado na lateral superior esquerda; 
+3. Indicador de “vidas” localizado na lateral esquerda esquerda; 
+4. Indicador de nível de campo de força localizado na lateral inferior direita da tela; 
+5. Nível da arma e progresso de aprimoramentos localizado na lateral direita. 
+  
+
+Player:
+
+  
+
+Movimentação
+
+1. A nave poderá se movimentar nos eixos vertical e horizontal; 
+  
+
+Campo de força, Vida e Resistência
+
+1. O campo de força perde durabilidade do escudo ao ser atingido. Ele se recupera lentamente com o passar do tempo; 
+2. A durabilidade é exibida em porcentagem (0%~100%); 
+3. Após o campo ser destruído, ele demorará 7 segundos para ser reiniciado e qualquer dano à nave durante este período resultará em sua destruição. 
+4. Cada destruição custará uma vida, sendo o jogador limitado a três vidas totais durante todo o jogo. 
+5. Após perder todas as vidas, o jogador é retirado da fase. 
+6. O jogador possui uma ficha de continuação por jogada. Ao ser retirado da fase, o jogador tem a opção de continuar, caso ainda possua uma ficha de continuação. Caso não, ele receberá “Game Over”. 
+
+Colisão
+
+1. A nave do jogador pode colidir com naves inimigas. 
+2. Cada colisão com naves inimigas causará diferentes quantidades de dano ao campo de força, dependendo do tipo de nave inimiga. 
+  
+
+Arma
+
+1. A nave do jogador possui uma única arma 
+2. A arma evolui quando o jogador passa de nível 
+3. Cada evolução de arma irá melhorar o padrão de seus disparos (mais disparos, disparos mais fortes, etc) 
+  
+
+Experiência
+
+1. O jogador ganha experiência ao coletar itens especiais largados por determinados inimigos ao serem derrotados 
+2. Após coletar uma determinada quantidade de experiência, o jogador sobe de nível, assim, aprimorando sua arma. 
+  
+
+Controles
+
+1. As teclas de seta controlarão a movimentação da nave do jogador nos eixos x e y 
+2. A barra de espaço irá efetuar disparos da nave do jogador, ao ser pressionada. 
+3. A tecla esc irá pausa o jogo e abrir o menu de opções. 
+
+Geral:
+
+Pontos
+
+1. Cada inimigo derrotado acumulará uma determinada quantidade de pontos para o jogador. 
+2. Cada tipo de inimigo pode acumular uma quantidade diferente de pontos 
+3. Coletar itens também acumulará pontos 
+  
+
+Fases
+
+1. Haverá uma quantidade determinada de fases distintas 
+2. Haverá um boss ao final de cada fase 
+3. As fases são emendadas umas às outras (ao fim de uma, já começa outra) 
+  
+
+Inimigos
+
+1. Cada tipo de inimigo terá uma resistência diferente, ou seja, resistirá a uma quantidade diferente de disparos do jogador 
+2. Inimigos podem disparar diferentes tipos de projéteis. 
+3. Cada tipo de projétil causa uma quantidade distinta de dano ao jogador, em relação a outros tipos. 
+4. Inimigos são gerados em posições e momentos pré-determinados em cada fase. 
+  
+
+Boss
+
+1. Haverá um boss ao final de cada fase. 
+2. O boss tem mais resistência e é mais perigoso que os inimigos comuns. 
+3. O estado de vida do boss será mostrado visualmente em seu sprite.
+
+## 
+
+License 
+
+If you use this in any of your games. Give credit in the GDD (this document) to Alec Markarian and Benjamin Stanley. We did work so you don’t have to.   
+
+  
+
+Feel free to Modify, redistribute but not sell this document.
+
+  
+  
+
+TL;DR - Keep the credits section of this document intact and we are good and do not sell it.
+
+## Referências
+
+## 
+
+  
+
+GAMEFABRIQUE. Strike Gunner: S.T.G. Disponível em: &lt;https://gamefabrique.com/games/strike-gunner/&gt;. Acesso em: 23 ago. 2017.
+
+  
+
+GAMEFAQS. Aero Fighters: Challenging and fun at the same time. 2005. Disponível em: &lt;https://www.gamefaqs.com/snes/588188-aero-fighters/reviews/91201&gt;. Acesso em: 23 ago. 2017.
+
+  
+
+PATTERSON, Blake. Cave Raises the Bar with Stunning Shooter 'Espgaluda II'. 2010. Disponível em: &lt;http://toucharcade.com/2010/04/11/cave-raises-the-bar-with-stunning-shooter-espgaluda-ii/&gt;. Acesso em: 22 ago. 2017.
+
+  
+ITCH CORP. About itch.io. Disponível em: &lt;https://itch.io/docs/general/about&gt;. Acesso em: 24 ago. 2017.
