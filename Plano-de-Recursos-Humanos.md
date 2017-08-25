@@ -19,7 +19,7 @@ O projeto é formado por oito integrantes que atuarão tanto na parte de desenvo
 * Vinicius Borges
 
 ## Treinamentos
-Como a equipe não tem muito conhecimento na linguagem Java e não existe tempo sobrando realizações de treinamento, a equipe optou por programar em pares nas sprints iniciais, para poder nivelar o conhecimento da equipe.
+Como nem toda a equipe possui proefiência na linguagem Java e o tempo para realizações de treinamento é limitado, a equipe optou por programar em pares nas sprints iniciais, com o intuito de nivelar o conhecimento da equipe.
 
 ## Acompanhamento da equipe
 Como estaremos realizando _daily meetings_, nesses escontros estaremos abordando o que deve ser melhorado e objetivos de curto prazo.
