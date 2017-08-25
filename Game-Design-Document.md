@@ -145,7 +145,7 @@ O jogador controlará a nave Milene Falcon, tentando se desvencilhar das ameaça
 
 1. Orientação vertical; 
 2. Placar de pontuação localizado na lateral superior esquerda; 
-3. Indicador de “vidas” localizado na lateral esquerda esquerda; 
+3. Indicador de “vidas” localizado na lateral inferior esquerda; 
 4. Indicador de nível de campo de força localizado na lateral inferior direita da tela; 
 5. Nível da arma e progresso de aprimoramentos localizado na lateral direita. 
   
