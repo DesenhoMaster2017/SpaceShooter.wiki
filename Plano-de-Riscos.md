@@ -42,7 +42,17 @@ O processo de gerenciamento de riscos dá a visão do que será realizado com re
 
 ### 4. Definições de Probabilidade, Impacto dos Riscos e Matriz de Probabilidade e Impacto
 
+Para que seja possível qualificar os riscos é necessário definir critérios de probabilidade e impacto em diferentes níveis. Os pesos estipulados em cada um auxiliam na confecção da matriz de probabilidade e impacto.
+
 **4.1 Probabilidade**
+
+Probabilidade (P) | Intervalo | Peso
+-------|-----|-----|
+Muito Baixa | 0 <= P <=20% | 1
+Baixa | 20% < P <= 40% | 2
+Moderada | 40% < P <= 60% | 3
+Alta | 60% < P <= 80% | 4
+Muito Alta | 80% < P <= 100% | 5
 
 **4.2 Impacto**
 
