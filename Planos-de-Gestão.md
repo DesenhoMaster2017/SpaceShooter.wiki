@@ -21,7 +21,7 @@ Após a seleção dos planos a serem desenvolvidos, os seguintes planos foram de
 - [[Plano de Comunicações]]
 - [[Plano de Riscos]]
 - [[Plano de Aquisições]]
-- [[Plano de Partes interessadas]]
+- [[Plano de Partes Interessadas]]
 
 ***
 
