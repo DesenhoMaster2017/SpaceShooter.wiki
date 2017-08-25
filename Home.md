@@ -3,7 +3,7 @@ Double Wings: GammaDust é um jogo do gênero shoot'em up onde o jogador control
 
 
 ## Equipe do projeto
-| Nome | Github |
+| Nome | GitHub |
 | ----- | ----- |
 | Halê Valente | [@halevalente](https://github.com/halevalente)|
 | Isaac Borges | [@isaacborges](https://github.com/isaacborges)|
