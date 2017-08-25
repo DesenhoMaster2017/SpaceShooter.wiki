@@ -12,16 +12,16 @@ Entretanto, tendo em vista o escopo do projeto desenvolvido, nem todos os tipos 
 
 Após a seleção dos planos a serem desenvolvidos, os seguintes planos foram desenvolvidos pela equipe:
 
-- [[Integração]]
-- [[Escopo]]
-- [[Tempo]]
-- [[Custos]]
-- [[Qualidade]]
-- [[Recursos Humanos]]
-- [[Comunicações]]
-- [[Riscos]]
-- [[Aquisições]]
-- [[Partes interessadas]]
+- [[Plano de Integração]]
+- [[Plano de Escopo]]
+- [[Plano de Tempo]]
+- [[Plano de Custos]]
+- [[Plano de Qualidade]]
+- [[Plano de Recursos Humanos]]
+- [[Plano de Comunicações]]
+- [[Plano de Riscos]]
+- [[Plano de Aquisições]]
+- [[Plano de Partes interessadas]]
 
 ***
 
