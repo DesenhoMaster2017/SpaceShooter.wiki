@@ -1,3 +1,7 @@
+| Data | Versão | Descrição | Autor(es) |
+|:----:|:------:|:---------:|:-----:|
+|25/08/2017|1.0|Análise do PMBOK e seleção dos planos|Leonardo|
+
 ## Gestão do projeto
 
 Para o controle e gestão do projeto, foram desenvolvidos planos de gestão, estes por sua vez, influenciados pelo conteúdo do Guia PMBOK [1].
