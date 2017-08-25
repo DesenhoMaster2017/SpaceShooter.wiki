@@ -1,4 +1,4 @@
-# [Home](Home)
+# [Artefatos do projeto](Home)
 
 - [[Game Design Document]]
 
