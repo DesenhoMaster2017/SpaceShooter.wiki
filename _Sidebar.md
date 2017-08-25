@@ -1,8 +1,12 @@
 # [Home](Home)
 
 - [[Game Design Document]]
-- [[Escolha metodológica]]
+
+## Gestão
+
 - [[Cronograma]]
+- [[Escolha metodológica]]
+- [[Gerenciamento do projeto]]
 
 ## Elicitação
 
@@ -17,20 +21,6 @@
 - [[Diagramas de sequência]]
 - [[i*]]
 - [[NFR Framework]]
-
-## Análise
-
-- Gerenciamento do projeto
-    - [[Integração]]
-    - [[Escopo]]
-    - [[Tempo]]
-    - [[Custos]]
-    - [[Qualidade]]
-    - [[Recursos Humanos]]
-    - [[Comunicações]]
-    - [[Riscos]]
-    - [[Aquisições]]
-    - [[Partes interessadas]]
 
 ## Desenvolvimento
 
