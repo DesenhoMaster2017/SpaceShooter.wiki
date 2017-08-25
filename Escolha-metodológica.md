@@ -2,7 +2,7 @@
 
 | Data | Versão | Descrição | Autor(es) |
 |:----:|:------:|:---------:|:-----:|
-|19/08/2017|1.0|Criação do documento|Isaac e Kleber|
+|19/08/2017|1.0|Versão inicial|Isaac e Kleber|
 
 ---
 
