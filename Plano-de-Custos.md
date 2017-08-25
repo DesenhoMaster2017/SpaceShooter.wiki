@@ -38,7 +38,7 @@ assim, por semana trabalhada, o valor total será de:
 
 O valor planejado é uma maneira de estimar o quanto será gasto em determinado intervalo de tempo do projeto. 
 
-Por exemplo, o valor Planejado relacionado aos gastos com Recursos Humanos, está diretamente associado ao tempo planejado para a execução de cada uma das tarefas multiplicado pelo custo do trabalho-hora dos integrantes do grupo.
+Por exemplo, o valor planejado relacionado aos gastos com Recursos Humanos, está diretamente associado ao tempo planejado para a execução de cada uma das tarefas multiplicado pelo custo do trabalho-hora dos integrantes do grupo.
 
 ### Custo real (_Actual Cost_ - AC)
 
