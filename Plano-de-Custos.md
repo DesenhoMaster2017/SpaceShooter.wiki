@@ -14,11 +14,19 @@ Com base neste documento, é realizado o [[acompanhamento dos custos]], acessív
 Neste projeto, os custos do projeto, basicamente, se resumem aos gastos com os estudantes da disciplina desempenhando o papel de engenheiros de software, tendo em vista que a Universidade fornece local para reuniões e acesso a Internet.
 
 De acordo com o relatório de gestão da Universidade [1], publicado no ano de 2016, o custo médio, por hora, de cada integrante da equipe, todos sendo alunos de Engenharia de Software, lotados no Campus Gama, é de R$26,04. 
-O tempo estimado de trabalho para cada componente da equipe é de 6 horas semanais, distribuídos ao longo de cada semana.
+O tempo estimado de trabalho para cada componente da equipe é de 6 horas semanais, distribuídos ao longo de cada semana, exceto fins de semana.
 
 Estes valores serão utilizados como base para futuros cálculos.
 
-## Sprints
+## Custo semanal
+
+Com base nos valores já definidos, para realizar o cálculo do valor de cada semana de trabalho, será necessário saber:
+- A quantidade de horas de cada integrante da equipe
+- A quantidade de integrantes ativos
+
+De tal modo, o custo semanal será:
+    
+    6 (horas) * 26,04 (custo por hora) * 8 (integrantes), assim totalizando = R$1249,92 por cada semana trabalhada.
 
 ## Métricas
 
