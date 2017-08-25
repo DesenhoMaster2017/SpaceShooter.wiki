@@ -33,6 +33,11 @@ O processo de gerenciamento de riscos dá a visão do que será realizado com re
 
 ### 3. Categoria dos Riscos
 
+* **Técnico:** Requisitos, Tecnologia, Confiabilidade, Usabilidade, Desempenho, Qualidade.
+* **Externo:** Políticas, Infraestrutura, Condições climáticas.
+* **Organizacional:** Dependências do projeto.
+* **Gerencial:** Planejamento, Controle.
+
 ---
 
 ### 4. Definições de Probabilidade, Impacto dos Riscos e Matriz de Probabilidade e Impacto
