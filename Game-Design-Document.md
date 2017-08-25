@@ -48,7 +48,7 @@ O jogo será gratuito e distribuído na plataforma itch.io. Essa é uma platafor
 
 - Influências:
 
-- Esse jogo é a maior influência por causa de sua mecânica onde o personagem controlado se encontra na parte de baixo da tela e pode atirar contra inimigos que aparecem em sequências variadas e atiram contra o jogador (conhecido como gênero shoot em up). 
+- Esse jogo é a maior influência por causa de sua mecânica onde o personagem controlado se encontra na parte de baixo da tela e pode atirar contra inimigos que aparecem em sequências variadas e atiram contra o jogador (conhecido como gênero *shoot em up*). 
 
 - Possibilidade do jogador trocar entre armas, o que possibilita uma variedade de estratégias diferentes.
 
