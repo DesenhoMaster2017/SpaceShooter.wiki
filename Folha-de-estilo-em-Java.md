@@ -140,7 +140,7 @@ Try {
    System.out.println("The initial phrase is null, so as to solve the problem, it was assigned a default value. 
 
 ");		
-        frase = "empty phrase";
+        phrase = "empty phrase";
 
 	newPhrase = phrase.toUpperCase();
 }
