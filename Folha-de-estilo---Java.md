@@ -22,48 +22,46 @@
 3) Use of parentheses:
 * It must be used on the following cases:
   *  Conditionals:
-    * if (valueTotal == valueMonth && valueMonth == valueDay)
+  * * if (valueTotal == valueMonth && valueMonth == valueDay)
   *  Functions:
-    * void rankingEnade(int value)
+  * * void rankingEnade(int value)
 
 4) Use of braces:
-It must open the keys on the below line:
-1. Conditionals:
-Example:
-    if (valueTotal == valueMonth and valueMonth == valueDay) {
+* It must open the keys on the below line:
+  * Conditionals:
+  * Example:
+  if (valueTotal == valueMonth and valueMonth == valueDay) {
       // Do Something
-    }
-2. In Functions:
-Example:
-
+      }
+* In Functions:
+  * Example:
     float calculatesProfit(int days) {
       // Do Something Else
     }
-3. In Classes:
-Example:
+* In Classes:
+   * Example:
     class SchoolEnade {
       // To Do
     }
 
 5) Line​ ​Length and Identation
-Avoid lines longer than 80 characters. When a statement won't fill in a single line, it may be necessary to break it
-Indent with 4 spaces — pick one and stick with it. Be consistent. Do not indent with the TAB key — your indents will generally be way too wide.
-Example:
-if ( personAge < 18 && // There is more than 80 characters here 
+* Avoid lines longer than 80 characters. When a statement won't fill in a single line, it may be necessary to break it;
+* Indent with 4 spaces — pick one and stick with it. Be consistent. Do not indent with the TAB key — your indents will generally be way too wide.
+* Example:
+* * if ( personAge < 18 && // There is more than 80 characters here 
     personVip == NULL ) 
 6) Spacing :
-It must be put a blank (' ') on the following cases:
-1. Conditionals (after if and between the variables):
-Example:    
-if (schoolBase > schoolCompare)
-2. Functions (between the parameters):
-Example:
-cleanFields(allFields, personEnterprise)
-3. When you use the character ‘&’ to indicate parameter passing by reference, it must be put ‘&’ along with the variable name:
-Example:   
- void schoolDepartmentRanking(int &referenceVariable)
-
-4. Comment:
+* It must be put a blank (' ') on the following cases:
+* Conditionals (after if and between the variables):
+* Example:    
+* * if (schoolBase > schoolCompare)
+* Functions (between the parameters):
+  * Example:
+  cleanFields(allFields, personEnterprise)
+*  When you use the character ‘&’ to indicate parameter passing by reference, it must be put ‘&’ along with the variable name:
+   * Example:   
+void schoolDepartmentRanking(int &referenceVariable)
+   * Comment:
  1. One line comment:
 Example:
           // This method is responsible to calculate ENADE's grades
@@ -73,7 +71,7 @@ Example:
           /* This method is responsible to show ENADE's grades
            * with University's Name, University's City and
            * University's State */
-5. Math Operations:
+* Math Operations:
 Example:
  1. (valueMonth * amountMonth) / (quantityEmployees)
  2. (“The month value is” + valueMonth);
@@ -82,13 +80,13 @@ Example:
       strWarning = (“Type Again:”);
 
 7) Line break
-There should not be an extra line break between a function declaration and the begining of the code:
+* There should not be an extra line break between a function declaration and the begining of the code:
 Example:
       if(quantityProduct == quantityStorage) {
          // ToDo
       }
-There should be an extra line break between programming blocks:
-Example:
+* There should be an extra line break between programming blocks:
+  * Example:
       for(estado = 0; estado < numeroEstadosPais; estado = estado + 1) {
           // ToDo
       }
@@ -96,8 +94,8 @@ Example:
       for(escola = 0; escola < numeroEscolaEstado; escola = escola + 1) {
          // ToDo
       }
-There should be a line break between the parameters of the builders:
-Example:
+* There should be a line break between the parameters of the builders:
+  * Example:
       public Client(String name,
                     String cpf,
                     String telephone,
@@ -105,8 +103,8 @@ Example:
                     Address address) {
          // Constructor
       }
-There should be a line break after the header of a class
-Example:
+* There should be a line break after the header of a class
+  * Example:
     /**********************************************************
      * File: GestaoEmpresa.java
      * Purpose: Main menu of the program.
@@ -117,25 +115,27 @@ Example:
     }
 
 8) Comments:
-Comments begin with capital letter
-Use only // in comments to 1 line
-Example:
-// This is a simple comment.
-Comments with more than one line should start with / * and close with * / following the structure of the following example:
-Example:
+* Comments begin with capital letter
+* Use only // in comments to 1 line
+  * Example:
+    // This is a simple comment.
+* Comments with more than one line should start with / * and close with * / following the structure of the following example:
+   * Example:
       /* This function calculates the profit
        * of the month in the sales department */
 
 9) Header:
-Every file must have a header containing one line with the name of the file and another with the purpose of the file:
+* Every file must have a header containing one line with the name of the file and another with the purpose of the file:
+   * Example: 
        /************************************************
         * File: JuridicalClient.java
         * Purpose: JuridicalClient class implementation.
         *************************************************/
 
 10) Exception handling
-The exception handling follows the same pattern already presented here for indentation, braces, line breaks, and spacing.
-The catch will begin after a simple space in the same line to which the try key closes
+* The exception handling follows the same pattern already presented here for indentation, braces, line breaks, and spacing.
+* The catch will begin after a simple space in the same line to which the try key closes.
+  * Example: 
 Try {
 		newPhrase = phrase.toUpperCase();
 } catch(NullPointerException e) // CATCH OF THE POSSIBLE EXCEPTION. {
