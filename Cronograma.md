@@ -11,7 +11,12 @@
 |--------------------|-------|
 | Início do projeto  | 11/08 |
 | PC1                | 25/08 |
-| Início da Sprint 1 | 28/08 |
+| Definir Diagrama de Classes | 29/08 |
+| Definir Diagrama de Sequência | 29/08 |
+| Definir NFR | 29/08 | 
+| Início da Sprint 1 | 30/08 |
+| Diagrama i* | 01/09 |
+| Diagrama de Domínio | 01/09 |
 | PC2                | 04/09 | 
 | Fim da Sprint 1    | 08/09 | 
 | Início da Sprint 2 | 11/09 |
