@@ -62,19 +62,19 @@
    * Example:   
 void schoolDepartmentRanking(int &referenceVariable)
    * Comment:
- 1. One line comment:
+* One line comment:
 Example:
           // This method is responsible to calculate ENADE's grades
 
- 2. More than one line comment:
+* More than one line comment:
 Example:
           /* This method is responsible to show ENADE's grades
            * with University's Name, University's City and
            * University's State */
 * Math Operations:
 Example:
- 1. (valueMonth * amountMonth) / (quantityEmployees)
- 2. (“The month value is” + valueMonth);
+* (valueMonth * amountMonth) / (quantityEmployees)
+* (“The month value is” + valueMonth);
 It must not exist a blank character after parenthesis or double quotation mark:
 Example:
       strWarning = (“Type Again:”);
