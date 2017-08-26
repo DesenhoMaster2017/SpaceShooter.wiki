@@ -22,9 +22,11 @@
 | Início da Sprint 2 | 11/09 |
 | Fim da Sprint 2    | 22/09 |
 | Início da Sprint 3 | 25/09 |
+| Documentação dos Padrões de Projeto | 29/09 |
 | PC3                | 02/10 |
 | Fim da Sprint 3    | 06/10 |
 | Início da Sprint 4 | 09/10 |
 | Fim da Sprint 4    | 13/10 |
+| Finalizar apresentação final | 13/10 |
 | Fim do projeto     | 15/10 |
 | Apresentação       | 16/10 |
