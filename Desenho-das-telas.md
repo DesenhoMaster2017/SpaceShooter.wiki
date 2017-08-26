@@ -1,14 +1,14 @@
-[[images/nave1]]
+[[images/nave1.jpg]]
 Ideia inicial nave.
-[[images/tela5]]
+[[images/tela5.jpg]]
 Ideia interface.
-[[images/nave2]]
+[[images/nave2.jpg]]
 Ideia de naves.
-[[images/tela1]]
+[[images/tela1.jpg]]
 Testando tamanho da nave e interface em relação à tela.
-[[images/tela2]]
+[[images/tela2.jpg]]
 Testando tamanho da nave e interface em relação à tela.
-[[images/tela3]]
+[[images/tela3.jpg]]
 Testando tela completa de jogo.
-[[images/tela4]]
+[[images/tela4.jpg]]
 Testando tela completa de jogo. Com variação em interface.
