@@ -130,10 +130,17 @@ Example:
 * The catch will begin after a simple space in the same line to which the try key closes.
   * Example: 
 Try {
-		newPhrase = phrase.toUpperCase();
+
+    newPhrase = phrase.toUpperCase();
+
 } catch(NullPointerException e) // CATCH OF THE POSSIBLE EXCEPTION. {
+
 // Exception handling
-	System.out.println("The initial phrase is null, so as to solve the problem, it was assigned a default value. ");		
+
+   System.out.println("The initial phrase is null, so as to solve the problem, it was assigned a default value. 
+
+");		
         frase = "empty phrase";
-	novaFrase = frase.toUpperCase();
+
+	newPhrase = phrase.toUpperCase();
 }
