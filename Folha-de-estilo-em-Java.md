@@ -64,15 +64,6 @@
    * Example:   
 void schoolDepartmentRanking(int &referenceVariable)
    * Comment:
-* One line comment:
-Example:
-          // This method is responsible to calculate ENADE's grades
-
-* More than one line comment:
-Example:
-          /* This method is responsible to show ENADE's grades
-           * with University's Name, University's City and
-           * University's State */
 * Math Operations:
 Example:
 * (valueMonth * amountMonth) / (quantityEmployees)
