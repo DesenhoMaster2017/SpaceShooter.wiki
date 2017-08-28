@@ -2,8 +2,8 @@
 Every variable must have their names in english;
 Every branch, commit and issue must be written in english;
  The attribute, variable names must be written on CamelCase rule, with significant names:
-* Example:
-    `float thisIsAVariable;`
+* Example: float thisIsAVariable;
+
 The method names must be written on CamelCase rule, with significant names:
 * Example:
     void methodOne;
