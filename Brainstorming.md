@@ -41,7 +41,7 @@ Para amadurecer a idéia inicial de desenvolvimento que havia sido concebida, fo
 * Abater um inimigo em específico force aprimoramentos (Lucas Pereira);
 * A(s) arma(s) teria(m) um sistema de nível. O nível aumentaria ao recolher itens de aprimoramento. (Miguel)
 * O jogador terá vida limitada; (Isaac)
-* A nave teria um campo de força que se recupera com o tempo; (Leonardo)
+* A nave teria um campo de força que se recupera com o tempo; (Vinicius e Leonardo)
 * O campo de força terá um determinado número de vida; (Halê e Lucas Costa)
 * Cada tipo de colisão vai tirar uma quantidade diferente de dano; (Halê)
 * O nível de energia do campo ficará explícito por um medidor na interface do usuário e na aparência do campo; (Miguel e Leonardo);
