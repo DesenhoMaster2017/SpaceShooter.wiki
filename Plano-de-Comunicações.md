@@ -17,4 +17,10 @@ As ferramentas utilizadas para comunicação da equipe estão listadas abaixo co
 |Google Hangout| Principal meio de reunião não presencial |
 
 ### 4. Estratégia de Comunicação
+Como nosso meio de comunicação principal é o Telegram, especificamos nas daily meetings o que deve ser feito ao longo das sprints. E a partir dai, qualquer dúvida, ideias novas, problemas. São todos discutidos no telegram e dependendo da prioridade da questão é feito uma reunião não presencial via hangout.
+
 ### 5. Comunicação Interna
+| Atividade | Meio | Frequência | Horário | Local |
+|:---------:|:----:|:----------:|:-------:|:-----:|
+|Avisos|Telegram|Sob demanda|N/A|N/A|
+|Reuniões|Sala, Hangout|2 vezes na semana. Terça ou Quinta|18:00 ~ 21:00|Online, Sala i5 | 
