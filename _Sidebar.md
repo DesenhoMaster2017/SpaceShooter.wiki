@@ -23,6 +23,7 @@
 - [[Diagramas de sequência]]
 - [[i*]]
 - [[NFR Framework]]
+- [[Cenários]]
 
 ## Desenvolvimento
 
