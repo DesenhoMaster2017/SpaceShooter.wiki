@@ -23,7 +23,7 @@ O projeto é formado por oito integrantes que atuarão no papel de engenheiro de
 Como nem toda a equipe possui proefiência na linguagem Java e o tempo para realizações de treinamento é limitado, a equipe optou por programar em pares nas sprints iniciais, com o intuito de nivelar o conhecimento da equipe.
 
 ## Acompanhamento da equipe
-Como estaremos realizando _daily meetings_, nesses escontros estaremos abordando o que deve ser melhorado e objetivos de curto prazo.
+Como estaremos realizando _daily meetings_, nesses encontros estaremos abordando o que deve ser melhorado e objetivos de curto prazo.
 
 Para o acompanhamento dessas mudanças serão criadas _issues_ no GitHub, além de meios de comunicação como o Telegram e Google Drive.
 
