@@ -1,4 +1,4 @@
-### Names - attributes, variables, methods, class and constants
+# Names - attributes, variables, methods, class and constants
 Every variable must have their names in english;
 Every branch, commit and issue must be written in english;
  The attribute, variable names must be written on CamelCase rule, with significant names:
