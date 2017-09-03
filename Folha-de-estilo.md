@@ -24,7 +24,7 @@ Conditionals:
 if ( valueTotal == valueMonth && valueMonth == valueDay )
       Functions:
 void rankingEnade ( int value )
-### Use of braces:
+## Use of braces:
 It must open the braces with one blank space on the same line:
 Conditionals:
 Example:
@@ -41,13 +41,13 @@ Example:
                class SchoolEnade {
                     // To Do
                }
-### Line​ ​Length and Identation
+## Line​ ​Length and Identation
 Avoid lines longer than 120 characters. When a statement won't fill in a single line, it may be necessary to break it;
 Indent with 4 spaces — pick one and stick with it. Be consistent. Do not indent with the TAB key — your indents will generally be way too wide.
 Example:
 if ( personAge < 18 && // There is more than 80 characters here
                         personVip == NULL )
-### Spacing :
+## Spacing :
 It must be put a blank (' ') on the following cases:
 Conditionals (after if and between the variables):
 Example:
@@ -66,7 +66,7 @@ Example:
 It must not exist a blank character after parenthesis or double quotation mark:
 Example:
 strWarning = (“Type Again:”);
-### Line break
+## Line break
 There should not be an extra line break between a function declaration and the begining of the code:
 Example:
 if ( quantityProduct == quantityStorage ) {
@@ -91,7 +91,7 @@ Purpose: Main menu of the program.
 public class GestaoEmpresa {
 // Class declaration
 }
-### Comments:
+## Comments:
 Comments begin with capital letter
 Use only // in comments to one line
 Example:
@@ -100,14 +100,14 @@ Comments with more than one line should start with / * and close with * / follow
 Example:
 /* This function calculates the profit
 * of the month in the sales department */
-### Header:
+## Header:
 Every file must have a header containing one line with the name of the file and another with the purpose of the file:
 * Example:
 /************************************************
 * File: JuridicalClient.java
 * Purpose: JuridicalClient class implementation.
 *************************************************/
-### Exception handling
+## Exception handling
 The exception handling follows the same pattern already presented here for conditional if:.
 The catch will begin after a simple space in the same line to which the try key closes.
 Example:
@@ -119,4 +119,3 @@ Try {
     phrase = "empty phrase";
     newPhrase = phrase.toUpperCase();
 }
-
