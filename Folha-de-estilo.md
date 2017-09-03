@@ -51,17 +51,17 @@ It must open the keys on the below line:
 
 
 ## Spacing:
-- It must be put a blank (' ') on the following cases:
-  #### Conditionals (after if and between the variables):
+It must be put a blank (' ') on the following cases:
+  * Conditionals (after if and between the variables):
 
           if (schoolBase > schoolCompare)
-  #### Functions (between the parameters):
+  * Functions (between the parameters):
 
           cleanFields(allFields, personEnterprise)
-  #### When you use the character ‘&’ to indicate parameter passing by reference, it must be put ‘&’ along with the variable name:
+  * When you use the character ‘&’ to indicate parameter passing by reference, it must be put ‘&’ along with the variable name:
 
           void schoolDepartmentRanking(int &referenceVariable)
-  #### Comment:
+  * Comment:
 
        One line comment:
 
@@ -73,23 +73,23 @@ It must open the keys on the below line:
                  * with University's Name, University's City and
                  * University's State */
 
-  #### Math Operations:
+  * Math Operations:
 
-       * (valueMonth * amountMonth) / (quantityEmployees)
-       * (“The month value is” + valueMonth);
+         (valueMonth * amountMonth) / (quantityEmployees)
+         (“The month value is” + valueMonth);
 
-- It must not exist a blank character after parenthesis or double quotation mark:
+It must not exist a blank character after parenthesis or double quotation mark:
 
             strWarning = (“Type Again:”);
 
 
 ### Line break
-- There should not be an extra line break between a function declaration and the begining of the code:
+There should not be an extra line break between a function declaration and the begining of the code:
 
             if(quantityProduct == quantityStorage) {
                // ToDo
             }
-- There should be an extra line break between programming blocks:
+There should be an extra line break between programming blocks:
 
             for(estado = 0; estado < numeroEstadosPais; estado = estado + 1) {
                 // ToDo
@@ -98,7 +98,7 @@ It must open the keys on the below line:
             for(escola = 0; escola < numeroEscolaEstado; escola = escola + 1) {
                // ToDo
             }
-- There should be a line break between the parameters of the builders:
+There should be a line break between the parameters of the builders:
 
             public Client(String name,
                           String cpf,
@@ -107,7 +107,7 @@ It must open the keys on the below line:
                           Address address) {
                // Constructor
             }
-- There should be a line break after the header of a class
+There should be a line break after the header of a class
 
           /**********************************************************
            * File: GestaoEmpresa.java
@@ -119,21 +119,19 @@ It must open the keys on the below line:
           }
 
 
-***
 
 ### Comments:
-- Every function must have an explanatory comment block in english starting with ‘/*’ and ending with ‘*/’:
+Every function must have an explanatory comment block in english starting with ‘/*’ and ending with ‘*/’:
 
             /* This function calculates the profit
              * of the month in the sales department */
-- Every block has an explanatory comment
+Every block has an explanatory comment
 
             // This sum calculates the amount of money spent on a given time period
 
-***
 
 ### Header:
-- Every file must have a header containing one line with the name of the file and another with the purpose of the file:
+Every file must have a header containing one line with the name of the file and another with the purpose of the file:
 
              /************************************************
               * File: JuridicalClient.java
