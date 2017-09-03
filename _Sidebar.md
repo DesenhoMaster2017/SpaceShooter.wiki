@@ -14,14 +14,14 @@
 - [[Processo de Engenharia de Requisitos]]
 - [[5W2H]]
 - [[Brainstorming]]
-- [[Desenho das telas]]
+- [[Protótipos]]
+- [[Rich Picture]]
 
 ## Modelagem
 
 - [[Modelo de domínio]]
 - [[Diagrama de classes]]
 - [[Diagramas de sequência]]
-- [[i*]]
 - [[NFR Framework]]
 - [[Cenários]]
 
