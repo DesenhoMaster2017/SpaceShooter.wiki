@@ -6,7 +6,7 @@
 
 ---
 
-Os cenários descrevem situações nas quais o usuário do software vai passar.
+O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-estruturada, situações específicas de uma aplicação de software levando em conta aspectos de usabilidade auxiliando na programação [1]. Os cenários a seguir descrevem situações do jogo [Double Wings: GammaDust](https://github.com/DesenhoMaster2017/SpaceShooter/wiki).
 
 ### Cenário 1
 
@@ -108,4 +108,4 @@ Os cenários descrevem situações nas quais o usuário do software vai passar.
 
 ### Referências
 
-[1] ITCH CORP. About itch.io. Disponível em: &lt;https://itch.io/docs/general/about&gt;. Acesso em: 24 ago. 2017.
+[1] FELICÍSSIMO, Carolina Howard et al. C&L: Um Ambiente para Edição e Visualização de Cenários e Léxicos. Disponível em: <http://pes.inf.puc-rio.br/cel/Artigos/C&L.pdf>. Acesso em: 02 set. 2017.
