@@ -1,6 +1,4 @@
-# Stylesheet and design document
-
-### 1) Names
+## Names - attributes, variables, methods, class and constants
 - Every variable must have their names in english;
 - Every branch, commit and issue must be written in english;
 - The variable names must be written on “mixedCase” rule, with significant names:
@@ -18,14 +16,14 @@
 
 ***
 
-### 2) Strings:
+## Strings:
 - It must be used double quotation mark ("") instead of single quotation mark ('') in all possible cases:
 
           askClientName = "Escreva o nome do cliente: ";
 
 ***
 
-### 3) Parenthesis:
+## Parenthesis:
 - It must be used on the following cases:
   1. Conditionals:
 
@@ -36,7 +34,7 @@
 
 ***
 
-### 4) Braces:
+## Braces:
 - It must open the keys on the below line:
   #### 1. Conditionals:
 
@@ -56,7 +54,7 @@
 
 ***
 
-### 5) Spacing:
+## Spacing:
 - It must be put a blank (' ') on the following cases:
   #### 1. Conditionals (after if and between the variables):
 
@@ -90,7 +88,7 @@
 
 ***
 
-#### 6) Line break
+### Line break
 - There should not be an extra line break between a function declaration and the begining of the code:
 
             if(quantityProduct == quantityStorage) {
@@ -128,7 +126,7 @@
 
 ***
 
-#### 7) Comments:
+### Comments:
 - Every function must have an explanatory comment block in english starting with ‘/*’ and ending with ‘*/’:
 
             /* This function calculates the profit
@@ -139,7 +137,7 @@
 
 ***
 
-#### 8) Header:
+### Header:
 - Every file must have a header containing one line with the name of the file and another with the purpose of the file:
 
              /************************************************
