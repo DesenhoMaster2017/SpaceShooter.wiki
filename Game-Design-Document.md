@@ -52,9 +52,9 @@ O jogo será gratuito e distribuído na plataforma [itch.io](https://itch.io). E
 
 - Influências:
 
-- Esse jogo é a maior influência por causa de sua mecânica onde o personagem controlado se encontra na parte de baixo da tela e pode atirar contra inimigos que aparecem em sequências variadas e atiram contra o jogador (conhecido como gênero *shoot em up*). 
+    - Esse jogo é a maior influência por causa de sua mecânica onde o personagem controlado se encontra na parte de baixo da tela e pode atirar contra inimigos que aparecem em sequências variadas e atiram contra o jogador (conhecido como gênero *shoot em up*). 
 
-- Possibilidade do jogador trocar entre armas, o que possibilita uma variedade de estratégias diferentes.
+    - Possibilidade do jogador trocar entre armas, o que possibilita uma variedade de estratégias diferentes.
 
 #### - Aero Fighters
 
@@ -64,9 +64,9 @@ O jogo será gratuito e distribuído na plataforma [itch.io](https://itch.io). E
 
 - Influências:
 
- - O jogador poder escolher diferentes fases para se jogar.
+    - O jogador poder escolher diferentes fases para se jogar.
 
- - Utilizar uma arma mais poderosa ao pegar um item deixado pelo inimigo destruído.
+    - Utilizar uma arma mais poderosa ao pegar um item deixado pelo inimigo destruído.
 
 
 #### - Espgaluda II
@@ -77,7 +77,7 @@ O jogo será gratuito e distribuído na plataforma [itch.io](https://itch.io). E
 
 - Influências:
 
-- A maior influência desse jogo está na disposição das informações referentes ao personagem na tela.
+    - A maior influência desse jogo está na disposição das informações referentes ao personagem na tela.
 
 ### The elevator Pitch
 
