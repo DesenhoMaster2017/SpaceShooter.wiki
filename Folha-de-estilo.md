@@ -33,17 +33,17 @@ It must be used on the following cases:
 
 ## Use of braces:
 It must open the keys on the below line:
-  #### Conditionals:
+* Conditionals:
 
           if (valueTotal == valueMonth and valueMonth == valueDay) {
             // Do Something
           }
-  ### In Functions:
+* Functions:
 
           float calculatesProfit(int days) {
             // Do Something Else
           }
-  ### In Classes:
+* Classes:
 
           class SchoolEnade {
             // To Do
@@ -52,37 +52,36 @@ It must open the keys on the below line:
 
 ## Spacing:
 - It must be put a blank (' ') on the following cases:
-  #### 1. Conditionals (after if and between the variables):
+  #### Conditionals (after if and between the variables):
 
           if (schoolBase > schoolCompare)
-  #### 2. Functions (between the parameters):
+  #### Functions (between the parameters):
 
           cleanFields(allFields, personEnterprise)
-  #### 3. When you use the character ‘&’ to indicate parameter passing by reference, it must be put ‘&’ along with the variable name:
+  #### When you use the character ‘&’ to indicate parameter passing by reference, it must be put ‘&’ along with the variable name:
 
           void schoolDepartmentRanking(int &referenceVariable)
-  #### 4. Comment:
+  #### Comment:
 
-       1. One line comment:
+       One line comment:
 
                 // This method is responsible to calculate ENADE's grades
 
-       2. More than one line comment:
+       More than one line comment:
 
                 /* This method is responsible to show ENADE's grades
                  * with University's Name, University's City and
                  * University's State */
 
-  #### 5. Math Operations:
+  #### Math Operations:
 
-       1. (valueMonth * amountMonth) / (quantityEmployees)
-       2. (“The month value is” + valueMonth);
+       * (valueMonth * amountMonth) / (quantityEmployees)
+       * (“The month value is” + valueMonth);
 
 - It must not exist a blank character after parenthesis or double quotation mark:
 
             strWarning = (“Type Again:”);
 
-***
 
 ### Line break
 - There should not be an extra line break between a function declaration and the begining of the code:
