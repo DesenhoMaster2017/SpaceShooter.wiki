@@ -41,7 +41,7 @@ Example:
                class SchoolEnade {
                     // To Do
                }
-## Line​ ​Length and Identation
+## Line​ ​length and identation
 Avoid lines longer than 120 characters. When a statement won't fill in a single line, it may be necessary to break it;
 Indent with 4 spaces — pick one and stick with it. Be consistent. Do not indent with the TAB key — your indents will generally be way too wide.
 Example:
