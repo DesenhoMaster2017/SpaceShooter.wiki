@@ -26,3 +26,11 @@ O  processo de gerenciamento das partes interessadas foi definido seguindo o seg
 As partes interessadas neste projeto foram divididas nas seguintes partes: equipe de gerenciamento, equipe de desenvolvimento, o usuário final, a professora da disciplina de Desenho de Software e os monitores da disciplina. Os IDs serão utilizados para rastrear cada parte interessada.
 
 A seguinte tabela mostra o grau de poder/interesse e a ação a ser tomada em relação a cada parte.
+
+|ID| Parte Interessada | Descrição | 
+|--|-------------------|-----------|
+|01|Equipe de Desenvolvimento | Responsável por codificar o jogo
+|02|Equipe de Gerenciamento   | Responsável por gerenciar o projeto
+|03|Usuário final| Jogar e dar feedback sobre a qualidade do jogo
+|04|Professora da Disciplina | Avalia o projeto
+|05|Monitores | Ajudam na avaliação do projeto, além de contribuir com a experiência para as equipes de desenvolvimento e gerenciamento
