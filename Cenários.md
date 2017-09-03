@@ -6,6 +6,8 @@
 
 ---
 
+Os cenários descrevem situações nas quais o usuário do software vai passar.
+
 ### Cenário 1
 
 | | |
