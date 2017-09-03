@@ -5,24 +5,26 @@ The attribute, variable names must be written on CamelCase rule, with significan
 
 * Example: `float thisIsAVariable;`
 
-The method names must be written on CamelCase rule, with significant names:
-* Example:
-    void methodOne;
-The class names must follow the CamelCase rule:
-* Example:
-     class MyClass;
-The constant names must be written with capital letters, separating the words with ‘_’:
-* Example:
-       const int NUMBER_PEOPLE;
+The method names must be written on CamelCase rule, with significant names:  
+
+* Example: `void methodOne;`
+
+The class names must follow the CamelCase rule:  
+* Example: `class MyClass;`  
+
+The constant names must be written with capital letters, separating the words with ‘_’:  
+
+* Example: `const int NUMBER_PEOPLE;`
 
 ## Notation to strings:
 It must be used double quotation mark ("") instead of single quotation mark ('') in all possible cases:
-* Example:
-      askClientName = "Escreva o nome do cliente: ";
+  
+* Example: `askClientName = "Writes client's name: ";`
+
 ## Use of parentheses:
 It must be used on the following cases:
 Conditionals: 
-if ( valueTotal == valueMonth && valueMonth == valueDay )
+* Example: `if ( valueTotal == valueMonth && valueMonth == valueDay ) `
       Functions:
 void rankingEnade ( int value )
 ## Use of braces:
