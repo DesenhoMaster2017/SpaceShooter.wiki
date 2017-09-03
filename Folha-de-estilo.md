@@ -37,9 +37,10 @@ It must open the braces with one blank space on the same line:
 
 Conditionals:
 
-* Example: `if(valueTotal == valueMonth and valueMonth == valueDay) {        
+* Example: 
+`if (valueTotal == valueMonth and valueMonth == valueDay) {      
                 // Do Something
-           }`
+      }`
 
 In Functions:
 
