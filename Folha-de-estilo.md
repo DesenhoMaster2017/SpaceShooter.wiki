@@ -49,6 +49,13 @@ It must open the keys on the below line:
             // To Do
           }
 
+## Line​ ​Length and identation:
+Avoid lines longer than 120 characters;  
+When a statement won't fill in a single line, it may be necessary to break it;  
+Indent with 4 spaces — pick one and stick with it. Be consistent. Do not indent with the TAB key — your indents will generally be way too wide.  
+Example:
+if ( personAge < 18 && // There is more than 80 characters here
+                        personVip == NULL )
 
 ## Spacing:
 It must be put a blank (' ') on the following cases:
