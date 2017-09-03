@@ -45,9 +45,9 @@ Conditionals:
 In Functions:
 
 * Example:
-            float calculatesProfit(int days) {
-               // Do Something Else
-            }
+            `float calculatesProfit(int days) {   
+               // Do Something Else   
+            }`
 In Classes:
 Example:
                class SchoolEnade {
