@@ -40,19 +40,19 @@
 |**Ator**|Jogador, nave do jogador, naves inimigas.|
 |**Recursos**|Input do jogador.|
 |**Exceção**|Jogador possui um *continue*.|
-|**Episódios**|A nave do jogador é atingida repetida e consecutivamente por disparos de naves inimigas. <br />O campo de força da nave do jogador é reduzida a zero e então o jogador é atingido mais uma vez por qualquer disparo jogador. <br />A nave do jogador é destruída. <br />O jogador volta ao menu principal.|
+|**Episódios**|A nave do jogador é atingida repetida e consecutivamente por disparos de naves inimigas. <br />O campo de força da nave do jogador é reduzida a zero e então o jogador é atingido mais uma vez por qualquer disparo jogador. <br />A nave do jogador é destruída. <br/>O jogador volta ao menu principal.|
 
 ### Cenário 4
 
 | | |
 |----|------|
 |**Título**|Enfrentar o chefe da fase.|
-|**Objetivo**|Permitir o jogador iniciar o jogo.|
-|**Contexto**|Início do jogo.|
-|**Ator**|Jogador.|
+|**Objetivo**|Derrotar o chefe da fase para iniciar outra fase.|
+|**Contexto**|Ao chegar na parte final da partida.|
+|**Ator**|Jogador, chefe da fase.|
 |**Recursos**|Input do jogador.|
 |**Exceção**|  |
-|**Episódios**|O sistema oferecerá a opção de começar a partida ao jogador.|
+|**Episódios**|O jogador, após enfrentar todos os desafios da fase, se encontra com o chefe da fase. <br/>O chefe da fase dispara um padrão de ataques para tentar destruir a nave do jogador. <br/>O jogador deve destruir o chefe. <br/>Ao derrotar o chefe, o jogador passa para a próxima fase.|
 
 ### Cenário 5
 
