@@ -9,7 +9,7 @@
 ### Cenário 1
 
 | | |
-|:----:|:------:|
+|----|------|
 |**Título**|Início do jogo.|
 |**Objetivo**|Permitir o jogador iniciar o jogo.|
 |**Contexto**|Início do jogo.|
@@ -21,7 +21,7 @@
 ### Cenário 2
 
 | | |
-|:----:|:------:|
+|----|------|
 |**Título**|Jogar uma fase.|
 |**Objetivo**|Enfrentar os desafios do jogo.|
 |**Contexto**|Jogador iniciou uma partida.|
@@ -33,7 +33,7 @@
 ### Cenário 3
 
 | | |
-|:----:|:------:|
+|----|------|
 |**Título**|Início do jogo.|
 |**Objetivo**|Permitir o jogador iniciar o jogo.|
 |**Contexto**|Início do jogo.|
@@ -45,7 +45,7 @@
 ### Cenário 4
 
 | | |
-|:----:|:------:|
+|----|------|
 |**Título**|Início do jogo.|
 |**Objetivo**|Permitir o jogador iniciar o jogo.|
 |**Contexto**|Início do jogo.|
@@ -57,7 +57,7 @@
 ### Cenário 5
 
 | | |
-|:----:|:------:|
+|----|------|
 |**Título**|Início do jogo.|
 |**Objetivo**|Permitir o jogador iniciar o jogo.|
 |**Contexto**|Início do jogo.|
@@ -69,7 +69,7 @@
 ### Cenário 6
 
 | | |
-|:----:|:------:|
+|----|------|
 |**Título**|Início do jogo.|
 |**Objetivo**|Permitir o jogador iniciar o jogo.|
 |**Contexto**|Início do jogo.|
@@ -81,7 +81,7 @@
 ### Cenário 7
 
 | | |
-|:----:|:------:|
+|----|------|
 |**Título**|Início do jogo.|
 |**Objetivo**|Permitir o jogador iniciar o jogo.|
 |**Contexto**|Início do jogo.|
@@ -93,7 +93,7 @@
 ### Cenário 8
 
 | | |
-|:----:|:------:|
+|----|------|
 |**Título**|Início do jogo.|
 |**Objetivo**|Permitir o jogador iniciar o jogo.|
 |**Contexto**|Início do jogo.|
