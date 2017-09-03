@@ -14,11 +14,11 @@ The constant names must be written with capital letters, separating the words wi
 * Example:
        const int NUMBER_PEOPLE;
 
-### Notation to strings:
+## Notation to strings:
 It must be used double quotation mark ("") instead of single quotation mark ('') in all possible cases:
 * Example:
       askClientName = "Escreva o nome do cliente: ";
-### Use of parentheses:
+## Use of parentheses:
 It must be used on the following cases:
 Conditionals: 
 if ( valueTotal == valueMonth && valueMonth == valueDay )
