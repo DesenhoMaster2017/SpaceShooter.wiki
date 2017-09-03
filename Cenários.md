@@ -28,8 +28,7 @@
 |**Ator**|Jogador, nave do jogador, naves inimigas.|
 |**Recursos**|Input do jogador.|
 |**Exceção**| - |
-|**Episódios**|* O jogador fornece inputs para controlar sua nave dentro do jogo, podendo movimentá-la e disparar suas armas. 
-* Naves inimigas, que se movem e disparam por si, tentarão destruir a nave do jogador. O jogador tenta sobreviver com sua nave ao ataque das naves inimigas, destruindo-as e/ou desviando de seus disparos.O jogador perde o jogo se sua nave for destruída.|
+|**Episódios**|* O jogador fornece inputs para controlar sua nave dentro do jogo, podendo movimentá-la e disparar suas armas. /p Naves inimigas, que se movem e disparam por si, tentarão destruir a nave do jogador. O jogador tenta sobreviver com sua nave ao ataque das naves inimigas, destruindo-as e/ou desviando de seus disparos.O jogador perde o jogo se sua nave for destruída.|
 
 ### Cenário 3
 
