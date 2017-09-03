@@ -7,10 +7,11 @@
 ---
 
 ### Cenário 1
-|Título||
-|Objetivo||
-|Contexto||
-|Ator||
-|Recursos||
-|Exceção||
-|Episódios||
+
+|Título|Início do jogo.|
+|Objetivo|Permitir o jogador iniciar o jogo.|
+|Contexto|Início do jogo.|
+|Ator|Jogador.|
+|Recursos|Input do jogador.|
+|Exceção|  |
+|Episódios|O sistema oferecerá a opção de começar a partida ao jogador.|
