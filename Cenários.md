@@ -101,3 +101,9 @@
 |**Recursos**|*Input* do jogador.|
 |**Exceção**| - |
 |**Episódios**|O jogador aperta o botão designado para o parar a partida. <br/>O jogo trava no estado em que estava quando o jogador apertou o botão. <br/>O jogador pode apertar o mesmo botão novamente para retornar ao jogo.|
+
+***
+
+### Referências
+
+[1] ITCH CORP. About itch.io. Disponível em: &lt;https://itch.io/docs/general/about&gt;. Acesso em: 24 ago. 2017.
