@@ -34,7 +34,7 @@
 
 | | |
 |----|------|
-|**Título**|Início do jogo.|
+|**Título**|Perdendo o jogo.|
 |**Objetivo**|Permitir o jogador iniciar o jogo.|
 |**Contexto**|Início do jogo.|
 |**Ator**|Jogador.|
@@ -46,7 +46,7 @@
 
 | | |
 |----|------|
-|**Título**|Início do jogo.|
+|**Título**|Enfrentar o chefe da fase.|
 |**Objetivo**|Permitir o jogador iniciar o jogo.|
 |**Contexto**|Início do jogo.|
 |**Ator**|Jogador.|
@@ -58,7 +58,7 @@
 
 | | |
 |----|------|
-|**Título**|Início do jogo.|
+|**Título**|Desistir da fase.|
 |**Objetivo**|Permitir o jogador iniciar o jogo.|
 |**Contexto**|Início do jogo.|
 |**Ator**|Jogador.|
@@ -70,7 +70,7 @@
 
 | | |
 |----|------|
-|**Título**|Início do jogo.|
+|**Título**|Gravando a pontuação.|
 |**Objetivo**|Permitir o jogador iniciar o jogo.|
 |**Contexto**|Início do jogo.|
 |**Ator**|Jogador.|
@@ -82,7 +82,7 @@
 
 | | |
 |----|------|
-|**Título**|Início do jogo.|
+|**Título**|Ver pontuações passadas.|
 |**Objetivo**|Permitir o jogador iniciar o jogo.|
 |**Contexto**|Início do jogo.|
 |**Ator**|Jogador.|
@@ -94,7 +94,7 @@
 
 | | |
 |----|------|
-|**Título**|Início do jogo.|
+|**Título**|Pausar a partida.|
 |**Objetivo**|Permitir o jogador iniciar o jogo.|
 |**Contexto**|Início do jogo.|
 |**Ator**|Jogador.|
