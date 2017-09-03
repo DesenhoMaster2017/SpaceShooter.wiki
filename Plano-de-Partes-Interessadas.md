@@ -41,10 +41,10 @@ A seguinte tabela mostra o grau de poder/interesse e a ação a ser tomada em re
 
 É importante mostrar como é feito a avaliação de cada parte interessada baseado no seu interesse, influência, impacto sobre o projeto. Os valores serão dados no intervalo de 0 á 10. O resultado é a média aritmética entre esses valores.
 
-* Interesse: representa a preocupação em relação aos objetivos do projeto.
-* Poder: representa o nível de autoridade no projeto.
-* Influência: representa o engajamento ativo (efetuação dos serviços ou atividades com empenho) no projeto.
-* Impacto: representa o nível do impacto nas decisões de mudanças no planejamento e/ou na execução do projeto.
+* **Interesse:** representa a preocupação em relação aos objetivos do projeto.
+* **Poder:** representa o nível de autoridade no projeto.
+* **Influência:** representa o engajamento ativo (efetuação dos serviços ou atividades com empenho) no projeto.
+* **Impacto:** representa o nível do impacto nas decisões de mudanças no planejamento e/ou na execução do projeto.
 
 A seguir será mostrado o que significa cada intervalo:
 
@@ -64,3 +64,8 @@ A seguir é mostrada a tabela contendo o quanto as partes interessadas no projet
 |04| 8         | 5     | 5          |   5     | 5,75      |
 |05| 4         | 4     | 4          |   4     | 4         |
 
+---
+
+### Gerenciar as partes interessadas
+
+Nessa atividade, a equipe de gerenciamento deve monitorar o relacionamento, a comunicação e o engajamento das partes interessadas. Esses deveres serão trabalhados pela equipe a fim de encontrar uma forma com que todas as partes estejam por dentro do que está acontecendo durante o período de realização desse projeto.
