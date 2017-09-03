@@ -1,58 +1,54 @@
 ## Names - attributes, variables, methods, class and constants
-- Every variable must have their names in english;
-- Every branch, commit and issue must be written in english;
-- The variable names must be written on “mixedCase” rule, with significant names:
+Every variable must have their names in english;  
+Every branch, commit and issue must be written in english;  
+The variable names must be written on “mixedCase” rule, with significant names:
 
           float thisIsAVariable;
-- The function names must be written on “mixedCase” rule, with significant names:
+The function names must be written on “mixedCase” rule, with significant names:
 
-          void methodOne;
-- The class names must follow the CamelCase rule:
+          void methodOne();
+The class names must follow the CamelCase rule:
 
           class MyClass;
-- The constant names must be written with capital letters, separating the words with ‘_’:
+The constant names must be written with capital letters, separating the words with ‘_’:
 
           const int NUMBER_PEOPLE;
 
-***
 
-## Strings:
-- It must be used double quotation mark ("") instead of single quotation mark ('') in all possible cases:
+##  Notation to strings::
+It must be used double quotation mark ("") instead of single quotation mark ('') in all possible cases:
 
-          askClientName = "Escreva o nome do cliente: ";
+          askClientName = "Writes client's name: ";
 
-***
 
-## Parenthesis:
-- It must be used on the following cases:
-  1. Conditionals:
+## Use of parentheses:
+It must be used on the following cases:  
+* Conditionals:
 
           if (valueTotal == valueMonth && valueMonth == valueDay)
-  2. Functions:
+* Functions:
 
           void rankingEnade(int value)
 
-***
 
-## Braces:
-- It must open the keys on the below line:
-  #### 1. Conditionals:
+## Use of braces:
+It must open the keys on the below line:
+  #### Conditionals:
 
           if (valueTotal == valueMonth and valueMonth == valueDay) {
             // Do Something
           }
-  #### 2. In Functions:
+  ### In Functions:
 
           float calculatesProfit(int days) {
             // Do Something Else
           }
-  #### 3. In Classes:
+  ### In Classes:
 
           class SchoolEnade {
             // To Do
           }
 
-***
 
 ## Spacing:
 - It must be put a blank (' ') on the following cases:
