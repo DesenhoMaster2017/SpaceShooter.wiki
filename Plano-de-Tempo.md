@@ -17,7 +17,9 @@ Definir uma data limite para cada uma das atividades, considerando o prazo de en
 Controlar o Cronograma:
 Atualizar as entradas do cronograma, conforme necessário, podendo ser alterandas datas e atividades.
 
-## Referências:
+***
+
+## Referências
 [1] PMBOK: Project Management Book of Knowledge, Capítulo 6
 
 [2] Adaptação de https://escritoriodeprojetos.com.br/gerenciamento-do-tempo-do-projeto, acessado em 25/08/2017
