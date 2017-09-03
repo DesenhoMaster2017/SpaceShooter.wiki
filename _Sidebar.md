@@ -28,5 +28,5 @@
 ## Desenvolvimento
 
 - [[Folha de estilo]]
-- [[Padrões de projeto]]
 - [[Gestão e Configuração de Software]]
+- [[Padrões de projeto]]
