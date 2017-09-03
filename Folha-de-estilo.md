@@ -23,9 +23,13 @@ It must be used double quotation mark ("") instead of single quotation mark ('')
 
 ## Use of parentheses:
 It must be used on the following cases:
+  
 Conditionals: 
-* Example: `if ( valueTotal == valueMonth && valueMonth == valueDay ) `
-      Functions:
+
+* Example: `if ( valueTotal == valueMonth && valueMonth == valueDay )`
+
+Functions:
+
 void rankingEnade ( int value )
 ## Use of braces:
 It must open the braces with one blank space on the same line:
