@@ -30,7 +30,8 @@ Conditionals:
 
 Functions:
 
-void rankingEnade ( int value )
+* Example: `void rankingEnade ( int value )`
+
 ## Use of braces:
 It must open the braces with one blank space on the same line:
 Conditionals:
