@@ -35,12 +35,12 @@
 | | |
 |----|------|
 |**Título**|Perdendo o jogo.|
-|**Objetivo**|Permitir o jogador iniciar o jogo.|
-|**Contexto**|Início do jogo.|
-|**Ator**|Jogador.|
+|**Objetivo**|Encerrar uma tentativa do jogador de jogar uma fase.|
+|**Contexto**|O jogador iniciou uma partida e, durante a mesma, sua nave foi destruída.|
+|**Ator**|Jogador, nave do jogador, naves inimigas.|
 |**Recursos**|Input do jogador.|
-|**Exceção**|  |
-|**Episódios**|O sistema oferecerá a opção de começar a partida ao jogador.|
+|**Exceção**|Jogador possui um *continue*.|
+|**Episódios**|A nave do jogador é atingida repetida e consecutivamente por disparos de naves inimigas. <br />O campo de força da nave do jogador é reduzida a zero e então o jogador é atingido mais uma vez por qualquer disparo jogador. <br />A nave do jogador é destruída. <br />O jogador volta ao menu principal.|
 
 ### Cenário 4
 
