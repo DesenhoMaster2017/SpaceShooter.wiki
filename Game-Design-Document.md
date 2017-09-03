@@ -289,16 +289,16 @@ Template criado por:
 
 ### Referências
 
-[1] ITCH CORP. *About itch.io*. Disponível em: &lt;https://itch.io/docs/general/about&gt;. Acesso em: 24 ago. 2017.
+[1] ITCH CORP. **About itch.io**. Disponível em: &lt;https://itch.io/docs/general/about&gt;. Acesso em: 24 ago. 2017.
 
 
 
-[2] GAMEFABRIQUE. *Strike Gunner: S.T.G*. Disponível em: &lt;https://gamefabrique.com/games/strike-gunner/&gt;. Acesso em: 23 ago. 2017.
-
-  
-
-[3] GAMEFAQS. *Aero Fighters*: Challenging and fun at the same time. 2005. Disponível em: &lt;https://www.gamefaqs.com/snes/588188-aero-fighters/reviews/91201&gt;. Acesso em: 23 ago. 2017.
+[2] GAMEFABRIQUE. **Strike Gunner: S.T.G**. Disponível em: &lt;https://gamefabrique.com/games/strike-gunner/&gt;. Acesso em: 23 ago. 2017.
 
   
 
-[4] PATTERSON, Blake. *Cave Raises the Bar with Stunning Shooter 'Espgaluda II'*. 2010. Disponível em: &lt;http://toucharcade.com/2010/04/11/cave-raises-the-bar-with-stunning-shooter-espgaluda-ii/&gt;. Acesso em: 22 ago. 2017.
+[3] GAMEFAQS. **Aero Fighters**: Challenging and fun at the same time. 2005. Disponível em: &lt;https://www.gamefaqs.com/snes/588188-aero-fighters/reviews/91201&gt;. Acesso em: 23 ago. 2017.
+
+  
+
+[4] PATTERSON, Blake. **Cave Raises the Bar with Stunning Shooter 'Espgaluda II'**. 2010. Disponível em: &lt;http://toucharcade.com/2010/04/11/cave-raises-the-bar-with-stunning-shooter-espgaluda-ii/&gt;. Acesso em: 22 ago. 2017.
