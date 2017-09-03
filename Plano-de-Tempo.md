@@ -1,6 +1,6 @@
 | Data | Versão | Descrição | Autor(es) |
 |:----:|:------:|:---------:|:-----:|
-|26/08/2017|1.0|Criação do documento|Miguel Nery|
+|26/08/2017|1.0|Criação do documento|Miguel|
 |02/09/2017|1.1|Refinamentos|Leonardo|
 
 ## Introdução
