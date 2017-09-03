@@ -6,4 +6,11 @@
 
 ---
 
-# Cenários
+### Cenário 1
+|Título||
+|Objetivo||
+|Contexto||
+|Ator||
+|Recursos||
+|Exceção||
+|Episódios||
