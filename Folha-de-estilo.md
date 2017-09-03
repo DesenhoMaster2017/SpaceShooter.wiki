@@ -7,7 +7,7 @@ The attribute, variable names must be written on CamelCase rule, with significan
 
 The method names must be written on CamelCase rule, with significant names:  
 
-* Example: `void methodOne;`
+* Example: `void methodOne();`
 
 The class names must follow the CamelCase rule:  
 * Example: `class MyClass;`  
@@ -26,21 +26,24 @@ It must be used on the following cases:
   
 Conditionals: 
 
-* Example: `if ( valueTotal == valueMonth && valueMonth == valueDay )`
+* Example: `if(valueTotal == valueMonth && valueMonth == valueDay)`
 
 Functions:
 
-* Example: `void rankingEnade ( int value )`
+* Example: `void rankingEnade(int value)`
 
 ## Use of braces:
 It must open the braces with one blank space on the same line:
+
 Conditionals:
-Example:
-if (valueTotal == valueMonth and valueMonth == valueDay) {
-                            // Do Something
-                        }
+
+* Example: `if(valueTotal == valueMonth and valueMonth == valueDay) {        
+                // Do Something
+           }`
+
 In Functions:
-Example:
+
+* Example:
             float calculatesProfit(int days) {
                // Do Something Else
             }
