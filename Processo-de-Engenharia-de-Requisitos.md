@@ -29,4 +29,4 @@ A versão inicial do processo de Engenharia de Requisitos possuiu como base um m
 ***
 
 ### Referências
-[1] KASURINEN, Jussi; MAGLYAS, Andrey; SMOLANDER, Kari. Is requirements engineering useless in game development?. In: International Working Conference on Requirements Engineering: Foundation for Software Quality. Springer, Cham, 2014. p. 1-16.
+[1] KASURINEN, Jussi; MAGLYAS, Andrey; SMOLANDER, Kari. **Is requirements engineering useless in game development?**. In: International Working Conference on Requirements Engineering: Foundation for Software Quality. Springer, Cham, 2014. p. 1-16.
