@@ -8,8 +8,9 @@
 
 ### Cenário 1
 
-|Título|Início do jogo.|
+| | |
 |:----:|:------:|
+|Título|Início do jogo.|
 |Objetivo|Permitir o jogador iniciar o jogo.|
 |Contexto|Início do jogo.|
 |Ator|Jogador.|
