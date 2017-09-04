@@ -12,4 +12,12 @@ Está seção não se refere exatamente em mostrar a vantagem de se usar uma det
 
 ## Comparação
 
+### C
+
+C tem como característica o fato de ser uma linguagem extremamente rápida. Ela é uma das linguagens mais usadas e apresenta muitas bibliotecas, códigos e outros recursos disponíveis para um bom desenvolvimento que são facilmente encontráveis na comunidade. Seu único ponto fraco é também um ponto forte. Não ser orientada a objetos, a implementação de muitos recursos acaba tendo um grau de dificuldade alto, mas o fato de não ser OO também é o ponto forte que tem na parte de performance.
+
+### C++
+
+C++  é uma linguagem de programação compilada multi-paradigma e de uso geral. A linguagem é considerada de médio nível, pois combina características de linguagens de alto e baixo níveis. Os compiladores dessa linguagem geralmente embutem também suporte à C permitindo que as duas sejam misturadas. Ela conta com um grande ponto forte que é o seu forte uso no desenvolvimento de jogos, a maioria dos jogos comerciais existentes a usam, portando tem uma grande aceitação e documentação a seu respeito.
+
 ## Escolha
