@@ -1,11 +1,11 @@
 ## Names - attributes, variables, methods, class and constants
 Every variable must have their names in english;  
 Every branch, commit and issue must be written in english;  
-The variable names must be written on “mixedCase” rule, with significant names.  
+The variable names must be written on “camelCase” rule, with significant names.  
 Example:
 
           float thisIsAVariable;
-The function names must be written on “mixedCase” rule, with significant names.  
+The function names must be written on “camelCase” rule, with significant names.  
 Example:
 
           void methodOne();
