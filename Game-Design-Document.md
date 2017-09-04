@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 |:----:|:------:|:---------:|:-----:|
 |19/08/2017|1.0|Versão inicial do documento|Todos|
+|03/09/2017|1.1|Adição de influência|Lucas Pereira|
 
 ---
 
@@ -312,4 +313,4 @@ Template criado por:
 
 [4] PATTERSON, Blake. **Cave Raises the Bar with Stunning Shooter 'Espgaluda II'**. 2010. Disponível em: &lt;http://toucharcade.com/2010/04/11/cave-raises-the-bar-with-stunning-shooter-espgaluda-ii/&gt;. Acesso em: 22 ago. 2017.
 
-[5] WIKIPEDIA. **Star Wars**. Disponível em: <https://pt.wikipedia.org/wiki/Star_Wars>. Acesso em: 03 set. 2017.
+[5] WIKIPEDIA. **Star Wars**. Disponível em: ;https://pt.wikipedia.org/wiki/Star_Wars;. Acesso em: 03 set. 2017.
