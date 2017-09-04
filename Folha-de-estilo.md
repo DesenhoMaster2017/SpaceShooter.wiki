@@ -15,7 +15,7 @@ The constant names must be written with capital letters, separating the words wi
           const int NUMBER_PEOPLE;
 
 
-##  Notation to strings::
+##  Notation to strings:
 It must be used double quotation mark ("") instead of single quotation mark ('') in all possible cases:
 
           askClientName = "Writes client's name: ";
@@ -28,7 +28,7 @@ It must be used on the following cases:
           if (valueTotal == valueMonth && valueMonth == valueDay)
 * Functions:
 
-          void rankingEnade(int value)
+          void rankingSchool(int value)
 
 
 ## Use of braces:
@@ -67,9 +67,6 @@ It must be put a blank (' ') on the following cases:
   * Functions (between the parameters):
 
           cleanFields(allFields, personEnterprise)
-  * When you use the character ‘&’ to indicate parameter passing by reference, it must be put ‘&’ along with the variable name:
-
-          void schoolDepartmentRanking(int &referenceVariable)
   * Comment:
 
        One line comment:
@@ -92,7 +89,7 @@ It must not exist a blank character after parenthesis or double quotation mark:
             strWarning = (“Type Again:”);
 
 
-### Line break
+## Line break
 There should not be an extra line break between a function declaration and the begining of the code:
 
             if(quantityProduct == quantityStorage) {
@@ -100,11 +97,11 @@ There should not be an extra line break between a function declaration and the b
             }
 There should be an extra line break between programming blocks:
 
-            for(estado = 0; estado < numeroEstadosPais; estado = estado + 1) {
+            for(state = 0; state < numberStateCountry; state = state + 1) {
                 // ToDo
             }
 
-            for(escola = 0; escola < numeroEscolaEstado; escola = escola + 1) {
+            for(school = 0; school < numberSchoolState; school = school + 1) {
                // ToDo
             }
 There should be a line break between the parameters of the builders:
@@ -123,13 +120,13 @@ There should be a line break after the header of a class
            * Purpose: Main menu of the program.
            **********************************************************/
 
-          public class GestaoEmpresa {
+          public class ManagementEmpress {
              // Class declaration
           }
 
 
 
-### Comments:
+## Comments:
 Every function must have an explanatory comment block in english starting with ‘/*’ and ending with ‘*/’:
 
             /* This function calculates the profit
@@ -139,7 +136,7 @@ Every block has an explanatory comment
             // This sum calculates the amount of money spent on a given time period
 
 
-### Header:
+## Header:
 Every file must have a header containing one line with the name of the file and another with the purpose of the file:
 
              /************************************************
@@ -147,7 +144,7 @@ Every file must have a header containing one line with the name of the file and 
               * Purpose: JuridicalClient class implementation.
               *************************************************/
 
-### Exception handling:
+## Exception handling:
 The exception handling follows the same pattern already presented here for conditional if.  
 The catch will begin after a simple space in the same line to which the try key closes.
 
