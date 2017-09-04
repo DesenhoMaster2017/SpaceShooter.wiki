@@ -3,7 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 |:----:|:------:|:---------:|:-----:|
 |19/08/2017|1.0|Versão inicial do cronograma|Leonardo|
-|03/09/2017|1.1|Atualização de prazos das sprints|
+|03/09/2017|1.1|Atualização de prazos das sprints|Miguel|
 
 ---
 ## Cronograma do Trabalho 1
