@@ -7,7 +7,6 @@
 - [[Cronograma]]
 - [[Atas de reunião]]
 - [[Escolha metodológica]]
-- [[Escolha de linguagem]]
 - [[Planos de gestão]]
 - [[Acompanhamento dos custos]]
 
@@ -29,6 +28,7 @@
 
 ## Desenvolvimento
 
+- [[Escolha de linguagem]]
 - [[Folha de estilo]]
 - [[Gestão e Configuração de Software]]
 - [[Padrões de projeto]]
