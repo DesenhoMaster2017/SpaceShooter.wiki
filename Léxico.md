@@ -7,9 +7,9 @@
 6. [Nave do Jogador](#nave-do-jogador)
 7. [Nave Inimiga](#nave-inimiga)
 8. [Chefe](#chefe)
-9. [Projétil](#projetil)
-10. [Campo de Força](#campo-de-forca)
-11. [Pontuação](#pontuacao)
+9. [Projetil](#projetil)
+10. [Campo de Forca](#campo-de-forca)
+11. [Pontuacao](#pontuacao)
 12. [Placar](#placar)
 13. [Vida](#vida)
 14. [Continue](#continue)
@@ -86,13 +86,13 @@
 * Pode destruir a Nave do Jogador
 * Destruir o Chefe encerrará uma Fase.
 
-### Projétil
+### Projetil
 ##### Noção:
 * Toda nave dispara um ou mais tipos de Projétil.
 ##### Impacto:
 * Pode causar diferentes quantidades de dano à resistência ou ao Campo de Força das Naves.
 
-### Campo de Força
+### Campo de Forca
 ##### Noção:
 * Possui uma quantidade limitada de resistêcia.
 * Regenera resistência lentamente ao longo do tempo, algum tempo após ser atingido.
@@ -100,7 +100,7 @@
 * Protege a resistência da Nave a qual pertence.
 * Mesmo após destruído, volta a se regenerar após um certo tempo.
 
-### Pontuação
+### Pontuacao
 ##### Noção:
 * Contagem numérica baseada nas ações de um Jogador durante uma Partida.
 * É atribuída a uma combinação de 3 caracteres, a escolha do Jogador.
