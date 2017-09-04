@@ -1,3 +1,6 @@
+| Data | Versão | Descrição | Autor(es) |
+|:----:|:------:|:---------:|:-----:|
+|02/09/2017|1.0|Criação do documento|Kleber|
 ## Introdução:
 A area de gerenciamento do escopo ela é composta por 6 processos. Eles são os seguintes:
 * Planejar o gerenciamento do escopo:
