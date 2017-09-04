@@ -25,6 +25,7 @@
 - [[Diagramas de sequência]]
 - [[NFR Framework]]
 - [[Cenários]]
+- [[Léxico]]
 
 ## Desenvolvimento
 
