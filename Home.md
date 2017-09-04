@@ -7,7 +7,7 @@ Double Wings: GammaDust é um jogo do gênero _shoot'em up_ onde o jogador contr
 O projeto está sendo desenvolvido por alunos da disciplina Desenho de Software, ministrada no curso de Engenharia de Software, da Universidade de Brasília, campus Gama.
 
 | Nome | GitHub |
-| ----- | ----- |
+| :-----: | :-----: |
 | Halê Valente | [@halevalente](https://github.com/halevalente)|
 | Isaac Borges | [@isaacborges](https://github.com/isaacborges)|
 | Kleber Moreira | [@kleberbritomoreira10](https://github.com/kleberbritomoreira10)|
