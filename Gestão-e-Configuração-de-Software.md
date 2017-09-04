@@ -8,5 +8,5 @@ Este documento tem como objetivo estabelecer diretivas para a gerência de confi
 * Para cada história de usuário(US) deve-se abrir uma issue.
 * Para cada US deve-se criar uma branch.
 * Para cada US realizada deve-se abrir um pull request(PR), que será aceito após revisado por uma pessoa que não mexeu com o código da US em questão.
-* Para abrir um pull request, deve-se anteriormente atualizar a master local com a master remota, dar merge da branch em desenvolvimento com a master local. Arrumar os conflitos se houver, podendo seguir com o PR.
+* Para abrir um pull request, deve-se anteriormente atualizar a master local com a master remota, dar merge da branch em desenvolvimento com a master local. Arrumar os conflitos se houver, assim podendo prosseguir com o PR.
 
