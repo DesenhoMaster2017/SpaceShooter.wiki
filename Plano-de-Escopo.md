@@ -31,7 +31,7 @@ O processo de definição do escopo consistirá de 4 atividades básicas:
 ## Desenvolvimento e Manutenção da Estrutura Analítica do Projeto - EAP
 O desenvolvimento da EAP será baseado nos requisitos necessários para o escopo do projeto. O projeto como um todo será dividido entre pacotes de atividades. Decidiu-se organizar esses pacotes seguindo uma ordem de forma que as entregas menores ficassem no seu devido tema de semelhança
 O processo de Desenvolvimento da EAP pode ser observado pela figura abaixo:
-
+![](https://github.com/kleberbritomoreira10/GCS---SCT/blob/master/Double%20Wings.jpg)
 
 A manutenção da EAP, será tratada no tópico a seguir, porém é interessante ressaltar que após qualquer alteração de escopo, ela deverá ser revalidada. Essas alterações também impactarão o cronograma do projeto.
 ## Gestão de Mudanças do Escopo

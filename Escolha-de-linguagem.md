@@ -26,4 +26,8 @@ Python é uma linguagem de programação de alto nível, interpretada, de script
 
 ### Java
 
+Java é uma linguagem cuja sintaxe não é muito fácil. É fortemente orientada a objetos e é interpretada tornando-a um pouco mais lenta que as anteriores, o que pesa dependendo de onde e como vai ser usado. Apesar disso aos poucos a comunidade vai lançando alguns jogos nessa linguagem, apesar de serem raríssimos títulos comerciais com essa linguagem sendo que a maioria dos jogos desenvolvidos são de estudantes e pessoas que fazem isso por hobby.
+
+### Unity
+
 ## Escolha
