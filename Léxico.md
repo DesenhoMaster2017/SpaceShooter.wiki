@@ -128,3 +128,147 @@
 ##### Impacto:
 * Após usar seu Continue, o Jogador restaura suas 3 vidas.
 * Se perder todas as suas vidas sem possuir um Continue, o Jogador automaticamente Perde o Jogo.
+
+## Ações
+
+1. [Comecar Partida](#comecar-partida)
+2. [Perder o Jogo](#perder-o-jogo)
+3. [Vencer o Jogo](#vencer-o-jogo)
+4. [Vencer uma Fase](#vencer-uma-fase)
+5. [Derrotar Inimigo](#-derrotar-inimigo)
+6. [Derrotar o Chefe](#derrotara-o-chefe)
+7. [Restaurar Campo de Forca](#restaurar-campo-de-forca)
+8. [Disparar](#disparar)
+9. [Levar e Causar Dano](#levar-e-causar-dano)
+10. [Perder Vida](#perder-vida)
+11. [Usar Continue](#usar-continue)
+12. [Pontuar](#pontuar)
+13. [Pausar Partida](#pausar-partida)
+14. [Retomar Partida](#retomar-partida)
+15. [Abandonar Partida](#abandonar-partida)
+16. [Gravar pontuacao](#gravar-pontuacao)
+17. [Ver Creditos](#ver-creditos)
+
+### Comecar Partida
+##### Noção:
+* Acontece quando o Jogador escolhe a opção de Começar Partida no Menu Principal.
+##### Impacto:
+* O Jogador está no começo da primeira Fase.
+* O Jogador tem 3 Vidas e o Campo de Força intacto.
+* A Nave do Jogador está sem qualquer Aprimoramento
+
+### Perder o Jogo
+##### Noção:
+* Acontece quando o Jogador perde todas as suas Vidas e não dispõe de nenhum Continue.
+##### Impacto:
+* O Jogador está na tela de Gravar Pontuação, se tiver superado alguma Pontuação anteriormente gravada.
+* Caso já tenha Gravado sua Pontuação, ou não tenha superado nenhuma Pontuação anterior, o Jogador é levado para a tela de Placar
+* Após a tela de Placar, o Jogador é levado para o Menu Principal
+
+### Vencer o Jogo
+##### Noção:
+* Acontece quando o Jogador vence todas as Fases
+##### Impacto:
+* O Jogador está na tela de Ver Créditos
+* Após terminarem os créditos, o Jogador é levado para a tela de Gravar Pontuação, se tiver superado alguma Pontuação anteriormente gravada.
+* Caso já tenha Gravado sua Pontuação, ou não tenha superado nenhuma Pontuação anterior, o Jogador é levado para a tela de Placar
+* Após a tela de Placar, o Jogador é levado para o Menu Principal
+
+### Vencer uma Fase
+##### Noção:
+* Acontece quando o Jogador derrota o Chefe de uma Fase.
+##### Impacto:
+* Se a Fase vencida não for a última Fase, o Jogador está na tela de transição de Fases e então é levado para a próxima fase com seu Campo de Força intacto.
+* Se a Fase vencida for a última Fase, o Jogador Vence o Jogo.
+
+### Derrotar Inimigo
+##### Noção:
+* Acontece quando o Jogador zera a resistência de uma Nave Inimiga, seja por acertar Projéteis ou por se chocar contra o mesmo.
+##### Impacto:
+* O Jogador Pontua.
+* A Nave Inimiga é destruída.
+
+### Derrotar Chefe
+##### Noção:
+* Acontece quando o Jogador derrota o Chefe no final de uma Fase.
+##### Impacto:
+* O Jogador Vence a Fase
+
+### Restaurar Campo de Forca
+##### Noção:
+* O Campo de Força da Nave do Jogador, quando danificado, se recupera lenta e continuamente após um intervalo, até voltar a ficar completamente saudável.
+* Qualquer dano recebido pára a restauração do campo de força, resetando o intervalo necessário para começar a se regenerar.
+##### Impacto:
+* O Jogador deve se tornar mais cauteloso quando seu Campo de Força estiver fraco.
+* O Jogador deve evitar levar dano quando o Campo de Força estiver se restaurando.
+
+### Disparar
+##### Noção:
+* Acontece quando o Jogador ativa as armas da Nave do Jogador, disparando Projéteis.
+##### Impacto:
+* O Jogador pode Derrotar Inimigos e o Chefe se Disparar contra eles.
+
+
+
+
+
+### Levar e Causar Dano
+##### Noção:
+* Acontece quando um Projétil atinge uma Nave, ou a Nave do Jogador se choca contra uma Nave Inimiga, ou um Meteoro atinge a Nave do Jogador.
+##### Impacto:
+* Naves que receberem dano terão sua Resistência ou Campo de Força reduzidos.
+* Uma Nave com a Resistência reduzida a zero ou menos é destruída e Perde uma Vida, se for a Nave do Jogador.
+
+### Perder Vida
+##### Noção:
+* Acontece quando a Nave do Jogador tem sua resistência reduzida a zero.
+##### Impacto:
+* Se perder todas as Vidas, o Jogador é solicitado a usar seu Continue, se possuir um. Caso contráro, o Jogador Perde o Jogo.
+
+### Usar Continue
+##### Noção:
+* Uma chance para o Jogador de continuar a Partida, caso perca todas as suas vidas.
+##### Impacto:
+* O Jogador volta para o começo da fase com três novas vidas e Campo de Força intacto.
+* O Jogador fica sem Continue.
+* Se perder as três vidas novamente, irá Perder o Jogo.
+
+### Pontuar
+##### Noção:
+* Acontece quando o Jogador Derrota um Inimigo ou coleta um Item de Aprimoramento.
+##### Impacto:
+* O Jogador acumula pontos equivalentes ao feito.
+
+### Pausar Partida
+##### Noção:
+* Acontece quando o Jogador ativa o comando de Pausar Partida.
+* Suspensão da Partida.
+##### Impacto:
+* A Partida fica suspensa.
+* Nenhuma Nave ou qualquer objeto na tela pode se mover ou interagir enquanto o jogo estiver pausado.
+
+### Retomar Partida
+##### Noção:
+* Pode acontecer quando a Partida está Pausada.
+* Retorno ao estado normal da Partida.
+##### Impacto:
+* A Partida sai de suspensão e todas as interações voltam ao normal.
+
+### Abandona Partida
+##### Noção:
+* Acontece quando o Jogador fecha o Jogo durante uma Partida.
+##### Impacto:
+* O progresso da Partida é perdido.
+
+### Gravar Pontuacao
+##### Noção:
+* Registro para a posteridade da Pontuação obtida pelo Jogador durante uma Partida.
+* Caso hajam dez Pontuações na memória do Jogo, apenas uma Pontuação que superer uma das dez já existentes pode ser gravada.
+##### Impacto:
+* A Pontuação do Jogador fica gravada na memória do Jogo.
+
+### Ver Creditos
+##### Noção:
+* Exibição dos créditos pelo desenvolvimeno do Jogo.
+##### Impacto:
+* O Jogador vê quem desenvolveu o Jogo.
