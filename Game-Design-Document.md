@@ -68,7 +68,6 @@ O jogo será gratuito e distribuído na plataforma [itch.io](https://itch.io). E
 
     - Utilizar uma arma mais poderosa ao pegar um item deixado pelo inimigo destruído.
 
-
 #### - Espgaluda II
 
 - Video Game
@@ -78,6 +77,16 @@ O jogo será gratuito e distribuído na plataforma [itch.io](https://itch.io). E
 - Influências:
 
     - A maior influência desse jogo está na disposição das informações referentes ao personagem na tela.
+
+#### - Star Wars
+
+- Filme
+
+- Star Wars é um filme do gênero ópera espacial criado pelo cineasta George Lucas lançado em 1977 nos Estados Unidos [5]. 
+
+- Influências:
+
+    - Esse filme tem uma grande influência na história do jogo. Ele serve de inspiração para os nomes de alguns elementos do jogo e para a narrativa.
 
 ### The elevator Pitch
 
@@ -302,3 +311,5 @@ Template criado por:
   
 
 [4] PATTERSON, Blake. **Cave Raises the Bar with Stunning Shooter 'Espgaluda II'**. 2010. Disponível em: &lt;http://toucharcade.com/2010/04/11/cave-raises-the-bar-with-stunning-shooter-espgaluda-ii/&gt;. Acesso em: 22 ago. 2017.
+
+[5] WIKIPEDIA. **Star Wars**. Disponível em: <https://pt.wikipedia.org/wiki/Star_Wars>. Acesso em: 03 set. 2017.
