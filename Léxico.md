@@ -3,7 +3,7 @@
 |03/09/2017|1.0|Criação da versão inicial|Miguel|
 
 
-## Objetos
+# Objetos
 1. [Jogo](#jogo)
 2. [Jogador](#jogador)
 3. [Menu Principal](#menu-principal)
