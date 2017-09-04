@@ -20,4 +20,10 @@ C tem como característica o fato de ser uma linguagem extremamente rápida. Ela
 
 C++  é uma linguagem de programação compilada multi-paradigma e de uso geral. A linguagem é considerada de médio nível, pois combina características de linguagens de alto e baixo níveis. Os compiladores dessa linguagem geralmente embutem também suporte à C permitindo que as duas sejam misturadas. Ela conta com um grande ponto forte que é o seu forte uso no desenvolvimento de jogos, a maioria dos jogos comerciais existentes a usam, portando tem uma grande aceitação e documentação a seu respeito.
 
+### Python
+
+Python é uma linguagem de programação de alto nível, interpretada, de script, imperativa, orientada a objetos, funcional, de tipagem dinâmica e forte. Possui uma forte comunidade e muitas bibliotecas disponíveis para um bom desenvolvimento. Sua escolha para o contexto de jogos já é considerável por possuir boas bibliotecas para o gênero.
+
+### Java
+
 ## Escolha
