@@ -1,5 +1,3 @@
-Data: 15/08
-
 ### Presentes:
 ---
 - Lucas Pereira
