@@ -37,11 +37,11 @@ A manutenção da EAP, será tratada no tópico a seguir, porém é interessante
 ## Gestão de Mudanças do Escopo
 Conforme o que foi dito anteriormente nesse documento, nota-se que diversos fatores internos ou externos ao projeto podem impactar o escopo. Normalmente, ele é alterado para acomodar novas funcionalidades sugeridas pelo dono do projeto. O fato de o escopo ser bastante volátil em diversos projeto, torna interessante a definição de um processo a ser seguido a cada mudança.  
 O processo de gestão de Mudanças de Escopo pode ser compreendido pelas seguintes atividades:
-Identificação da necessidade de mudança: Será definido se aquela mudança é necessária ou não para o projeto. Independente necessidade da mudança ela não será descartada (pode não ser necessária, mas importante), esse passo é importante para futuramente avaliar se será aplicada.
-Identificar possíveis alternativas a mudança desejada: Talvez a mudança proposta não seja a melhor para o projeto. Dessa forma, é interessante analisar alternativas.
-Identificar a melhor alternativa: É nessa etapa que será determinada a mudança a ser efetuada no escopo do projeto, utilizando como base as alternativas geradas pela atividade anterior.
-Analisar o impacto da mudança no projeto: Serão levantados e avaliados os impactos da mudança proposta. Esses podem ser positivos ou negativos e sua análise será utilizada pela atividade que a segue.
-Validar a Mudança: É aqui que será determinada se a mudança será ou não aplicada ao projeto. A equipe de gerência em conjunto com o cliente são os responsáveis pela validação. Caso não seja validada, volta-se para o passo 2. Caso positivo, o processo é finalizado.
+1. Identificação da necessidade de mudança: Será definido se aquela mudança é necessária ou não para o projeto. Independente necessidade da mudança ela não será descartada (pode não ser necessária, mas importante), esse passo é importante para futuramente avaliar se será aplicada.
+2. Identificar possíveis alternativas a mudança desejada: Talvez a mudança proposta não seja a melhor para o projeto. Dessa forma, é interessante analisar alternativas.
+3. Identificar a melhor alternativa: É nessa etapa que será determinada a mudança a ser efetuada no escopo do projeto, utilizando como base as alternativas geradas pela atividade anterior.
+4. Analisar o impacto da mudança no projeto: Serão levantados e avaliados os impactos da mudança proposta. Esses podem ser positivos ou negativos e sua análise será utilizada pela atividade que a segue.
+5. Validar a Mudança: É aqui que será determinada se a mudança será ou não aplicada ao projeto. A equipe de gerência em conjunto com o cliente são os responsáveis pela validação. Caso não seja validada, volta-se para o passo 2. Caso positivo, o processo é finalizado.
 
 Referências
 
