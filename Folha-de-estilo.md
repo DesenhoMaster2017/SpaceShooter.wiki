@@ -146,3 +146,19 @@ Every file must have a header containing one line with the name of the file and 
               * File: JuridicalClient.java
               * Purpose: JuridicalClient class implementation.
               *************************************************/
+
+### Exception handling:
+The exception handling follows the same pattern already presented here for conditional if:.
+The catch will begin after a simple space in the same line to which the try key closes.
+
+Example:
+
+
+          Try {
+              newPhrase = phrase.toUpperCase();
+          } catch(NullPointerException e) // CATCH OF THE POSSIBLE EXCEPTION. {
+          // Exception handling
+              System.out.println("The initial phrase is null, so as to solve the problem, it was assigned a            default value. ");
+              phrase = "empty phrase";
+              newPhrase = phrase.toUpperCase();
+            }
