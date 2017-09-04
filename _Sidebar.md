@@ -6,6 +6,7 @@
 
 - [[Cronograma]]
 - [[Escolha metodológica]]
+- [[Escolha de linguagem]]
 - [[Planos de gestão]]
 - [[Acompanhamento dos custos]]
 
