@@ -5,6 +5,7 @@
 ## Gestão do projeto
 
 - [[Cronograma]]
+- [[Atas de reunião]]
 - [[Escolha metodológica]]
 - [[Escolha de linguagem]]
 - [[Planos de gestão]]
