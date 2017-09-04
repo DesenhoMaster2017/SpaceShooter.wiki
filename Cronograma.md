@@ -14,10 +14,10 @@
 | PC1                | 25/08 |
 | Definir Diagrama de Classes | 29/08 |
 | Definir Diagrama de Sequência | 29/08 |
-| Definir NFR | 29/08 | 
+| Definir NFR Framework | 29/08 | 
 | Início da Sprint 1 | 04/09 |
-| Diagrama i* | 01/09 |
-| Diagrama de Domínio | 01/09 |
+| Rich Picture | 01/09 |
+| Modelo de Domínio | 01/09 |
 | PC2                | 04/09 | 
 | Fim da Sprint 1    | 17/09 | 
 | Início da Sprint 2 | 18/09 |
