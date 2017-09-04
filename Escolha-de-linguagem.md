@@ -6,16 +6,8 @@
 
 ---
 
-# Escolha de Linguagem de Programação
-
----
-
 ## Introdução
 
----
-
 ## Comparação
-
----
 
 ## Escolha
