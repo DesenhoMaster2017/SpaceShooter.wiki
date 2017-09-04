@@ -5,7 +5,7 @@
 
 ---
 
-#Cenários
+# Cenários
 
 O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-estruturada, situações específicas de uma aplicação de software levando em conta aspectos de usabilidade auxiliando na programação [1]. Os cenários a seguir descrevem situações do jogo [Double Wings: GammaDust](https://github.com/DesenhoMaster2017/SpaceShooter/wiki).
 
@@ -107,7 +107,7 @@ O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-est
 
 ***
 
-##Léxico
+# Léxico
 
 ### Objetos
 1. [Jogo](#jogo)
