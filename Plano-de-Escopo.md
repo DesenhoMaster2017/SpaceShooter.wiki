@@ -48,5 +48,5 @@ O processo de gestão de Mudanças de Escopo pode ser compreendido pelas seguint
 
 Referências
 
-[1] PMI. A Guide to the Project Management Body of Knowledge. 2013.
+[1] PMI. A Guide to the Project Management Body of Knowledge. 2013.  
 [2] EAP - Estrutura Analítica de Projetos. Disponível em: <https://www.youtube.com/watch?v=Cpffygavkx4>. Acesso em: 02/09/2017 
