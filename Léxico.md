@@ -1,3 +1,8 @@
+| Data | Versão | Descrição | Autor(es) |
+|:----:|:------:|:---------:|:-----:|
+|03/09/2017|1.0|Criação da versão inicial|Miguel|
+
+
 ## Objetos
 1. [Jogo](#jogo)
 2. [Jogador](#jogador)
