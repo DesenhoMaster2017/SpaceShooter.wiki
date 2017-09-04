@@ -11,8 +11,8 @@ Sendo que as 4 primeiras se referem a area de planejamento. E as 2 ultimas a are
 Planejar o gerenciamento do escopo: Serve para definir como será o gerenciamento do escopo, ou seja, ele define como vai ser executado os outros 5 processos.  
 Coletar os requisitos: é um processo ao qual define e documenta quais são as necessidades do cliente.   
 Definir o escopo: Dado que se tem todos os requisitos: quais requisitos que irão entrar dentro do projeto e quais serão excluidos (ou colocado para uma entrega futura).  
-Criar EAP: Utilizado para decompor entregas maiores em entregas menores.        	
-Controlar o escopo: È o processo de monitoramento do andamento do escopo do projeto e do produto e gerenciamento das mudanças feitas na linha de base do escopo.   
+Criar EAP: Utilizado para decompor entregas maiores em entregas menores.          	
+Controlar o escopo: É o processo de monitoramento do andamento do escopo do projeto e do produto e gerenciamento das mudanças feitas na linha de base do escopo.   
 Validar o escopo: é o processo de formalização da aceitação das entregas do projeto  
 ## Objetivo
 O objetivo desse plano de gerenciamento do escopo é basicamente documentar como o escopo será definido, validado e controlado. Ele é elaborado pela equipe de gerência do projeto e consiste de entradas e saídas.
