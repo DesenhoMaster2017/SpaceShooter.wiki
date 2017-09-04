@@ -3,7 +3,7 @@
 |03/09/2017|1.0|Versão inicial do documento|Miguel, Lucas Pereira|
 |04/09/2017|1.0|Fazendo Hyperlinks nos Cenários|Miguel, Lucas Pereira|
 
-#Cenários
+##Cenários
 
 O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-estruturada, situações específicas de uma aplicação de software levando em conta aspectos de usabilidade auxiliando na programação [1]. Os cenários a seguir descrevem situações do jogo [Double Wings: GammaDust](https://github.com/DesenhoMaster2017/SpaceShooter/wiki).
 
@@ -103,9 +103,9 @@ O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-est
 |**Exceção**| - |
 |**Episódios**|O jogador aperta o botão designado para o parar a partida. <br/>O jogo trava no estado em que estava quando o jogador apertou o botão. <br/>O jogador pode apertar o mesmo botão novamente para retornar ao jogo.|
 
-#Léxico
+##Léxico
 
-## Objetos
+### Objetos
 1. [Jogo](#jogo)
 2. [Jogador](#jogador)
 3. [Menu Principal](#menu-principal)
