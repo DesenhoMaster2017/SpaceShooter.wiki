@@ -13,9 +13,9 @@ O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-est
 
 | | |
 |----|------|
-|**Título**|Início do jogo.|
-|**Objetivo**|Permitir o jogador iniciar o jogo.|
-|**Contexto**|Início do jogo.|
+|**Título**|Início do [jogo](#jogo).|
+|**Objetivo**|Permitir o jogador iniciar o [jogo](#jogo).|
+|**Contexto**|Início do [jogo](#jogo).|
 |**Ator**|Jogador.|
 |**Recursos**|*Input* do jogador.|
 |**Exceção**| - |
@@ -26,18 +26,18 @@ O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-est
 | | |
 |----|------|
 |**Título**|Jogar uma fase.|
-|**Objetivo**|Enfrentar os desafios do jogo.|
+|**Objetivo**|Enfrentar os desafios do [jogo](#jogo).|
 |**Contexto**|Jogador iniciou uma partida.|
 |**Ator**|Jogador, nave do jogador, naves inimigas.|
 |**Recursos**|*Input* do jogador.|
 |**Exceção**| - |
-|**Episódios**|O jogador fornece inputs para controlar sua nave dentro do jogo, podendo movimentá-la e disparar suas armas. <br/>Naves inimigas, que se movem e disparam por si, tentarão destruir a nave do jogador. <br/>O jogador tenta sobreviver com sua nave ao ataque das naves inimigas, destruindo-as e/ou desviando de seus disparos. <br/>O jogador perde o jogo se sua nave for destruída.|
+|**Episódios**|O jogador fornece inputs para controlar sua nave dentro do [jogo](#jogo), podendo movimentá-la e disparar suas armas. <br/>Naves inimigas, que se movem e disparam por si, tentarão destruir a nave do jogador. <br/>O jogador tenta sobreviver com sua nave ao ataque das naves inimigas, destruindo-as e/ou desviando de seus disparos. <br/>O jogador perde o [jogo](#jogo) se sua nave for destruída.|
 
 ### Cenário 3
 
 | | |
 |----|------|
-|**Título**|Perdendo o jogo.|
+|**Título**|Perdendo o [jogo](#jogo).|
 |**Objetivo**|Encerrar uma tentativa do jogador de jogar uma fase.|
 |**Contexto**|O jogador iniciou uma partida e, durante a mesma, sua nave foi destruída.|
 |**Ator**|Jogador, nave do jogador, naves inimigas.|
@@ -63,11 +63,11 @@ O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-est
 |----|------|
 |**Título**|Desistir da fase.|
 |**Objetivo**|Sair da partida em andamento.|
-|**Contexto**|O jogador iniciou uma partida e parou o jogo.|
+|**Contexto**|O jogador iniciou uma partida e parou o [jogo](#jogo).|
 |**Ator**|Jogador.|
 |**Recursos**|*Input* do jogador.|
 |**Exceção**| - |
-|**Episódios**|O jogador está no meio da partida e pressiona o botão de parar o jogo. <br/>Ao parar o jogo, o jogador é apresentado com as opções de desistir da partida ou continuar. <br/>Se o jogador escolher desistir da partida ele volta para a tela de início do jogo.|
+|**Episódios**|O jogador está no meio da partida e pressiona o botão de parar o [jogo](#jogo). <br/>Ao parar o [jogo](#jogo), o jogador é apresentado com as opções de desistir da partida ou continuar. <br/>Se o jogador escolher desistir da partida ele volta para a tela de início do [jogo](#jogo).|
 
 ### Cenário 6
 
@@ -75,11 +75,11 @@ O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-est
 |----|------|
 |**Título**|Gravando a pontuação.|
 |**Objetivo**|Perpetuar a pontuação obtida pelo jogador.|
-|**Contexto**|O jogador perdeu o jogo ou passou de todas as fases.|
+|**Contexto**|O jogador perdeu o [jogo](#jogo) ou passou de todas as fases.|
 |**Ator**|Jogador.|
 |**Recursos**|*Input* do jogador.|
 |**Exceção**| - |
-|**Episódios**|O jogador é solicitado a gravar sua pontuação. <br/>O jogador insere até 3 caracteres para representar sua pontuação. <br/>A pontuação fica gravada na memória do jogo.|
+|**Episódios**|O jogador é solicitado a gravar sua pontuação. <br/>O jogador insere até 3 caracteres para representar sua pontuação. <br/>A pontuação fica gravada na memória do [jogo](#jogo).|
 
 ### Cenário 7
 
@@ -87,11 +87,11 @@ O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-est
 |----|------|
 |**Título**|Ver pontuações passadas.|
 |**Objetivo**|Verificar pontuações obtidas anteriormente.|
-|**Contexto**|O jogador está no menu principal do jogo.|
+|**Contexto**|O jogador está no menu principal do [jogo](#jogo).|
 |**Ator**|Jogador.|
 |**Recursos**|*Input* do jogador.|
 |**Exceção**| - |
-|**Episódios**|O jogador seleciona a opção '*Leaderboard*' no Menu Principal do jogo. <br/>Na tela será mostrado um placar com todas as pontuações gravadas anteriormente.|
+|**Episódios**|O jogador seleciona a opção '*Leaderboard*' no Menu Principal do [jogo](#jogo). <br/>Na tela será mostrado um placar com todas as pontuações gravadas anteriormente.|
 
 ### Cenário 8
 
@@ -103,7 +103,7 @@ O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-est
 |**Ator**|Jogador.|
 |**Recursos**|*Input* do jogador.|
 |**Exceção**| - |
-|**Episódios**|O jogador aperta o botão designado para o parar a partida. <br/>O jogo trava no estado em que estava quando o jogador apertou o botão. <br/>O jogador pode apertar o mesmo botão novamente para retornar ao jogo.|
+|**Episódios**|O jogador aperta o botão designado para o parar a partida. <br/>O [jogo](#jogo) trava no estado em que estava quando o jogador apertou o botão. <br/>O jogador pode apertar o mesmo botão novamente para retornar ao [jogo](#jogo).|
 
 ***
 
