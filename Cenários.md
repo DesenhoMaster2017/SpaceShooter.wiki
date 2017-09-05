@@ -106,6 +106,6 @@ O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-est
 
 ***
 
-### Referências
+## Referências
 
 [1] FELICÍSSIMO, Carolina Howard et al. **C&L**: Um Ambiente para Edição e Visualização de Cenários e Léxicos. Disponível em: <http://pes.inf.puc-rio.br/cel/Artigos/C&L.pdf>. Acesso em: 02 set. 2017.

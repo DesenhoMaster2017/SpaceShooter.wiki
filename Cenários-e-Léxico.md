@@ -1,9 +1,115 @@
 | Data | Versão | Descrição | Autor(es) |
 |:----:|:------:|:---------:|:-----:|
-|03/09/2017|1.0|Criação da versão inicial|Miguel|
+|03/09/2017|1.0|Versão inicial do documento|Miguel, Lucas Pereira|
+|04/09/2017|1.0|Fazendo Hyperlinks nos Cenários|Miguel, Lucas Pereira|
 
+---
 
-## Objetos
+# Cenários
+
+O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-estruturada, situações específicas de uma aplicação de software levando em conta aspectos de usabilidade auxiliando na programação [1]. Os cenários a seguir descrevem situações do jogo [Double Wings: GammaDust](https://github.com/DesenhoMaster2017/SpaceShooter/wiki).
+
+### Cenário 1
+
+| | |
+|----|------|
+|**Título**|Início do [jogo](#jogo).|
+|**Objetivo**|Permitir o [jogador](#jogador) iniciar o [jogo](#jogo).|
+|**Contexto**|Início do [jogo](#jogo).|
+|**Ator**|[Jogador](#jogador).|
+|**Recursos**|*Input* do [jogador](#jogador).|
+|**Exceção**| - |
+|**Episódios**|O sistema oferecerá a opção de começar a partida ao [jogador](#jogador).|
+
+### Cenário 2
+
+| | |
+|----|------|
+|**Título**|Jogar uma fase.|
+|**Objetivo**|Enfrentar os desafios do [jogo](#jogo).|
+|**Contexto**|[Jogador](#jogador) iniciou uma partida.|
+|**Ator**|[Jogador](#jogador), nave do [jogador](#jogador), naves inimigas.|
+|**Recursos**|*Input* do [jogador](#jogador).|
+|**Exceção**| - |
+|**Episódios**|O [jogador](#jogador) fornece inputs para controlar sua nave dentro do [jogo](#jogo), podendo movimentá-la e disparar suas armas. <br/>Naves inimigas, que se movem e disparam por si, tentarão destruir a nave do [jogador](#jogador). <br/>O [jogador](#jogador) tenta sobreviver com sua nave ao ataque das naves inimigas, destruindo-as e/ou desviando de seus disparos. <br/>O [jogador](#jogador) perde o [jogo](#jogo) se sua nave for destruída.|
+
+### Cenário 3
+
+| | |
+|----|------|
+|**Título**|Perdendo o [jogo](#jogo).|
+|**Objetivo**|Encerrar uma tentativa do [jogador](#jogador) de jogar uma fase.|
+|**Contexto**|O [jogador](#jogador) iniciou uma partida e, durante a mesma, sua nave foi destruída.|
+|**Ator**|[jogador](#jogador), nave do [jogador](#jogador), naves inimigas.|
+|**Recursos**|*Input* do [jogador](#jogador).|
+|**Exceção**|[Jogador](#jogador) possui um *continue*.|
+|**Episódios**|A nave do [jogador](#jogador) é atingida repetida e consecutivamente por disparos de naves inimigas. <br/>O campo de força da nave do [jogador](#jogador) é reduzida a zero e então o [jogador](#jogador) é atingido mais uma vez por qualquer disparo [jogador](#jogador). <br/>A nave do [jogador](#jogador) é destruída. <br/>O [jogador](#jogador) volta ao menu principal.|
+
+### Cenário 4
+
+| | |
+|----|------|
+|**Título**|Enfrentar o chefe da fase.|
+|**Objetivo**|Derrotar o chefe da fase para iniciar outra fase.|
+|**Contexto**|Ao chegar na parte final da partida.|
+|**Ator**|Jogador, chefe da fase.|
+|**Recursos**|*Input* do jogador.|
+|**Exceção**| - |
+|**Episódios**|O jogador, após enfrentar todos os desafios da fase, se encontra com o chefe da fase. <br/>O chefe da fase dispara um padrão de ataques para tentar destruir a nave do jogador. <br/>O jogador deve destruir o chefe. <br/>Ao derrotar o chefe, o jogador passa para a próxima fase.|
+
+### Cenário 5
+
+| | |
+|----|------|
+|**Título**|Desistir da fase.|
+|**Objetivo**|Sair da partida em andamento.|
+|**Contexto**|O jogador iniciou uma partida e parou o [jogo](#jogo).|
+|**Ator**|Jogador.|
+|**Recursos**|*Input* do jogador.|
+|**Exceção**| - |
+|**Episódios**|O jogador está no meio da partida e pressiona o botão de parar o [jogo](#jogo). <br/>Ao parar o [jogo](#jogo), o jogador é apresentado com as opções de desistir da partida ou continuar. <br/>Se o jogador escolher desistir da partida ele volta para a tela de início do [jogo](#jogo).|
+
+### Cenário 6
+
+| | |
+|----|------|
+|**Título**|Gravando a pontuação.|
+|**Objetivo**|Perpetuar a pontuação obtida pelo jogador.|
+|**Contexto**|O jogador perdeu o [jogo](#jogo) ou passou de todas as fases.|
+|**Ator**|Jogador.|
+|**Recursos**|*Input* do jogador.|
+|**Exceção**| - |
+|**Episódios**|O jogador é solicitado a gravar sua pontuação. <br/>O jogador insere até 3 caracteres para representar sua pontuação. <br/>A pontuação fica gravada na memória do [jogo](#jogo).|
+
+### Cenário 7
+
+| | |
+|----|------|
+|**Título**|Ver pontuações passadas.|
+|**Objetivo**|Verificar pontuações obtidas anteriormente.|
+|**Contexto**|O jogador está no menu principal do [jogo](#jogo).|
+|**Ator**|Jogador.|
+|**Recursos**|*Input* do jogador.|
+|**Exceção**| - |
+|**Episódios**|O jogador seleciona a opção '*Leaderboard*' no Menu Principal do [jogo](#jogo). <br/>Na tela será mostrado um placar com todas as pontuações gravadas anteriormente.|
+
+### Cenário 8
+
+| | |
+|----|------|
+|**Título**|Parar a partida.|
+|**Objetivo**|Suspender a partida em andamento.|
+|**Contexto**|O jogador está jogando em uma fase.|
+|**Ator**|Jogador.|
+|**Recursos**|*Input* do jogador.|
+|**Exceção**| - |
+|**Episódios**|O jogador aperta o botão designado para o parar a partida. <br/>O [jogo](#jogo) trava no estado em que estava quando o jogador apertou o botão. <br/>O jogador pode apertar o mesmo botão novamente para retornar ao [jogo](#jogo).|
+
+***
+
+# Léxico
+
+### Objetos
 1. [Jogo](#jogo)
 2. [Jogador](#jogador)
 3. [Menu Principal](#menu-principal)
@@ -277,3 +383,9 @@
 * Exibição dos créditos pelo desenvolvimeno do Jogo.
 ##### Impacto:
 * O Jogador vê quem desenvolveu o Jogo.
+
+***
+
+## Referências
+
+[1] FELICÍSSIMO, Carolina Howard et al. **C&L**: Um Ambiente para Edição e Visualização de Cenários e Léxicos. Disponível em: <http://pes.inf.puc-rio.br/cel/Artigos/C&L.pdf>. Acesso em: 02 set. 2017.

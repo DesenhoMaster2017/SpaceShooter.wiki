@@ -30,4 +30,14 @@ Java é uma linguagem cuja sintaxe não é muito fácil. É fortemente orientada
 
 ### Unity
 
+Unity, também conhecido como Unity 3D, é um motor de jogo 3D proprietário e uma IDE criado pela Unity Technologies. Unity é similar ao Blender, Virtools ou Torque Game Engine, em relação a sua forma primária de autoria de jogos: a sua interface gráfica. O motor cresceu a partir de uma adição de um suporte para a plataforma Mac OS X e depois se tornou um motor multi-plataforma.
+
 ## Escolha
+
+Por existir várias linguagens existentes para o desenvolvimento no contexto de jogos e todas elas com suas características próprias e vantagens e desvantagens, a equipe levantou alguns pontos nas quais foram essenciais para determinar a linguagem ao qual o projeto seria desenvolvido. Estes pontos foram:
+
+* Escolha de uma linguagem com bibliotecas e bons recursos para o contexto de jogos
+* Possuir boa literatura na área
+* Possuir padrões de projeto implementados
+
+Estes três pontos foram fundamentais para a escolha da linguagem. E baseando nesses pontos foi definido Java como linguagem de desenvolvimento. Java satisfaz todos os três pontos definidos pela equipe e também pelo fato de ser uma linguagem adotada como "nativa" na disciplina de Desenho de Software.
