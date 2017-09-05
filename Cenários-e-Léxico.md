@@ -31,7 +31,7 @@ O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-est
 |**Ator**|[Jogador](#jogador), [nave do jogador](#nave-do-jogador), [naves inimigas](#nave-inimiga).|
 |**Recursos**|*Input* do [jogador](#jogador).|
 |**Exceção**| - |
-|**Episódios**|O [jogador](#jogador) fornece inputs para controlar sua [nave](#nave) dentro do [jogo](#jogo), podendo movimentá-la e disparar suas armas. <br/>[naves inimigas](#nave-inimiga), que se movem e disparam por si, tentarão destruir a [nave do jogador](#nave-do-jogador). <br/>O [jogador](#jogador) tenta sobreviver com sua [nave](#nave) ao ataque das [naves inimigas](#nave-inimiga), destruindo-as e/ou desviando de seus disparos. <br/>O [jogador](#jogador) perde o [jogo](#jogo) se sua [nave](#nave) for destruída.|
+|**Episódios**|O [jogador](#jogador) fornece inputs para controlar sua [nave](#nave) dentro do [jogo](#jogo), podendo movimentá-la e disparar suas armas. <br/>[Naves inimigas](#nave-inimiga), que se movem e disparam por si, tentarão destruir a [nave do jogador](#nave-do-jogador). <br/>O [jogador](#jogador) tenta sobreviver com sua [nave](#nave) ao ataque das [naves inimigas](#nave-inimiga), destruindo-as e/ou desviando de seus disparos. <br/>O [jogador](#jogador) perde o [jogo](#jogo) se sua [nave](#nave) for destruída.|
 
 ### Cenário 3
 
@@ -40,7 +40,7 @@ O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-est
 |**Título**|Perdendo o [jogo](#jogo).|
 |**Objetivo**|Encerrar uma tentativa do [jogador](#jogador) de jogar uma [fase](#fase).|
 |**Contexto**|O [jogador](#jogador) iniciou uma partida e, durante a mesma, sua [nave](#nave) foi destruída.|
-|**Ator**|[jogador](#jogador), [nave do jogador](#nave-do-jogador), [nave](#nave)s inimigas.|
+|**Ator**|[jogador](#jogador), [nave do jogador](#nave-do-jogador), [naves inimigas](#nave-inimiga).|
 |**Recursos**|*Input* do [jogador](#jogador).|
 |**Exceção**|[Jogador](#jogador) possui um *continue*.|
 |**Episódios**|A [nave do jogador](#nave-do-jogador) é atingida repetida e consecutivamente por disparos de [nave](#nave)s inimigas. <br/>O campo de força da [nave do jogador](#nave-do-jogador) é reduzida a zero e então o [jogador](#jogador) é atingido mais uma vez por qualquer disparo [jogador](#jogador). <br/>A [nave do jogador](#nave-do-jogador) é destruída. <br/>O [jogador](#jogador) volta ao menu principal.|
