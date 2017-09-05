@@ -24,8 +24,7 @@
 - [[Diagrama de classes]]
 - [[Diagramas de sequência]]
 - [[NFR Framework]]
-- [[Cenários]]
-- [[Léxico]]
+- [[Cenários e Léxico]]
 
 ## Desenvolvimento
 
