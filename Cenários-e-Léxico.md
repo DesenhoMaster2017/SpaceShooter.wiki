@@ -1,7 +1,7 @@
 | Data | Versão | Descrição | Autor(es) |
 |:----:|:------:|:---------:|:-----:|
 |03/09/2017|1.0|Versão inicial do documento|Miguel, Lucas Pereira|
-|04/09/2017|1.0|Fazendo Hyperlinks nos Cenários|Miguel, Lucas Pereira|
+|04/09/2017|1.1|Fazendo Hyperlinks nos Cenários|Miguel, Lucas Pereira|
 
 ---
 
