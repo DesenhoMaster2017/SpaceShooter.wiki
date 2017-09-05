@@ -43,7 +43,7 @@ O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-est
 |**Ator**|[jogador](#jogador), [nave do jogador](#nave-do-jogador), [naves inimigas](#nave-inimiga).|
 |**Recursos**|*Input* do [jogador](#jogador).|
 |**Exceção**|[Jogador](#jogador) possui um [continue](#continue).|
-|**Episódios**|A [nave do jogador](#nave-do-jogador) é atingida repetida e consecutivamente por disparos de [nave](#nave)s inimigas. <br/>O [campo de força](#campo-de-forca) da [nave do jogador](#nave-do-jogador) é reduzida a zero e então o [jogador](#jogador) é atingido mais uma vez por qualquer disparo [jogador](#jogador). <br/>A [nave do jogador](#nave-do-jogador) é destruída. <br/>O [jogador](#jogador) volta ao menu principal.|
+|**Episódios**|A [nave do jogador](#nave-do-jogador) é atingida repetida e consecutivamente por disparos de [naves inimigas](#nave-inimiga). <br/>O [campo de força](#campo-de-forca) da [nave do jogador](#nave-do-jogador) é reduzida a zero e então o [jogador](#jogador) é atingido mais uma vez por qualquer disparo [jogador](#jogador). <br/>A [nave do jogador](#nave-do-jogador) é destruída. <br/>O [jogador](#jogador) volta ao menu principal.|
 
 ### Cenário 4
 
