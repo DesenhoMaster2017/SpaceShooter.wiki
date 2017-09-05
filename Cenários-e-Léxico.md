@@ -14,12 +14,12 @@ O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-est
 | | |
 |----|------|
 |**Título**|Início do [jogo](#jogo).|
-|**Objetivo**|Permitir o jogador iniciar o [jogo](#jogo).|
+|**Objetivo**|Permitir o [jogador](#jogador) iniciar o [jogo](#jogo).|
 |**Contexto**|Início do [jogo](#jogo).|
-|**Ator**|Jogador.|
-|**Recursos**|*Input* do jogador.|
+|**Ator**|[Jogador](#jogador).|
+|**Recursos**|*Input* do [jogador](#jogador).|
 |**Exceção**| - |
-|**Episódios**|O sistema oferecerá a opção de começar a partida ao jogador.|
+|**Episódios**|O sistema oferecerá a opção de começar a partida ao [jogador](#jogador).|
 
 ### Cenário 2
 
@@ -27,23 +27,23 @@ O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-est
 |----|------|
 |**Título**|Jogar uma fase.|
 |**Objetivo**|Enfrentar os desafios do [jogo](#jogo).|
-|**Contexto**|Jogador iniciou uma partida.|
-|**Ator**|Jogador, nave do jogador, naves inimigas.|
-|**Recursos**|*Input* do jogador.|
+|**Contexto**|[Jogador](#jogador) iniciou uma partida.|
+|**Ator**|[Jogador](#jogador), nave do [jogador](#jogador), naves inimigas.|
+|**Recursos**|*Input* do [jogador](#jogador).|
 |**Exceção**| - |
-|**Episódios**|O jogador fornece inputs para controlar sua nave dentro do [jogo](#jogo), podendo movimentá-la e disparar suas armas. <br/>Naves inimigas, que se movem e disparam por si, tentarão destruir a nave do jogador. <br/>O jogador tenta sobreviver com sua nave ao ataque das naves inimigas, destruindo-as e/ou desviando de seus disparos. <br/>O jogador perde o [jogo](#jogo) se sua nave for destruída.|
+|**Episódios**|O [jogador](#jogador) fornece inputs para controlar sua nave dentro do [jogo](#jogo), podendo movimentá-la e disparar suas armas. <br/>Naves inimigas, que se movem e disparam por si, tentarão destruir a nave do [jogador](#jogador). <br/>O [jogador](#jogador) tenta sobreviver com sua nave ao ataque das naves inimigas, destruindo-as e/ou desviando de seus disparos. <br/>O [jogador](#jogador) perde o [jogo](#jogo) se sua nave for destruída.|
 
 ### Cenário 3
 
 | | |
 |----|------|
 |**Título**|Perdendo o [jogo](#jogo).|
-|**Objetivo**|Encerrar uma tentativa do jogador de jogar uma fase.|
-|**Contexto**|O jogador iniciou uma partida e, durante a mesma, sua nave foi destruída.|
-|**Ator**|Jogador, nave do jogador, naves inimigas.|
-|**Recursos**|*Input* do jogador.|
-|**Exceção**|Jogador possui um *continue*.|
-|**Episódios**|A nave do jogador é atingida repetida e consecutivamente por disparos de naves inimigas. <br/>O campo de força da nave do jogador é reduzida a zero e então o jogador é atingido mais uma vez por qualquer disparo jogador. <br/>A nave do jogador é destruída. <br/>O jogador volta ao menu principal.|
+|**Objetivo**|Encerrar uma tentativa do [jogador](#jogador) de jogar uma fase.|
+|**Contexto**|O [jogador](#jogador) iniciou uma partida e, durante a mesma, sua nave foi destruída.|
+|**Ator**|[jogador](#jogador), nave do [jogador](#jogador), naves inimigas.|
+|**Recursos**|*Input* do [jogador](#jogador).|
+|**Exceção**|[Jogador](#jogador) possui um *continue*.|
+|**Episódios**|A nave do [jogador](#jogador) é atingida repetida e consecutivamente por disparos de naves inimigas. <br/>O campo de força da nave do [jogador](#jogador) é reduzida a zero e então o [jogador](#jogador) é atingido mais uma vez por qualquer disparo [jogador](#jogador). <br/>A nave do [jogador](#jogador) é destruída. <br/>O [jogador](#jogador) volta ao menu principal.|
 
 ### Cenário 4
 
