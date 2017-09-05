@@ -25,61 +25,61 @@ O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-est
 
 | | |
 |----|------|
-|**Título**|Jogar uma fase.|
+|**Título**|Jogar uma [fase](#fase).|
 |**Objetivo**|Enfrentar os desafios do [jogo](#jogo).|
 |**Contexto**|[Jogador](#jogador) iniciou uma partida.|
-|**Ator**|[Jogador](#jogador), nave do [jogador](#jogador), naves inimigas.|
+|**Ator**|[Jogador](#jogador), [nave do jogador](#nave-do-jogador), [naves inimigas](#nave-inimiga).|
 |**Recursos**|*Input* do [jogador](#jogador).|
 |**Exceção**| - |
-|**Episódios**|O [jogador](#jogador) fornece inputs para controlar sua nave dentro do [jogo](#jogo), podendo movimentá-la e disparar suas armas. <br/>Naves inimigas, que se movem e disparam por si, tentarão destruir a nave do [jogador](#jogador). <br/>O [jogador](#jogador) tenta sobreviver com sua nave ao ataque das naves inimigas, destruindo-as e/ou desviando de seus disparos. <br/>O [jogador](#jogador) perde o [jogo](#jogo) se sua nave for destruída.|
+|**Episódios**|O [jogador](#jogador) fornece inputs para controlar sua [nave](#nave) dentro do [jogo](#jogo), podendo movimentá-la e disparar suas armas. <br/>[naves inimigas](#nave-inimiga), que se movem e disparam por si, tentarão destruir a [nave do jogador](#nave-do-jogador). <br/>O [jogador](#jogador) tenta sobreviver com sua [nave](#nave) ao ataque das [naves inimigas](#nave-inimiga), destruindo-as e/ou desviando de seus disparos. <br/>O [jogador](#jogador) perde o [jogo](#jogo) se sua [nave](#nave) for destruída.|
 
 ### Cenário 3
 
 | | |
 |----|------|
 |**Título**|Perdendo o [jogo](#jogo).|
-|**Objetivo**|Encerrar uma tentativa do [jogador](#jogador) de jogar uma fase.|
-|**Contexto**|O [jogador](#jogador) iniciou uma partida e, durante a mesma, sua nave foi destruída.|
-|**Ator**|[jogador](#jogador), nave do [jogador](#jogador), naves inimigas.|
+|**Objetivo**|Encerrar uma tentativa do [jogador](#jogador) de jogar uma [fase](#fase).|
+|**Contexto**|O [jogador](#jogador) iniciou uma partida e, durante a mesma, sua [nave](#nave) foi destruída.|
+|**Ator**|[jogador](#jogador), [nave do jogador](#nave-do-jogador), [nave](#nave)s inimigas.|
 |**Recursos**|*Input* do [jogador](#jogador).|
 |**Exceção**|[Jogador](#jogador) possui um *continue*.|
-|**Episódios**|A nave do [jogador](#jogador) é atingida repetida e consecutivamente por disparos de naves inimigas. <br/>O campo de força da nave do [jogador](#jogador) é reduzida a zero e então o [jogador](#jogador) é atingido mais uma vez por qualquer disparo [jogador](#jogador). <br/>A nave do [jogador](#jogador) é destruída. <br/>O [jogador](#jogador) volta ao menu principal.|
+|**Episódios**|A [nave do jogador](#nave-do-jogador) é atingida repetida e consecutivamente por disparos de [nave](#nave)s inimigas. <br/>O campo de força da [nave do jogador](#nave-do-jogador) é reduzida a zero e então o [jogador](#jogador) é atingido mais uma vez por qualquer disparo [jogador](#jogador). <br/>A [nave do jogador](#nave-do-jogador) é destruída. <br/>O [jogador](#jogador) volta ao menu principal.|
 
 ### Cenário 4
 
 | | |
 |----|------|
-|**Título**|Enfrentar o chefe da fase.|
-|**Objetivo**|Derrotar o chefe da fase para iniciar outra fase.|
+|**Título**|Enfrentar o [chefe](#chefe) da [fase](#fase).|
+|**Objetivo**|Derrotar o [chefe](#chefe) da [fase](#fase) para iniciar outra [fase](#fase).|
 |**Contexto**|Ao chegar na parte final da partida.|
-|**Ator**|Jogador, chefe da fase.|
-|**Recursos**|*Input* do jogador.|
+|**Ator**|[Jogador](#jogador), [chefe](#chefe) da [fase](#fase).|
+|**Recursos**|*Input* do [jogador](#jogador).|
 |**Exceção**| - |
-|**Episódios**|O jogador, após enfrentar todos os desafios da fase, se encontra com o chefe da fase. <br/>O chefe da fase dispara um padrão de ataques para tentar destruir a nave do jogador. <br/>O jogador deve destruir o chefe. <br/>Ao derrotar o chefe, o jogador passa para a próxima fase.|
+|**Episódios**|O [jogador](#jogador), após enfrentar todos os desafios da [fase](#fase), se encontra com o [chefe](#chefe) da [fase](#fase). <br/>O [chefe](#chefe) da [fase](#fase) dispara um padrão de ataques para tentar destruir a [nave do jogador](#nave-do-jogador). <br/>O [jogador](#jogador) deve destruir o [chefe](#chefe). <br/>Ao derrotar o [chefe](#chefe), o [jogador](#jogador) passa para a próxima [fase](#fase).|
 
 ### Cenário 5
 
 | | |
 |----|------|
-|**Título**|Desistir da fase.|
+|**Título**|Desistir da [fase](#fase).|
 |**Objetivo**|Sair da partida em andamento.|
-|**Contexto**|O jogador iniciou uma partida e parou o [jogo](#jogo).|
-|**Ator**|Jogador.|
-|**Recursos**|*Input* do jogador.|
+|**Contexto**|O [jogador](#jogador) iniciou uma partida e parou o [jogo](#jogo).|
+|**Ator**|[Jogador](#jogador).|
+|**Recursos**|*Input* do [jogador](#jogador).|
 |**Exceção**| - |
-|**Episódios**|O jogador está no meio da partida e pressiona o botão de parar o [jogo](#jogo). <br/>Ao parar o [jogo](#jogo), o jogador é apresentado com as opções de desistir da partida ou continuar. <br/>Se o jogador escolher desistir da partida ele volta para a tela de início do [jogo](#jogo).|
+|**Episódios**|O [jogador](#jogador) está no meio da partida e pressiona o botão de parar o [jogo](#jogo). <br/>Ao parar o [jogo](#jogo), o [jogador](#jogador) é apresentado com as opções de desistir da partida ou continuar. <br/>Se o [jogador](#jogador) escolher desistir da partida ele volta para a tela de início do [jogo](#jogo).|
 
 ### Cenário 6
 
 | | |
 |----|------|
 |**Título**|Gravando a pontuação.|
-|**Objetivo**|Perpetuar a pontuação obtida pelo jogador.|
-|**Contexto**|O jogador perdeu o [jogo](#jogo) ou passou de todas as fases.|
-|**Ator**|Jogador.|
-|**Recursos**|*Input* do jogador.|
+|**Objetivo**|Perpetuar a pontuação obtida pelo [jogador](#jogador).|
+|**Contexto**|O [jogador](#jogador) perdeu o [jogo](#jogo) ou passou de todas as [fases](#fase).|
+|**Ator**|[Jogador](#jogador).|
+|**Recursos**|*Input* do [jogador](#jogador).|
 |**Exceção**| - |
-|**Episódios**|O jogador é solicitado a gravar sua pontuação. <br/>O jogador insere até 3 caracteres para representar sua pontuação. <br/>A pontuação fica gravada na memória do [jogo](#jogo).|
+|**Episódios**|O [jogador](#jogador) é solicitado a gravar sua pontuação. <br/>O [jogador](#jogador) insere até 3 caracteres para representar sua pontuação. <br/>A pontuação fica gravada na memória do [jogo](#jogo).|
 
 ### Cenário 7
 
@@ -87,11 +87,11 @@ O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-est
 |----|------|
 |**Título**|Ver pontuações passadas.|
 |**Objetivo**|Verificar pontuações obtidas anteriormente.|
-|**Contexto**|O jogador está no menu principal do [jogo](#jogo).|
-|**Ator**|Jogador.|
-|**Recursos**|*Input* do jogador.|
+|**Contexto**|O [jogador](#jogador) está no [Menu Principal](#menu-principal) do [jogo](#jogo).|
+|**Ator**|[Jogador](#jogador).|
+|**Recursos**|*Input* do [jogador](#jogador).|
 |**Exceção**| - |
-|**Episódios**|O jogador seleciona a opção '*Leaderboard*' no Menu Principal do [jogo](#jogo). <br/>Na tela será mostrado um placar com todas as pontuações gravadas anteriormente.|
+|**Episódios**|O [jogador](#jogador) seleciona a opção '*Leaderboard*' no [Menu Principal](#menu-principal) do [jogo](#jogo). <br/>Na tela será mostrado um placar com todas as pontuações gravadas anteriormente.|
 
 ### Cenário 8
 
@@ -99,11 +99,11 @@ O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-est
 |----|------|
 |**Título**|Parar a partida.|
 |**Objetivo**|Suspender a partida em andamento.|
-|**Contexto**|O jogador está jogando em uma fase.|
-|**Ator**|Jogador.|
-|**Recursos**|*Input* do jogador.|
+|**Contexto**|O [jogador](#jogador) está jogando em uma [fase](#fase).|
+|**Ator**|[Jogador](#jogador).|
+|**Recursos**|*Input* do [jogador](#jogador).|
 |**Exceção**| - |
-|**Episódios**|O jogador aperta o botão designado para o parar a partida. <br/>O [jogo](#jogo) trava no estado em que estava quando o jogador apertou o botão. <br/>O jogador pode apertar o mesmo botão novamente para retornar ao [jogo](#jogo).|
+|**Episódios**|O [jogador](#jogador) aperta o botão designado para o parar a partida. <br/>O [jogo](#jogo) trava no estado em que estava quando o [jogador](#jogador) apertou o botão. <br/>O [jogador](#jogador) pode apertar o mesmo botão novamente para retornar ao [jogo](#jogo).|
 
 ***
 
