@@ -42,8 +42,8 @@ O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-est
 |**Contexto**|O [jogador](#jogador) iniciou uma partida e, durante a mesma, sua [nave](#nave) foi destruída.|
 |**Ator**|[jogador](#jogador), [nave do jogador](#nave-do-jogador), [naves inimigas](#nave-inimiga).|
 |**Recursos**|*Input* do [jogador](#jogador).|
-|**Exceção**|[Jogador](#jogador) possui um *continue*.|
-|**Episódios**|A [nave do jogador](#nave-do-jogador) é atingida repetida e consecutivamente por disparos de [nave](#nave)s inimigas. <br/>O campo de força da [nave do jogador](#nave-do-jogador) é reduzida a zero e então o [jogador](#jogador) é atingido mais uma vez por qualquer disparo [jogador](#jogador). <br/>A [nave do jogador](#nave-do-jogador) é destruída. <br/>O [jogador](#jogador) volta ao menu principal.|
+|**Exceção**|[Jogador](#jogador) possui um [continue](#continue).|
+|**Episódios**|A [nave do jogador](#nave-do-jogador) é atingida repetida e consecutivamente por disparos de [nave](#nave)s inimigas. <br/>O [campo de força](#campo-de-forca) da [nave do jogador](#nave-do-jogador) é reduzida a zero e então o [jogador](#jogador) é atingido mais uma vez por qualquer disparo [jogador](#jogador). <br/>A [nave do jogador](#nave-do-jogador) é destruída. <br/>O [jogador](#jogador) volta ao menu principal.|
 
 ### Cenário 4
 
@@ -73,13 +73,13 @@ O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-est
 
 | | |
 |----|------|
-|**Título**|Gravando a pontuação.|
-|**Objetivo**|Perpetuar a pontuação obtida pelo [jogador](#jogador).|
+|**Título**|Gravando a [pontuação](#pontuar).|
+|**Objetivo**|Perpetuar a [pontuação](#pontuar) obtida pelo [jogador](#jogador).|
 |**Contexto**|O [jogador](#jogador) perdeu o [jogo](#jogo) ou passou de todas as [fases](#fase).|
 |**Ator**|[Jogador](#jogador).|
 |**Recursos**|*Input* do [jogador](#jogador).|
 |**Exceção**| - |
-|**Episódios**|O [jogador](#jogador) é solicitado a gravar sua pontuação. <br/>O [jogador](#jogador) insere até 3 caracteres para representar sua pontuação. <br/>A pontuação fica gravada na memória do [jogo](#jogo).|
+|**Episódios**|O [jogador](#jogador) é solicitado a gravar sua [pontuação](#pontuar). <br/>O [jogador](#jogador) insere até 3 caracteres para representar sua [pontuação](#pontuar). <br/>A [pontuação](#pontuar) fica gravada na memória do [jogo](#jogo).|
 
 ### Cenário 7
 
@@ -91,7 +91,7 @@ O objetivo dos cenários é descrever, utilizando uma linguagem natural semi-est
 |**Ator**|[Jogador](#jogador).|
 |**Recursos**|*Input* do [jogador](#jogador).|
 |**Exceção**| - |
-|**Episódios**|O [jogador](#jogador) seleciona a opção '*Leaderboard*' no [Menu Principal](#menu-principal) do [jogo](#jogo). <br/>Na tela será mostrado um placar com todas as pontuações gravadas anteriormente.|
+|**Episódios**|O [jogador](#jogador) seleciona a opção '*Leaderboard*' no [Menu Principal](#menu-principal) do [jogo](#jogo). <br/>Na tela será mostrado um [placar](#placar) com todas as pontuações gravadas anteriormente.|
 
 ### Cenário 8
 
