@@ -1,51 +1,51 @@
-## Names - attributes, variables, methods, class and constants
-Every variable must have their names in english;  
-Every branch, commit and issue must be written in english;  
-The variable names must be written on “camelCase” rule, with significant names.  
-Example:
+## Nomes - atributos, variáveis, métodos, classes e constantes
+Cada variável deve ter o seu nome em Inglês;  
+Cada branch, commit e issue deve ser escrito em Inglês;  
+O nome de variáveis deve ser escrito em camelCase, com nomes significativos.  
+Exemplo:
 
           float thisIsAVariable;
-The function names must be written on “camelCase” rule, with significant names.  
-Example:
+O nome de funções deve ser escrito em camelCase, com nomes significativos.  
+Exemplo:
 
           void methodOne();
-The class names must follow the CamelCase rule.  
-Example:
+O nome de classes deve seguir o padrão CamelCase.  
+Exemplo:
 
           class MyClass;
-The constant names must be written with capital letters, separating the words with ‘_’.  
-Example:
+O nome de constantes deve ser escrito com letras maiúsculas, separando as palavras com ‘_’.  
+Exemplo:
 
           const int NUMBER_PEOPLE;
 
 
-##  Notation to strings:
-It must be used double quotation mark ("") instead of single quotation mark ('') in all possible cases.  
-Example:
+##  Notação para strings:
+Deve ser usado aspas duplas ("") ao invés de aspas simples ('') em todos casos possiveis.  
+Exemplo:
 
           askClientName = "Writes client's name: ";
 
 
-## Use of parentheses:
-It must be used on the following cases.  
-Examples:  
-* Conditionals:
+## Uso de parênteses:
+Deve ser usado nos seguintes casos.  
+Exemplos:  
+* Condicionais:
 
           if (valueTotal == valueMonth && valueMonth == valueDay)
-* Functions:
+* Funções:
 
           void rankingSchool(int value)
 
 
-## Use of braces:
-It must open the keys on the below line.  
-Examples:
-* Conditionals:
+## Use de chaves:
+Deve ser aberta as chaves na mesma linha.  
+Exemplos:
+* Condicionais:
 
           if (valueTotal == valueMonth and valueMonth == valueDay) {
             // Do Something
           }
-* Functions:
+* Funções:
 
           float calculatesProfit(int days) {
             // Do Something Else
@@ -56,55 +56,55 @@ Examples:
             // To Do
           }
 
-## Line​ ​length and identation:
-Avoid lines longer than 120 characters;  
-When a statement won't fill in a single line, it may be necessary to break it;  
-Indent with 4 spaces — pick one and stick with it. Be consistent. Do not indent with the TAB key — your indents will generally be way too wide.  
-Example:  
+## Tamanho da linha e indentação:
+Evitar linhas maiores do que 120 caracteres;  
+Quando uma declaração não preencher em uma única linha, pode ser necessário quebrá-la;  
+Indente com 4 espaços simples — Seja consistente.  Não indente com a tecla TAB.  
+Exemplo:  
 
 
           if (personAge < 18 && // There is more than 80 characters here
               personVip == NULL )
 
-## Spacing:
-It must be put a blank (' ') on the following cases.  
-Examples:
-  * Conditionals (after if and between the variables):
+## Espaçamento:
+Deve ser colocado um espaço em branco (' '), nos seguintes casos.  
+Exemplos:
+  * Condicionais (depois do if e entre as variáveis):
 
           if (schoolBase > schoolCompare)
-  * Functions (between the parameters):
+  * Funções (entre os parâmetros):
 
           cleanFields(allFields, personEnterprise)
-  * Comment:  
+  * Comentário:  
   
-       One line comment:
+       Comentário de 1 linha:
 
                 // This method is responsible to calculate ENADE's grades
 
-       More than one line comment:
+       Comentário de mais de uma linha:
 
                 /* This method is responsible to show ENADE's grades
                  * with University's Name, University's City and
                  * University's State */
 
-  * Math Operations:
+  * Operações matemáticas:
 
          (valueMonth * amountMonth) / (quantityEmployees)
          (“The month value is” + valueMonth);
 
-  * It must not exist a blank character after parenthesis or double quotation mark:
+  * Não deve existir um espaço em branco depois do parênteses ou aspas duplas:
 
             strWarning = (“Type Again:”);
 
 
-## Line break
-There should not be an extra line break between a function declaration and the begining of the code.  
-Examples:
+## Quebra de linha
+Não deve existir uma linha extra entre a declaração da função e o começo do código.  
+Exemplos:
 
             if(quantityProduct == quantityStorage) {
                // ToDo
             }
-There should be an extra line break between programming blocks:
+Deve existir uma linha extra entre blocos de programação:
 
             for(state = 0; state < numberStateCountry; state = state + 1) {
                 // ToDo
@@ -113,16 +113,16 @@ There should be an extra line break between programming blocks:
             for(school = 0; school < numberSchoolState; school = school + 1) {
                // ToDo
             }
-There should be a line break between the parameters of the builders:
+Deve existir uma quebra de linha entre os parâmetros dos construtores:
 
             public Client(String name,
                           String cpf,
                           String telephone,
                           String age,
                           Address address) {
-               // Constructor
+               // Construtor
             }
-There should be a line break after the header of a class
+Deve existir uma quebra de linha depois do cabeçalho da classe
 
           /**********************************************************
            * File: GestaoEmpresa.java
@@ -135,30 +135,30 @@ There should be a line break after the header of a class
 
 
 
-## Comments:
-Every function must have an explanatory comment block in english starting with ‘/*’ and ending with ‘*/’.    
-Examples:
+## Comentários:
+Cada função deve ter um bloco de comentário explicatório em inglês, começando com /* e terminando com */.    
+Exemplos:
 
             /* This function calculates the profit
              * of the month in the sales department */
-Every block has an explanatory comment
+Cada bloco tem um comentário explicatório
 
             // This sum calculates the amount of money spent on a given time period
 
 
-## Header:
-Every file must have a header containing one line with the name of the file and another with the purpose of the file.    
-Example:
+## Cabeçalho:
+Cada arquivo deve ter um cabeçalho contendo uma linha com o nome do arquivo e outra com o propósito do arquivo.    
+Exemplo:
 
              /************************************************
               * File: JuridicalClient.java
               * Purpose: JuridicalClient class implementation.
               *************************************************/
 
-## Exception handling:
-The exception handling follows the same pattern already presented here for conditional if.  
-The catch will begin after a simple space in the same line to which the try key closes.  
-Example:
+## Manipulação de exceção:
+A manipulação de exceção segue o mesmo padrão aqui apresentado para a condicional if.  
+O catch irá começar depois de um espaço simples na mesma linha que a chave do try irá ser fechada.  
+Exemplo:
 
 
           Try {
