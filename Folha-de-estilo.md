@@ -1,6 +1,6 @@
 ## Nomes - atributos, variáveis, métodos, classes e constantes
 Cada variável deve ter o seu nome em Inglês;  
-Cada branch, commit e issue deve ser escrito em Inglês;  
+Cada branch, commit e issue deve ser escrito em português;  
 O nome de variáveis deve ser escrito em camelCase, com nomes significativos.  
 Exemplo:
 
