@@ -13,7 +13,7 @@
       6 (horas) * 26,04 (custo por hora) * 8 (integrantes)
 
 
-| Sprint | Semanas | Preço total |
+| Sprint | Semanas | Preço estimado total |
 | ----- | ----- |  ---------- |
 | Sprint 1 | 2 | R$2499,84 |
 | Sprint 2 | 2 | R$2499,84 |
