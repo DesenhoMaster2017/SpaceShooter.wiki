@@ -12,7 +12,7 @@
 ### Pré-Projeto
 
 | Descrição                           | _Sprint_ | Datas |
-| ---                                 | ---      | ---   |
+| :---:                               | :---:    | :---: |
 | _Início do Trabalho 1_              |          | 11/08 |
 | Elicitar Requisitos                 |          | 18/08 |
 | Definir Metodologia                 |          | 18/08 |
