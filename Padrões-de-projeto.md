@@ -1,8 +1,7 @@
 # 1. Observer
 ### 1.1 Contexto
 
-Falar sobre o padrão brevemente
-Falar por que foi utilizado
+O Observer é um padrão de projeto que permite que quando um objeto é modificado, todos os outros objetos interessados sejam notificados por essa mudança e tomem uma ação. No jogo desenvolvido, a interface que mostra informações para jogador está interessada em observar as mudanças que ocorrem com os atributos da nave do jogador e com o escudo da nave. Assim, a interface pode mostrar quais são os valores atualizados dos atributos dos objetos de maneira gráfica.
 
 ### 1.2 Diagrama da implementação
 [[images/Observer.png]]
