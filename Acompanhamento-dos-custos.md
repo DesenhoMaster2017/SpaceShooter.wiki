@@ -25,5 +25,7 @@
 
 [[images/raw_costs.png]]
 
-### Gráfico de Acompanhamento
+Na tabela, o fator de conclusão é o valor que identifica o quanto planejado foi executado na _sprint_.
+
+## Gráfico de Acompanhamento
 [[images/cost_graphics.png]]
