@@ -4,10 +4,10 @@ Diagrama:
 Código:
 
         public interface GameEntityObserver {
-			public void notifyObserver(Object entity);
-		}
+		public void notifyObserver(Object entity);
+	}
 
-		public class HUD implements GameEntityObserver{
+	public class HUD implements GameEntityObserver{
 
 			private Sprite shieldLifeBar;
 			private Sprite shieldLifeBarOrnament;
