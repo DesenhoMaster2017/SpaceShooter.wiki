@@ -1,7 +1,7 @@
 # Observer
 ### Diagrama:
 [[images/Observer.png]]  
-# Código:
+### Código:
 
     public interface GameEntityObserver {
 		public void notifyObserver(Object entity);
@@ -89,10 +89,10 @@ public class GameEntity extends Sprite {
 }
 		
 
-# Grasp:
+### Grasp:
 * tipo
 
-## Command
-# Diagrama:
-# Código:
-# Grasp:
+# Command
+### Diagrama:
+### Código:
+### Grasp:
