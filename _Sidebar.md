@@ -32,3 +32,4 @@
 - [[Folha de estilo]]
 - [[Gestão e configuração de software]]
 - [[Padrões de projeto]]
+- [[Padrões Grasps]]
