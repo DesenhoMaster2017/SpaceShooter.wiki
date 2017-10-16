@@ -3,6 +3,7 @@
 | 25/08/2017 | 1.0     | Primeiras estimativas                         | Leonardo  |
 | 03/09/2017 | 1.1     | Atualização dos custos pelas novas _sprints_  | Leonardo  |
 | 14/10/2017 | 1.2     | Atualização dos custos do trabalho 1          | Leonardo  |
+| 15/10/2017 | 1.3     | Inserção do gráfico e dados atualizados       | Leonardo  |
 
 ## Estimativa inicial de custos
 
