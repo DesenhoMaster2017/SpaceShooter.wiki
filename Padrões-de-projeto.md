@@ -1,7 +1,7 @@
 # Observer
-### Diagrama:
+### Diagrama
 [[images/Observer.png]]  
-### Código:
+### Código
 
     public interface GameEntityObserver {
 		public void notifyObserver(Object entity);
