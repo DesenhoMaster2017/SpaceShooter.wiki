@@ -4,3 +4,7 @@
 - [[Ata de Reunião 23/08]]
 - [[Ata de Reunião 29/08]]
 - [[Ata de Reunião 02/09]]
+- [[Ata de Reunião 06/09]]
+- [[Ata de Reunião 19/09]]
+- [[Ata de Reunião 22/09]]
+- [[Ata de Reunião 10/10]]
