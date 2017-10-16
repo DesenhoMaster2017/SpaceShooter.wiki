@@ -9,6 +9,7 @@
 * Miguél
 * Kléber
 ---
+### Metas próxima entrega:
 * Implementação de histórias de usuário (Todos)
 * Definição de Novas histórias até entrega (Todos)
 * Refatorar NRF, colocando alternativas (Isaac e Kleber)
