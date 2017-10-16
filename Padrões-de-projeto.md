@@ -47,7 +47,46 @@ Código:
 			}	
 		}
 	}
+---
+public class GameEntity extends Sprite {
 
+	public String name;
+	protected int life = 1;
+	private boolean isDead = false;
+	public Double velx = 0.0;
+	public Double vely = 0.0;
+	private GameEntityObserver observer;
+	
+	private double entityLimit = 1000; // Kill entity after leaving bounds
+	
+	public GameEntity(String fileName) { }
+	
+	public GameEntity(String fileName, int life) { }
+
+  	//Life getter and setter
+	public int getLife() { }
+	
+	public void setLife(int newLife){ }
+
+	//Observer getter and setter
+	public int getObserver() { }
+	
+	public void setObserver(int newObserver){ }
+	
+	@Override
+	public void update(){ }
+	
+	//Trigger an event when contact happens
+	public void didContact(GameEntity entity) { }
+	
+	public void receiveDamage(int damage){ }
+	
+	protected void die(){ }
+	
+	public void destroy(){ }
+
+	public void reborn(){ }
+}
 		
 
 Grasp:
