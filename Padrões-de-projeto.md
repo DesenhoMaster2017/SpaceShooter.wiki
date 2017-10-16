@@ -1,7 +1,12 @@
-# Observer
-### Diagrama
-[[images/Observer.png]]  
-### Código
+# 1. Observer
+### 1.1 Contexto
+
+Falar sobre o padrão brevemente
+Falar por que foi utilizado
+
+### 1.2 Diagrama da implementação
+[[images/Observer.png]]
+### 1.3 Código da implementação
 
     public interface GameEntityObserver {
 		public void notifyObserver(Object entity);
@@ -48,46 +53,52 @@
 		}
 	}
 ---
-public class GameEntity extends Sprite {
+	public class GameEntity extends Sprite {
 
-	public String name;
-	protected int life = 1;
-	private boolean isDead = false;
-	public Double velx = 0.0;
-	public Double vely = 0.0;
-	private GameEntityObserver observer;
-	
-	private double entityLimit = 1000; // Kill entity after leaving bounds
-	
-	public GameEntity(String fileName) { }
-	
-	public GameEntity(String fileName, int life) { }
+		public String name;
+		protected int life = 1;
+		private boolean isDead = false;
+		public Double velx = 0.0;
+		public Double vely = 0.0;
+		private GameEntityObserver observer;
+		
+		private double entityLimit = 1000; // Kill entity after leaving bounds
+		
+		public GameEntity(String fileName) { }
+		
+		public GameEntity(String fileName, int life) { }
 
-  	//Life getter and setter
-	public int getLife() { }
-	
-	public void setLife(int newLife){ }
+	  	//Life getter and setter
+		public int getLife() { }
+		
+		public void setLife(int newLife){ }
 
-	//Observer getter and setter
-	public int getObserver() { }
-	
-	public void setObserver(int newObserver){ }
-	
-	@Override
-	public void update(){ }
-	
-	//Trigger an event when contact happens
-	public void didContact(GameEntity entity) { }
-	
-	public void receiveDamage(int damage){ }
-	
-	protected void die(){ }
-	
-	public void destroy(){ }
+		//Observer getter and setter
+		public int getObserver() { }
+		
+		public void setObserver(int newObserver){ }
+		
+		@Override
+		public void update(){ }
+		
+		//Trigger an event when contact happens
+		public void didContact(GameEntity entity) { }
+		
+		public void receiveDamage(int damage){ }
+		
+		protected void die(){ }
+		
+		public void destroy(){ }
 
-	public void reborn(){ }
-}
+		public void reborn(){ }
+	}
 
-# Command
-### Diagrama
-### Código
+# 2. Command
+### 2.1 Contexto
+### 2.2 Diagrama da implementação
+#### 2.2.1 Padrão original
+#### 2.2.2 Adaptação
+
+(Colocar esse tópico caso exista e explicar a adaptação.)
+
+### 2.3 Código da implementação
