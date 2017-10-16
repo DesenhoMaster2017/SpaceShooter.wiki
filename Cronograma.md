@@ -9,8 +9,6 @@
 
 ## Cronograma do Trabalho 1
 
-### Pré-Projeto
-
 | Descrição                           | _Sprint_ | Datas |
 | :---:                               | :---:    | :---: |
 | _Início do Trabalho 1_              |          | 11/08 |
