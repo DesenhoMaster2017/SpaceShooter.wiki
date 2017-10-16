@@ -1,5 +1,5 @@
-## Observer
-# Diagrama:
+# Observer
+### Diagrama:
 [[images/Observer.png]]  
 # Código:
 
