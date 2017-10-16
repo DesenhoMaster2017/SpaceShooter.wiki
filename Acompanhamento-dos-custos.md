@@ -3,6 +3,7 @@
 | 25/08/2017 | 1.0     | Primeiras estimativas                         | Leonardo  |
 | 03/09/2017 | 1.1     | Atualização dos custos pelas novas _sprints_  | Leonardo  |
 | 14/10/2017 | 1.2     | Atualização dos custos do trabalho 1          | Leonardo  |
+| 15/10/2017 | 1.3     | Inserção dos gráficos                         | Leonardo  |
 
 ## Estimativa inicial de custos
 
@@ -20,12 +21,7 @@
 | Sprint 1                 | 2       | R$2.499,84           |
 | Sprint 2                 | 2       | R$2.499,84           |
 | Sprint 3                 | 2       | R$2.499,84           |
-| **Custo total estimado** | **10**  | **R$12.499,2**       |
+| **Custo total estimado** | **10**  | **R$12.499,20**       |
 
 ## Acompanhamento dos Custos
 
-| Sprint  |  Semanas | PV        | AC        | EV        | CV    | SV    | CPI   | SPI    |
-| :-----: | :-----:  | -----     | -----     | -----     | ----- | ----- | ----- | ------ | 
-| 1       | 2        | R$2499,84 |  |  |  |  |  |  | 
-| 2       | 2        |  |  |  |  |  |  |  | 
-| 3       | 2        |  |  |  |  |  |  |  |  
