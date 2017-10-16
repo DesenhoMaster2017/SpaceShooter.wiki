@@ -87,12 +87,7 @@ public class GameEntity extends Sprite {
 
 	public void reborn(){ }
 }
-		
-
-### Grasp:
-* tipo
 
 # Command
-### Diagrama:
-### Código:
-### Grasp:
+### Diagrama
+### Código
