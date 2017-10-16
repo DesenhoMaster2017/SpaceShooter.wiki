@@ -30,5 +30,5 @@
 
 - [[Escolha de linguagem]]
 - [[Folha de estilo]]
-- [[Gestão e Configuração de Software]]
+- [[Gestão e configuração de software]]
 - [[Padrões de projeto]]
