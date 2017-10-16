@@ -1,6 +1,6 @@
 ## Double Wings: GammaDust
 
-Double Wings: GammaDust é um jogo do gênero _shoot'em up_ onde o jogador controla a grande piloto Ada Wings acompanhada por seu parceiro Junkyard. Juntos eles devem enfrentar vários perigos para salvar o universo da Legião Livre.
+Double Wings: GammaDust é um jogo do gênero _shoot'em up_ onde o jogador controla a grande piloto Ada Wings, onde ela deve enfrentar vários perigos para salvar o universo da Legião Livre.
 
 ## Equipe do projeto
 
