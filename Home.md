@@ -1,4 +1,4 @@
-![](https://i.imgur.com/FhqNmeN.png)
+![Hola guapo](https://i.imgur.com/fB19BcU.png)
 ## Double Wings: GammaDust
 
 Double Wings: GammaDust é um jogo do gênero _shoot'em up_ onde o jogador controla a grande piloto Ada Wings, onde ela deve enfrentar vários perigos para salvar o universo da Legião Livre.
