@@ -4,6 +4,6 @@ GRASPs:
 * Especialista
 * Baixo Acoplamento
 * Polimorfismo
-* Encapsulamento
+* Alta Coesão
 
 [[/images/Command.png]]
