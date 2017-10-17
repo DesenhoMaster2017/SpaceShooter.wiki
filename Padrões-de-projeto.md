@@ -119,99 +119,99 @@ Houve uma adapatação desse padrão de projeto, pois foram adicionados outros m
 
 ### 3.3 Código da implementação
 
-public abstract class GameScene {
-	
-	protected GameController game;
-	protected Keyboard keyboard; 
-	
-    public abstract void update();
-    
-    public void configure(GameController game){
-    	this.game = game;
-    	this.keyboard = game.keyboard;
-    	
-    	System.out.println("keyboard: " + keyboard);
-    	
-    	initialSetup();
-    	viewSetup();
-    }
+	public abstract class GameScene {
 		
-	protected abstract void initialSetup();
-	protected abstract void viewSetup();
-	
-	public void destroy(){
-		this.game = null;
-		this.keyboard = null;
+		protected GameController game;
+		protected Keyboard keyboard; 
+		
+		public abstract void update();
+		
+		public void configure(GameController game){
+			this.game = game;
+			this.keyboard = game.keyboard;
+			
+			System.out.println("keyboard: " + keyboard);
+			
+			initialSetup();
+			viewSetup();
+		}
+			
+		protected abstract void initialSetup();
+		protected abstract void viewSetup();
+		
+		public void destroy(){
+			this.game = null;
+			this.keyboard = null;
+		}
+		
 	}
-	
-}
 
 ---
 
-public class GameOver extends GameScene implements CountDownTimerEnds {
+	public class GameOver extends GameScene implements CountDownTimerEnds {
+			
+		// Sprite on scene
+		private GameImage background;
+		private Sprite gameOver;
 		
-	// Sprite on scene
-	private GameImage background;
-	private Sprite gameOver;
-	
-	@Override
-	public void initialSetup() { }
+		@Override
+		public void initialSetup() { }
 
-	@Override
-	protected void viewSetup() { }
-	
-	//Time wait to transit between scene
-	public void timeWait(){ }
-	
-	//Update image Sprite on Screen
-	public void update() { }
-	
-	//Method to return to main Menu
-	@Override
-	public void terminate() { }
-	
-	@Override
-	public void updateImageForIndex(int index) { }
+		@Override
+		protected void viewSetup() { }
+		
+		//Time wait to transit between scene
+		public void timeWait(){ }
+		
+		//Update image Sprite on Screen
+		public void update() { }
+		
+		//Method to return to main Menu
+		@Override
+		public void terminate() { }
+		
+		@Override
+		public void updateImageForIndex(int index) { }
 
-}
+	}
 
 ---
 
-public class MenuScene extends GameScene {
-	//GameScene constants
-	private static final int DISTANCE_TITLE_BUTTON = WindowConstants.HEIGHT/24;
-	private static final int DISTANCE_BETWEEN_BUTTONS = WindowConstants.HEIGHT/48;
-	private static GameScene firstLevel;
-	
-	private OptionMenu selectedMenuOption = OptionMenu.Start_Game;//Define initial menu option
-	
-	// Sprites on scene
-	private GameImage background;
-	private Sprite title;
-	private Sprite arrow;
-	private ArrayList<Sprite> buttons = new ArrayList<Sprite>();
-	
-	@Override
-	protected void initialSetup(){ }
-	
-	@Override
-	protected void viewSetup(){ }
-	
-	//Add buttons to array
-	private void appendButtons() { }
-	
-	//Check keyboard and update Menu option
-	private void checkMenuOption() { }
-	
-	private void moveArrow() { }
-	
-	//Draw scene elements
-	private void draw() { }
-	
-	public GameScene firstStage(){ }
-	
-	//Check keyboard enter and dispatch new scene
-	private void checkButtonSelection(){ }
-	
-	public void update(){ }
-}
+	public class MenuScene extends GameScene {
+		//GameScene constants
+		private static final int DISTANCE_TITLE_BUTTON = WindowConstants.HEIGHT/24;
+		private static final int DISTANCE_BETWEEN_BUTTONS = WindowConstants.HEIGHT/48;
+		private static GameScene firstLevel;
+		
+		private OptionMenu selectedMenuOption = OptionMenu.Start_Game;//Define initial menu option
+		
+		// Sprites on scene
+		private GameImage background;
+		private Sprite title;
+		private Sprite arrow;
+		private ArrayList<Sprite> buttons = new ArrayList<Sprite>();
+		
+		@Override
+		protected void initialSetup(){ }
+		
+		@Override
+		protected void viewSetup(){ }
+		
+		//Add buttons to array
+		private void appendButtons() { }
+		
+		//Check keyboard and update Menu option
+		private void checkMenuOption() { }
+		
+		private void moveArrow() { }
+		
+		//Draw scene elements
+		private void draw() { }
+		
+		public GameScene firstStage(){ }
+		
+		//Check keyboard enter and dispatch new scene
+		private void checkButtonSelection(){ }
+		
+		public void update(){ }
+	}
