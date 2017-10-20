@@ -24,5 +24,5 @@ Polimorfismo é tabém um prinicípio da Orientação a Objetos e foi largamente
 Análogo ao Encapsulamento da Orientação a Objetos, foi usado uniformemente pelo código, segundo o bom senso dos programadores. Por exemplo, a classe [MoveCommand](https://github.com/DesenhoMaster2017/SpaceShooter/blob/master/DoubleWings/src/commands/MoveCommand.java) protege o método moveActor de uso e modificação externa, utilizando-se do identificador de acesso 'private'. Assim, o método se torna apenas de uso interno.
 
 ## 7. Especialista na informação
-Trata-se de delegar responsabilidades a uma classe que tenha informações suficientes para cumpri-las. Basicamente, dar as devidas responsabilidades para uma classe em que "faça sentdo" possuí-las. É intimamente associado ao Baixo Acoplamento e Alta Coesão para criar código de boa qualidade.
+Trata-se de delegar responsabilidades a uma classe que tenha informações suficientes para cumpri-las. Basicamente, dar as devidas responsabilidades para uma classe em que "faça sentido" possuí-las. É intimamente associado ao Baixo Acoplamento e Alta Coesão para criar código de boa qualidade.
 O padrão está uniformemente aplicado pelo código, segundo o bom senso dos programadores.
