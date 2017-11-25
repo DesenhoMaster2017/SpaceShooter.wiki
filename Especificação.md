@@ -24,4 +24,4 @@ Jplay é uma biblioteca para criação de jogos 2D na linguagem Java criada por 
 Java é uma linguagem cuja sintaxe não é muito fácil. É fortemente orientada a objetos e é interpretada tornando-a um pouco mais lenta que as anteriores, o que pesa dependendo de onde e como vai ser usado. Apesar disso aos poucos a comunidade vai lançando alguns jogos nessa linguagem, apesar de serem raríssimos títulos comerciais com essa linguagem sendo que a maioria dos jogos desenvolvidos são de estudantes e pessoas que fazem isso por hobby.
 
 ### Licensa
-A lincensa utilizada nesse projeto é a [[GPL v3]]
+A lincensa adotada para o projeto é a [[GPL v3]]
