@@ -1,8 +1,8 @@
-# [Home](Home)
+# [Home](Home) :house_with_garden:
 
 - [[Game Design Document]]
 
-### Gestão do projeto
+### Gestão do projeto :bar_chart:
 ---
 
 - [[Cronograma]]
@@ -19,7 +19,7 @@
 - [[Acompanhamento dos custos]]
 - [[Quadros de conhecimentos]]
 
-### Elicitação
+### Elicitação :pencil2:
 ---
 
 - [[Processo de Engenharia de Requisitos]]
@@ -28,7 +28,7 @@
 - [[Protótipos]]
 - [[Rich Picture]]
 
-### Modelagem
+### Modelagem :triangular_ruler:
 ---
 
 - [[Modelo de domínio]]
@@ -37,7 +37,7 @@
 - [[NFR Framework]]
 - [[Cenários e Léxico]]
 
-### Desenvolvimento
+### Desenvolvimento :computer:
 ---
 
 - [[Escolha de linguagem]]
@@ -46,7 +46,7 @@
 - [[Padrões de projeto]]
 - [[Padrões GRASPS]]
 
-### Framework
+### Framework :wrench:
 ---
 
 - [[Especificação]]
