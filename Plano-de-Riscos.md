@@ -3,12 +3,13 @@
 |:-----:|:------:|:---------:|:-------:|
 |25/08/2017|1.0|Plano inicial|Isaac|
 |02/09/2017|1.1|Refinamentos|Leonardo|
+|22/11/2017|2.0|Atualização dos riscos|Leonardo|
 
 ## Introdução
 
 O Plano de Gerenciamento de Riscos descreve como as atividades de gerenciamento dos riscos serão estruturadas e executadas. Isso porque, em um projeto existem diversos riscos, podendo ser tanto riscos negativos quanto positivos, que afetam diretamente escopo, cronograma, custo e qualidade. Assim sendo, este documento tem como objetivo de definir como serão mantidos os riscos, para em sequência, identificá-los e propor ações contra, ou a favor.
 
-## Processo de Gerenciamento dos Riscos
+### Processo de Gerenciamento dos Riscos
 
 O processo de gerenciamento de riscos dá a visão do que será realizado com relação aos riscos.
 
@@ -22,14 +23,14 @@ O processo de gerenciamento de riscos dá a visão do que será realizado com re
 
 * **Monitorar:** Consiste em controlar os riscos durante o projeto, avaliando as suas causas. Uma prática que pode ser adotada nesta atividade é atribuir pessoas responsáveis por realizar o monitoramento.
 
-## Categoria dos Riscos
+### Categoria dos Riscos
 
 * **Técnico:** Requisitos, Tecnologia, Confiabilidade, Usabilidade, Desempenho, Qualidade.
 * **Externo:** Políticas, Infraestrutura, Condições climáticas.
 * **Organizacional:** Dependências do projeto.
 * **Gerencial:** Planejamento, Controle.
 
-## Definições de Probabilidade, Impacto dos Riscos e Matriz de Probabilidade e Impacto
+### Definições de Probabilidade, Impacto dos Riscos e Matriz de Probabilidade e Impacto
 
 Para que seja possível qualificar os riscos é necessário definir critérios de probabilidade e impacto em diferentes níveis. Os pesos estipulados em cada um auxiliam na confecção da matriz de probabilidade e impacto.
 
@@ -67,13 +68,13 @@ Muito Alta | 5 | 10 | 15 | 20 | 25
 
 Com base na matriz apresentada é possível determina o nível de prioridade de cada risco como consequência dos intervalos definidos.
 
-Prioridade | intervalo 
+Prioridade | intervalo
 -------|-----
 Baixa | 1 - 5
 Média | 6 - 15
 Alta | 16 - 25
 
-## Registro dos Riscos
+## Riscos do trabalho 1
 
 **Riscos Negativos**
 
@@ -93,11 +94,11 @@ Motivação com o projeto | RP01 | Interesse da equipe evoluir o jogo | Continui
 Usuários gostarem do jogo | RP02 | Divulgação do produto em lojas onlines | Desenvolvimento de novas funcionalidades no jogo
 Alta produtividade da equipe | RP03 | Entregas antes do previsto | Tempo extra para revisar artefatos, melhorar código
 
-## Análise e respostas aos riscos
+### Análise e respostas aos riscos
 
 **Riscos Negativos**
 
-Risco | Probab. | Impacto | Prior. | Ação 
+Risco | Probab. | Impacto | Prior. | Ação
 ---- | ---- | ---- | ---- | -----
 R01 | Moderada |  Alto | Média | Prevenir - Realizar treinamentos
 R02 | Alta | Alto | Média | Mitigar - Fixar dia de reunião
@@ -107,8 +108,30 @@ R05 | Muita baixa | Muito alto | Baixa | Mitigar - Redefinir cronograma
 
 **Riscos Positivos**
 
-Risco | Probab. | Impacto | Prior. | Ação 
+Risco | Probab. | Impacto | Prior. | Ação
 ---- | ---- | ---- | ---- | -----
 RP01 | Moderada |  Muito Alto | Alta | Continuar sempre motivados com o desenvolvimento do projeto
 RP02 | baixa | Alto | baixa | Verificar onde melhor investir no jogo
 RP03 | Baixa | Alto | Média | Continuar comprometimento com os entregáveis do projeto
+
+## Riscos do trabalho 2
+
+**Riscos Negativos**
+
+Causa | Descrição | Probabilidade | Impacto | Ação
+---- | ---- | ---- | ---- | ----
+Escopo mal definido | Mudança no escopo | Moderada | Moderado | Mitigar - Refazer planejamento
+Integrantes com grades horárias muito divergentes | Incompatibilidade de horários | Alta | Alto | Mitigar - Fixar dia de reunião
+Desmotivação dos integrantes | Membros desistirem da disciplina | Alta | Muito alto | Mitigar - Redefinir escopo e atividades entre os membros
+
+## _Status_ dos Riscos
+
+**Superados**
+
+* O escopo foi estabelecido, e validado, logo no início do trabalho para que mudanças fossem evitadas.
+
+* As reuniões foram estabelecidas em dias fixos e realizadas de forma semanal, para que o risco de incompatibilidade de horários fosse mitigado.
+
+**Não superados**
+
+* Especialmente após a realização da segunda prova, alguns integrantes do grupo se mostraram mais preocupados com outras disciplinas do que com Desenho, tendo em vista a elevada possibilidade de reprovação. Entretanto, na maioria dos casos, esse quadro foi revertido.
