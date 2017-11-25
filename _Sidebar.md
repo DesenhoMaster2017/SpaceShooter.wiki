@@ -17,6 +17,7 @@
   - [[Plano de Riscos]]
 - [[Plano de Partes Interessadas]]
 - [[Acompanhamento dos custos]]
+- [[Quadros de conhecimentos]]
 
 ### Elicitação
 ---
