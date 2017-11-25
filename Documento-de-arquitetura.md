@@ -32,4 +32,5 @@ Hot spots são partes do código que comunicam as funções internas da framewor
 
 ## Diagramas
 Para acesso do diagrama de classe: [[Diagrama de classes]]
+
 Para acesso do driagrama de pacotes: [[Diagrama de pacotes]]
