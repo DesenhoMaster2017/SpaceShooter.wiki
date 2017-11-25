@@ -15,7 +15,7 @@
   - [[Plano de Recursos Humanos]]
   - [[Plano de Comunicações]]
   - [[Plano de Riscos]]
-- [[Plano de Partes Interessadas]]
+  - [[Plano de Partes Interessadas]]
 - [[Acompanhamento dos custos]]
 - [[Quadros de conhecimentos]]
 
