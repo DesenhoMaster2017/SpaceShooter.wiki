@@ -15,23 +15,17 @@ A parte da framework que não foi projetada para adaptação definido a arquitet
 
 * Behavior: Define o comportamento do inimigo a partir de um script;
 
-* Observer: Responsável por observar alguma classe e toma ação se ocorrer alguma atualização dessa classe em específico.
+* Observer: Responsável por observar alguma classe e toma ação se ocorrer alguma atualização dessa classe em específico;
 
-* Scenes (Herança e implementação): Ranking, menus, etc. A framework possui um gerenciamento de cenas para organizar o andamento do jogo. As cenas são gerenciadas pela GameController. A GameScene, classe abstrata, é passível de herança para implementação;
+* Scenes (Herança e implementação): Ranking, menus, etc. A framework possui um gerenciamento de cenas para organizar o andamento do jogo. As cenas são gerenciadas pela GameController. A GameScene, classe abstrata, é passível de herança para implementação.
 
 ### Hot Spots
 Hot spots são partes do código que comunicam as funções internas da framework com aplicações externas. 
 
 * Events (Composição + Interface): Eventos do jogo. A framework possui um gerenciamento de eventos do jogo, podem ser adicionados novos eventos dinamicamente. Mas a implementação do gerenciamento de eventos é encapsulada. É aberto uma interface para callback do disparo dos evento.
 
-* Banco de dados: Persistência dos dados do jogo;
-
 * Game Entity (Herança): Entidade básica do jogo;
 
 * Player (Herança): Entidade que lida com inputs;
 
-* HUD: Mostra as informações do jogo pro jogador;
-
-* Pool (Herança e implementação): Gerência reciclagem dos objetos;
-
-* Ilustração no diagrama: O diagrama de classe abaixo ilustra os Hot-Spots em vermelho e os Frozen-Spots em azul.
+* HUD: Mostra as informações do jogo pro jogador.
