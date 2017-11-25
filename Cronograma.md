@@ -5,6 +5,7 @@
 |19/08/2017|1.0|Versão inicial do cronograma|Leonardo|
 |03/09/2017|1.1|Atualização de prazos das _sprints_|Miguel|
 |14/10/2017|1.2|Atualização de prazos das _sprints_|Leonardo|
+|21/11/2017|2.0|Adicionando cronograma do trabalho 2|Leonardo|
 
 
 ## Cronograma do Trabalho 1
@@ -36,3 +37,20 @@
 | _Fim da Sprint 3_                   | 3        | 15/10 |
 | _Fim do Trabalho 1_                 |          | 15/10 |
 | Apresentação final                  |          | 16/10 |
+
+## Cronograma do Trabalho 2
+
+| Descrição                          | Datas |
+| :---:                              | :---: |
+| _Início do Trabalho 2_             | 09/10 |
+| Especificação em linguagem natural | 16/10 |
+| Atualização do diagrama de classes | 23/10 |
+| __PC1__                            | 30/10 |
+| Descrição arquitetural geral       | 06/11 |
+| Embasamento tecnológico            | 13/11 |
+| Diagrama de pacotes                | 20/11 |
+| Desenvolvimento                    | 23/11 |
+| __PC2__                            | 24/11 |
+| Refinamentos sugeridos             | 26/11 |
+| _Fim do Trabalho 2_                | 26/11 |
+| Apresentação final                 | 27/11 |
