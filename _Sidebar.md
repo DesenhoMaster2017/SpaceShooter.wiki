@@ -9,6 +9,13 @@
 - [[Atas de reunião]]
 - [[Escolha metodológica]]
 - [[Planos de gestão]]
+  - [[Plano de Escopo]]
+  - [[Plano de Tempo]]
+  - [[Plano de Custos]]
+  - [[Plano de Recursos Humanos]]
+  - [[Plano de Comunicações]]
+  - [[Plano de Riscos]]
+- [[Plano de Partes Interessadas]]
 - [[Acompanhamento dos custos]]
 
 ### Elicitação
