@@ -2,7 +2,8 @@
 
 - [[Game Design Document]]
 
-## Gestão do projeto
+### Gestão do projeto
+---
 
 - [[Cronograma]]
 - [[Atas de reunião]]
@@ -10,7 +11,8 @@
 - [[Planos de gestão]]
 - [[Acompanhamento dos custos]]
 
-## Elicitação
+### Elicitação
+---
 
 - [[Processo de Engenharia de Requisitos]]
 - [[5W2H]]
@@ -18,7 +20,8 @@
 - [[Protótipos]]
 - [[Rich Picture]]
 
-## Modelagem
+### Modelagem
+---
 
 - [[Modelo de domínio]]
 - [[Diagrama de classes]]
@@ -26,7 +29,8 @@
 - [[NFR Framework]]
 - [[Cenários e Léxico]]
 
-## Desenvolvimento
+### Desenvolvimento
+---
 
 - [[Escolha de linguagem]]
 - [[Folha de estilo]]
