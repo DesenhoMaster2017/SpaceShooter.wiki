@@ -1,4 +1,4 @@
-# [Home](Home)
+# [Home](Home):house_with_garden:
 
 - [[Game Design Document]]
 
