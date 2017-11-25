@@ -40,3 +40,7 @@
 
 ### Framework
 ---
+
+- [[Especificação em linguagem natural]]
+- [[Documento de arquitetura]]
+- [[Diagrama de pacotes]]
