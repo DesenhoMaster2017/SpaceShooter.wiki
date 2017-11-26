@@ -48,8 +48,8 @@
 
 ### Framework :wrench:
 ---
-
+- [[Classificação]]
 - [[Especificação]]
 - [[Documento de arquitetura]]
 - [[Diagrama de pacotes]]
-- [[Classificação]]
+
