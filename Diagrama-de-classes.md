@@ -27,3 +27,6 @@
 
 ## Versão 2
 [[images/diagramaClasse_framework2.png]]
+
+## Versão 3
+[[images/diagramaClasse_framework3.png]]
