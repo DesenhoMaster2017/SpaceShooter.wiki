@@ -37,7 +37,7 @@ Na tabela, o fator de conclusão é o valor que identifica o quanto planejado fo
 
 - O projeto iniciou-se no dia **09/10/2017** e possuirá fim no dia **26/11/2017**;
 - Foram previstas seis semanas de trabalho e uma de ajustes finais;
-- Foi utilizado o valor do aluno em um final de semestre, cada hora custando R$100.00;
+- Foi utilizado o valor do aluno em um final de semestre, cada hora custando R$100,00;
 - O cálculo para o valor semanal foi feito utilizando a seguinte fórmula:
 
       6 (horas) * 26,04 (custo por hora) * x (integrantes).
